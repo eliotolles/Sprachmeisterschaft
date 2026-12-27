@@ -352,6 +352,51 @@ td{color:var(--muted)} td:first-child{color:var(--ink);font-weight:600}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .rise{animation:rise .45s ease both}
 footer{border-top:1px solid var(--line2);margin-top:48px;padding:20px 0 6px;color:var(--faint);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+/* ---------- Bản đồ 4 giai đoạn ---------- */
+.posStrip{margin-top:24px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.posStrip .posLab{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.posChip{display:inline-flex;gap:7px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.02)}
+.posChip b{color:var(--ink)}
+.posNote{flex-basis:100%;color:var(--faint);font-size:12.5px;margin:0}
+.stageGrid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+@media(min-width:768px){.stageGrid{grid-template-columns:1fr 1fr}}
+.stageCard{padding:20px;display:flex;flex-direction:column;gap:8px}
+.stageCard .stop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.stageNum{font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.08em;color:#171106;background:var(--gold);border-radius:999px;padding:4px 12px}
+.stageBand{margin-left:auto;font-size:12px;color:var(--gold2);border:1px solid hsla(40,52%,63%,.5);border-radius:999px;padding:3px 11px;white-space:nowrap}
+.stageCard h3{margin:2px 0 0;font-size:17px;line-height:1.4;font-weight:600;color:#fff}
+.stageCard .goal{margin:0;color:var(--muted);font-size:13.5px}
+.stageMeta{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);margin-top:4px}
+.stageMeta b{color:var(--azure);font-weight:600}
+.stageCard .prow{margin-top:8px}
+.stageCard .stageGo{align-self:flex-start;margin-top:10px}
+.gateBox{margin-top:14px;padding-top:14px;border-top:1px solid var(--line2)}
+.gateHead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.gateHead span:last-child{color:var(--faint);letter-spacing:.04em;text-transform:none;font-size:12.5px;font-weight:600}
+.gateList{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.gateItem{display:flex;gap:11px;align-items:flex-start;text-align:left;width:100%;padding:9px 12px;border:1px solid var(--line2);border-radius:12px;background:rgba(255,255,255,.02);color:var(--muted);font-size:13.5px;line-height:1.5;min-height:40px}
+.gateItem:hover{border-color:hsla(40,52%,63%,.55);color:var(--ink)}
+.gateItem .gbox{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:transparent;margin-top:1px}
+.gateItem .gbox svg{width:12px;height:12px}
+.gateItem.on{color:var(--ink);border-color:rgba(79,199,154,.5);background:var(--goodbg)}
+.gateItem.on .gbox{background:var(--good);border-color:var(--good);color:#0b2018}
+.gateMission{margin:10px 0 0;color:var(--faint);font-size:13px}
+.gateMission b{color:var(--muted)}
+.stageTask{margin:16px 0 0;padding:14px 16px;border:1px solid hsla(40,52%,63%,.45);background:var(--goldbg);border-radius:12px;font-size:13.5px;color:var(--muted)}
+.stageTask b{color:var(--gold2)}
+.tag.stageTag{color:var(--gold2);border-color:hsla(40,52%,63%,.6);font-weight:700}
+.topic .top{flex-wrap:wrap}
+.topic .top .tag{margin-left:0}
+.topic .top .tag.stageTag{margin-left:auto}
+.roadGroupTitle{font-family:var(--font-display);font-size:20px;font-weight:600;margin:28px 0 4px;color:#fff}
+.roadGroupSub{color:var(--muted);font-size:13.5px;margin:0 0 14px;max-width:760px}
+.stageSummary{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+@media(min-width:768px){.stageSummary{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.stageSummary{grid-template-columns:repeat(4,1fr)}}
+.sumCard{padding:16px}
+.sumCard .snum2{font-family:var(--font-mono);font-size:11px;font-weight:700;color:var(--gold);letter-spacing:.08em}
+.sumCard h3{margin:6px 0 6px;font-size:15px;font-weight:600;line-height:1.4}
+.sumCard p{margin:0;color:var(--muted);font-size:13px}
 /* ---------- Điện thoại ---------- */
 @media(max-width:767px){
   .hbar{gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
@@ -451,10 +496,10 @@ if(window.speechSynthesis){try{window.speechSynthesis.getVoices();}catch(e){}}
 
 /* ============ State (single localStorage key, per spec) ============ */
 var STORE_KEY="polyglot-path-v1";
-var state={focus:"de",vocab:{},sentences:{},grammar:[],starred:[],completed:{},bestScores:{}};
+var state={focus:"de",vocab:{},sentences:{},grammar:[],starred:[],completed:{},bestScores:{},stageGates:{}};
 try{
   var raw=localStorage.getItem(STORE_KEY);
-  if(raw){var p=JSON.parse(raw);if(p&&typeof p==="object"){state.focus=p.focus||"de";state.vocab=p.vocab||{};state.sentences=p.sentences||{};state.grammar=p.grammar||[];state.starred=p.starred||[];state.completed=p.completed||{};state.bestScores=p.bestScores||{};}}
+  if(raw){var p=JSON.parse(raw);if(p&&typeof p==="object"){state.focus=p.focus||"de";state.vocab=p.vocab||{};state.sentences=p.sentences||{};state.grammar=p.grammar||[];state.starred=p.starred||[];state.completed=p.completed||{};state.bestScores=p.bestScores||{};state.stageGates=p.stageGates||{};}}
 }catch(e){}
 function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(state));}catch(e){}}
 
@@ -467,6 +512,66 @@ var GROUPS=[
  {id:"doi-song",name:"Đời sống",level:"A2"},
  {id:"giay-to",name:"Giấy tờ và khẩn cấp",level:"B2"}
 ];
+/* ============ Lộ trình 4 giai đoạn (Anh · Đức · Trung cùng trục) ============
+   GĐ2 học ngữ pháp sơ cấp, GĐ3 học toàn bộ ngữ pháp còn lại,
+   GĐ4 không học ngữ pháp mới, chỉ chia sẻ/phân tích và sửa lỗi phát sinh. */
+var STAGES=[
+ {n:1,short:"Nền cơ bản",name:"Kiến thức cơ bản",
+  goal:"Nắm kiến thức, mẫu câu và tình huống nền cơ bản để tự giới thiệu, hỏi–đáp những điều thiết yếu hằng ngày.",
+  output:"Nói được mẫu câu nền trong tình huống quen thuộc; nghe hiểu câu ngắn, rõ.",
+  grammar:"Mẫu câu nền theo tình huống; chưa học chuyên đề ngữ pháp hệ thống — phần đó bắt đầu ở Giai đoạn 2.",
+  band:"3.0–4.0",
+  task:"Học thuộc mẫu câu và tình huống nền của bài: nghe–nhại đúng nhịp, nói lại 10 câu lõi không nhìn nghĩa.",
+  gate:["Tự giới thiệu bản thân trong 30 giây một cách tự nhiên","Nói được mẫu câu nền của các tình huống quen thuộc","Nghe hiểu câu hỏi ngắn, rõ về bản thân và sinh hoạt","Đặt được câu hỏi cơ bản: ai, gì, khi nào, ở đâu, bao nhiêu"],
+  mission:"Ghi âm 1 phút tự giới thiệu + kể lịch trình một ngày bằng ngôn ngữ trọng tâm."},
+ {n:2,short:"Ứng phó ngắn",name:"Phát triển kiến thức và kỹ năng ứng phó ngắn sơ cấp",
+  goal:"Mở rộng lượng từ, tăng phản xạ ngắn và nghe hiểu, củng cố ngữ pháp sơ cấp qua tình huống đi làm và đời sống.",
+  output:"Ứng phó được 2–3 lượt hỏi–đáp ngắn; hiểu chỉ dẫn, lịch hẹn và câu hỏi thường gặp.",
+  grammar:"Học và củng cố ngữ pháp sơ cấp qua tình huống: 13 chuyên đề A1–A2 (be/是/sein, hiện tại, trật tự từ, số đếm–giờ giấc, mạo từ/lượng từ, câu hỏi, sở hữu, modal, quá khứ, tương lai, so sánh, giới từ, yêu cầu lịch sự).",
+  band:"4.5–5.5",
+  task:"Luyện ứng phó ngắn 2–3 lượt: nghe câu hỏi và trả lời ngay bằng câu ngắn, dùng đúng ngữ pháp sơ cấp của bài.",
+  gate:["Ứng phó 2–3 lượt hỏi–đáp ngắn mà không dịch thầm trong đầu","Nghe hiểu chỉ dẫn, lịch hẹn và câu hỏi thường gặp","Dùng đúng ngữ pháp sơ cấp: hiện tại, quá khứ, modal, câu hỏi","Hỏi lại lịch sự khi chưa rõ thay vì gật đầu cho qua"],
+  mission:"Đóng vai 3 lượt nhận việc / xin nghỉ / đổi ca; viết 5–7 câu email hoặc tin nhắn ngắn."},
+ {n:3,short:"Đối đáp & chia sẻ dài",name:"Kiện toàn đối đáp ngắn nhiều nhịp và trau dồi khả năng chia sẻ dài",
+  goal:"Học toàn bộ ngữ pháp còn lại (cách đặt câu) và ứng dụng trong đối đáp, từ đó tăng phản xạ nghe–nói, mở rộng từ vựng và luyện chia sẻ thông tin dài thường xuyên.",
+  output:"Đối đáp nhiều nhịp không đứt mạch; chia sẻ thông tin dài liền mạch 2–4 phút.",
+  grammar:"Học toàn bộ ngữ pháp còn lại: 6 chuyên đề B1–B2 (lý do–kết quả, điều kiện, bị động, mệnh đề quan hệ, tường thuật/làm mềm yêu cầu, động từ tách và phản thân).",
+  band:"6.0–6.5",
+  task:"Đối đáp nhiều nhịp rồi chia sẻ dài 2–4 phút về chủ đề của bài; dùng ngữ pháp còn lại để nối ý, nêu lý do, điều kiện và kết quả.",
+  gate:["Đối đáp nhiều nhịp, giữ được mạch khi bị hỏi dồn","Chia sẻ liền mạch 2–4 phút có mở–thân–kết","Dùng được toàn bộ ngữ pháp còn lại trong câu của mình","Kể lại sự việc, nêu lý do, điều kiện và kết quả rõ ràng"],
+  mission:"Trình bày 3 phút về kinh nghiệm hoặc kế hoạch; viết đoạn 150–200 từ có lý do và ví dụ."},
+ {n:4,short:"Chia sẻ & phân tích",name:"Chia sẻ và phân tích",
+  goal:"Củng cố khả năng chia sẻ và phân tích một vấn đề bất kỳ qua thảo luận nói và viết; duy trì kỹ năng, mở rộng nốt lượng từ trung cấp và sau trung cấp.",
+  output:"Thảo luận, phản biện và phân tích vấn đề bằng cả nói và viết.",
+  grammar:"Không học ngữ pháp mới nữa vì đã kiện toàn ở Giai đoạn 3; chỉ sửa lỗi ngữ pháp phát sinh khi thảo luận và viết.",
+  band:"6.5–7.5",
+  task:"Thảo luận và phân tích vấn đề của bài bằng nói và viết: nêu quan điểm, lý do, ví dụ và mặt trái. Không mở chuyên đề ngữ pháp mới, chỉ sửa lỗi phát sinh.",
+  gate:["Trình bày quan điểm và bảo vệ bằng lý do, ví dụ","Phản biện lịch sự và trả lời được câu hỏi ngược","Viết bài phân tích có cấu trúc về một vấn đề bất kỳ","Dùng từ trung cấp/sau trung cấp chính xác theo ngữ cảnh"],
+  mission:"Thảo luận 5 phút + viết 250 từ phân tích một vấn đề đi làm/đời sống, tự sửa lỗi sau khi viết."}
+];
+/* 40 chủ đề chia đều 10/giai đoạn theo độ khó và kỹ năng đầu ra;
+   cùng một mảng đời sống/công việc quay lại ở giai đoạn sau với nhiệm vụ sâu dần. */
+var STAGE_OF={
+ "gioi-thieu-ban-than":1,"gia-dinh-que-quan":1,"so-dem-thoi-gian":1,"thoi-tiet-lich-trinh":1,"so-thich-cuoi-tuan":1,
+ "mieu-ta-nguoi-do-vat":1,"chao-hoi-tiep-don":1,"mua-sam-sieu-thi":1,"an-uong-nha-hang":1,"di-lai-phuong-tien":1,
+ "tim-viec-cv":2,"ngay-dau-di-lam":2,"nhan-chi-dao":2,"hoi-lai-khi-chua-ro":2,"ca-lam-doi-ca":2,
+ "xin-nghi-phep":2,"dong-nghiep-cap-tren":2,"thanh-toan-hoa-don":2,"thue-nha-hang-xom":2,"dien-thoai-internet":2,
+ "phong-van":3,"thuong-luong-luong":3,"hop-dong-thu-viec":3,"gioi-thieu-kinh-nghiem":3,"bao-cao-tien-do":3,
+ "bao-loi-su-co":3,"an-toan-lao-dong":3,"email-tin-nhan":3,"tu-van-san-pham":3,"tinh-huong-khan-cap":3,
+ "hop-thao-luan":4,"danh-gia-phan-hoi":4,"thang-tien-dao-tao":4,"bao-gia":4,"khieu-nai":4,
+ "ngan-hang-tien-bac":4,"visa-cu-tru":4,"bao-hiem":4,"kham-benh-nha-thuoc":4,"cong-an-giay-to":4
+};
+function stageOf(topic){return STAGES[(STAGE_OF[topic.id]||1)-1];}
+function topicsInStage(n){return TOPICS.filter(function(t){return STAGE_OF[t.id]===n;});}
+function stageProgress(n){
+  var ts=topicsInStage(n);if(!ts.length)return 0;
+  var sum=0;ts.forEach(function(t){sum+=progressOf(t);});
+  return Math.round(sum/ts.length);
+}
+function gateDone(n){return (state.stageGates[n]||[]).length;}
+/* Ngữ pháp: A1–A2 = sơ cấp (GĐ2), B1–B2 = toàn bộ phần còn lại (GĐ3) */
+function grammarStage(g){return (g.lv==="A1"||g.lv==="A2")?2:3;}
+function grammarStageLabel(g){return grammarStage(g)===2?"Giai đoạn 2 · Ngữ pháp sơ cấp":"Giai đoạn 3 · Ngữ pháp còn lại";}
 /* ph = [vi, en, zh, pinyin, de (dative phrase for zu/bei/mit frames)]
    kw = [vi, en, zh, pinyin, de] — German nouns always with article, Chinese nouns with measure word where natural */
 var TOPICS=[
@@ -818,7 +923,7 @@ function roleplayOf(topic){
   return {role:ROLE_BY_GROUP[topic.g],turns:turns};
 }
 /* ============ Views ============ */
-var ui={group:"all",query:"",hideMean:false,vocabQuery:"",vocabCat:"all",vocabStatus:"all",vocabShow:12,roadQuery:"",reviewHide:true,reviewShow:20,reviewOrder:null,grammarOpen:{},rpLang:null,practice:null,roleplay:null,lastRoute:""};
+var ui={group:"all",stage:"all",query:"",hideMean:false,vocabQuery:"",vocabCat:"all",vocabStatus:"all",vocabShow:12,roadQuery:"",reviewHide:true,reviewShow:20,reviewOrder:null,grammarOpen:{},rpLang:null,practice:null,roleplay:null,lastRoute:""};
 function speakBtns(text,lang,slowToo){
   var h='<button class="spk" data-action="speak" data-lang="'+lang+'" data-slow="0" data-text="'+esc(text)+'" aria-label="Nghe phát âm" title="Nghe phát âm">'+icon("spk",16)+'</button>';
   if(slowToo)h+='<button class="spk slow" data-action="speak" data-lang="'+lang+'" data-slow="1" data-text="'+esc(text)+'" aria-label="Đọc chậm" title="Đọc chậm">'+icon("slow",15)+'</button>';
@@ -860,30 +965,60 @@ function viewHome(){
   TOPICS.forEach(function(t){learnedWords+=(state.vocab[t.id]||[]).length;learnedSent+=(state.sentences[t.id]||[]).length;var p=progressOf(t);sum+=p;if(p>0)started++;});
   var avg=Math.round(sum/TOPICS.length);
   var list=TOPICS.map(function(t,i){return{t:t,i:i};}).filter(function(x){
+    if(ui.stage!=="all"&&STAGE_OF[x.t.id]!==Number(ui.stage))return false;
     if(ui.group!=="all"&&x.t.g!==Number(ui.group))return false;
     return topicMatchesQuery(x.t,ui.query);
   });
   var h='<section class="heroGrid rise"><div class="hero"><span class="eyebrowPill">'+icon("star",14)+'Lộ trình cho người Việt đi làm ở nước ngoài</span>'+
     '<h1>Ba ngôn ngữ,<br><span class="g">một lộ trình</span></h1>'+
-    '<p>Học song song tiếng Anh, tiếng Trung và tiếng Đức theo 40 chủ đề thực tế. Mỗi bài có 50 từ và cụm từ, 10 câu lõi, ngữ pháp chi tiết, 13 bài tập chấm ngay và một cuộc hội thoại đóng vai.</p></div>'+
+    '<p>Học song song tiếng Anh, tiếng Đức và tiếng Trung theo lộ trình 4 giai đoạn: nền cơ bản, ứng phó ngắn sơ cấp, đối đáp nhiều nhịp và chia sẻ dài, rồi chia sẻ và phân tích. 40 chủ đề thực tế, mỗi bài có 50 từ và cụm từ, 10 câu lõi, ngữ pháp chi tiết, 13 bài tập chấm ngay và một cuộc hội thoại đóng vai.</p></div>'+
     '<aside class="stats" aria-label="Thống kê tiến độ">'+
     '<div class="stat"><span class="slab">'+icon("target",16)+'Tổng tiến độ</span><b>'+avg+'%</b><span class="ssub">Toàn bộ lộ trình</span></div>'+
     '<div class="stat"><span class="slab">'+icon("trophy",16)+'Đã bắt đầu</span><b>'+started+'/40</b><span class="ssub">Chủ đề</span></div>'+
     '<div class="stat"><span class="slab">'+icon("star",16)+'Câu đã thuộc</span><b>'+learnedSent+'</b><span class="ssub">Trên thiết bị này</span></div>'+
     '</aside></section>';
-  h+='<div class="tools"><div class="searchRow"><label class="search">'+icon("search",19)+'<input id="homeSearch" type="search" placeholder="Tìm chủ đề bằng tiếng Việt, ví dụ: phỏng vấn, thuê nhà, hóa đơn..." value="'+esc(ui.query)+'" aria-label="Tìm kiếm bài học"></label>'+
-     '<span class="countPill">'+icon("filter",16)+list.length+' chủ đề</span></div><div class="chips">';
+  /* Vị trí hiện tại cá nhân hóa + bản đồ 4 giai đoạn */
+  h+='<section class="card posStrip rise" aria-label="Vị trí hiện tại của bạn"><span class="posLab">Vị trí hiện tại</span>'+
+    '<span class="posChip"><b>Tiếng Đức</b> cuối Giai đoạn 2 → đầu Giai đoạn 3</span>'+
+    '<span class="posChip"><b>Tiếng Anh</b> đầu Giai đoạn 2</span>'+
+    '<span class="posChip"><b>Tiếng Trung</b> Giai đoạn 1</span>'+
+    '<p class="posNote">Ba tiếng học cùng một chủ đề nhưng độ sâu khác nhau theo vị trí hiện tại; tiếng Đức là trọng tâm mặc định, Anh và Trung để đối chiếu, tiếng Trung luôn có chữ Hán + pinyin + nghĩa + audio. Band tiếng Anh ghi trên từng giai đoạn chỉ là quy đổi ước lượng theo năng lực giao tiếp, chưa phải điểm kiểm tra 4 kỹ năng.</p></section>';
+  h+='<h2 class="sectionTitle">Bản đồ 4 giai đoạn</h2>'+
+    '<p class="lead">Giai đoạn 2 học ngữ pháp sơ cấp, Giai đoạn 3 học toàn bộ ngữ pháp còn lại, Giai đoạn 4 không học ngữ pháp mới nữa mà chỉ chia sẻ và phân tích. Mỗi giai đoạn có 10 chủ đề và một cổng hoàn thành tự đánh giá; thứ tự là gợi ý, không khóa cứng bài học.</p>'+
+    '<section class="stageGrid" aria-label="Bốn giai đoạn học">';
+  STAGES.forEach(function(st){
+    var p=stageProgress(st.n),gd=gateDone(st.n);
+    h+='<article class="card stageCard rise"><div class="stop"><span class="stageNum">Giai đoạn '+st.n+'</span>'+
+      '<span class="stageBand">Tiếng Anh ≈ band '+st.band+'</span></div>'+
+      '<h3>'+esc(st.name)+'</h3><p class="goal">'+esc(st.goal)+'</p>'+
+      '<div class="stageMeta"><span><b>Kỹ năng đầu ra:</b> '+esc(st.output)+'</span>'+
+      '<span><b>Vai trò ngữ pháp:</b> '+esc(st.grammar)+'</span></div>'+
+      '<div class="prow"><span>10 chủ đề · tiến độ giai đoạn</span><b>'+p+'%</b></div>'+progressBar(p)+
+      '<button class="btn stageGo" data-action="stageFilter" data-stage="'+st.n+'">Vào học Giai đoạn '+st.n+' '+icon("arrow",15)+'</button>'+
+      '<div class="gateBox"><div class="gateHead"><span>Cổng hoàn thành Giai đoạn '+st.n+'</span><span>'+gd+'/'+st.gate.length+' mục</span></div>'+
+      '<div class="gateList">'+st.gate.map(function(item,i){
+        var on=(state.stageGates[st.n]||[]).indexOf(i)>=0;
+        return '<button class="gateItem '+(on?"on":"")+'" data-action="gateToggle" data-stage="'+st.n+'" data-index="'+i+'" aria-pressed="'+on+'"><span class="gbox">'+icon("check",12)+'</span><span>'+esc(item)+'</span></button>';
+      }).join("")+'</div>'+
+      '<p class="gateMission"><b>Nhiệm vụ nói/viết:</b> '+esc(st.mission)+'</p></div></article>';
+  });
+  h+='</section>';
+  h+='<div class="tools" id="topicTools"><div class="searchRow"><label class="search">'+icon("search",19)+'<input id="homeSearch" type="search" placeholder="Tìm chủ đề bằng tiếng Việt, ví dụ: phỏng vấn, thuê nhà, hóa đơn..." value="'+esc(ui.query)+'" aria-label="Tìm kiếm bài học"></label>'+
+     '<span class="countPill">'+icon("filter",16)+list.length+' chủ đề</span></div><div class="chips" aria-label="Lọc theo giai đoạn">';
+  h+='<button class="chip '+(ui.stage==="all"?"on":"")+'" data-action="stageFilter" data-stage="all">Tất cả giai đoạn</button>';
+  STAGES.forEach(function(st){h+='<button class="chip '+(ui.stage===String(st.n)?"on":"")+'" data-action="stageFilter" data-stage="'+st.n+'">Giai đoạn '+st.n+' · '+st.short+'</button>';});
+  h+='</div><div class="chips" aria-label="Lọc theo nhóm chủ đề">';
   h+='<button class="chip '+(ui.group==="all"?"on":"")+'" data-action="group" data-group="all">Tất cả nhóm</button>';
   GROUPS.forEach(function(g,i){h+='<button class="chip '+(ui.group===String(i)?"on":"")+'" data-action="group" data-group="'+i+'">'+g.name+'</button>';});
   h+='</div></div>';
   if(!list.length){
-    h+='<div class="card empty rise"><h3>Chưa tìm thấy bài phù hợp</h3><p>Thử một từ khóa ngắn hơn, ví dụ “lương”, “nhà”, “bệnh” hoặc xóa bộ lọc nhóm để xem lại toàn bộ 40 bài.</p><button class="btn" data-action="clearSearch">Xóa tìm kiếm và bộ lọc</button></div>';
+    h+='<div class="card empty rise"><h3>Chưa tìm thấy bài phù hợp</h3><p>Thử một từ khóa ngắn hơn, ví dụ “lương”, “nhà”, “bệnh” hoặc xóa bộ lọc giai đoạn/nhóm để xem lại toàn bộ 40 bài.</p><button class="btn" data-action="clearSearch">Xóa tìm kiếm và bộ lọc</button></div>';
   }else{
     h+='<section class="grid">';
     list.forEach(function(x){
       var t=x.t,p=progressOf(t),g=GROUPS[t.g];
       var m=ui.query?searchMatches(t,ui.query)[0]:null;
-      h+='<a class="card topic rise" href="#/topic/'+t.id+'"><div class="top"><span class="num">'+String(x.i+1).padStart(2,"0")+'</span><span class="groupName">'+g.name+'</span><span class="tag lv">'+g.level+'</span></div>'+
+      h+='<a class="card topic rise" href="#/topic/'+t.id+'"><div class="top"><span class="num">'+String(x.i+1).padStart(2,"0")+'</span><span class="groupName">'+g.name+'</span><span class="tag stageTag">Giai đoạn '+STAGE_OF[t.id]+'</span><span class="tag lv">'+g.level+'</span></div>'+
         '<h3>'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p>'+(m?'<div class="match">'+esc(m.kind)+': '+esc(m.main)+'</div>':"")+
         '<div class="prow"><span>Tiến độ</span><b>'+p+'%</b></div>'+progressBar(p)+
         '<div class="topicFoot"><span class="goTxt">Vào bài học '+icon("arrow",15)+'</span></div></a>';
@@ -899,11 +1034,11 @@ function viewHome(){
         (all.length>14?'<p class="sub" style="margin:14px 0 0">Còn '+(all.length-14)+' kết quả nữa — gõ từ khóa dài hơn để thu hẹp.</p>':"")+'</section>';
     }
   }
-  h+='<footer><span>PolyGlot Path — tiến độ của bạn được lưu ngay trên máy này, không cần tài khoản.</span><span>Ngôn ngữ trọng tâm: '+LANGS[state.focus].name+'</span></footer>';
+  h+='<footer><span>PolyGlot Path — lộ trình 4 giai đoạn cho Anh · Đức · Trung; tiến độ và cổng hoàn thành được lưu ngay trên máy này, không cần tài khoản.</span><span>Ngôn ngữ trọng tâm: '+LANGS[state.focus].name+'</span></footer>';
   return h;
 }
 function viewTopic(topic){
-  var g=GROUPS[topic.g],p=progressOf(topic),idx=TOPICS.indexOf(topic),L=lesson(topic);
+  var g=GROUPS[topic.g],p=progressOf(topic),idx=TOPICS.indexOf(topic),L=lesson(topic),st=stageOf(topic);
   var vw=(state.vocab[topic.id]||[]).length,ss=(state.sentences[topic.id]||[]).length,best=state.bestScores[topic.id];
   var objectives=[
     "<b>"+esc(topic.o)+"</b>",
@@ -913,11 +1048,13 @@ function viewTopic(topic){
     "Hoàn thành <b>13 câu luyện tập</b> và <b>đóng vai 4 lượt</b> để chốt bài ở mức 100%."
   ];
   var h='<div class="topRow"><a class="backLink" href="#/">'+icon("back",16)+' Tất cả chủ đề</a><span class="lessonCount">Bài '+(idx+1)+' / 40</span></div>';
-  h+='<section class="card lessonPanel rise"><div><div class="eyebrow">Bài '+String(idx+1).padStart(2,"0")+' · '+g.name+' · '+g.level+'</div>'+
+  h+='<section class="card lessonPanel rise"><div><div class="eyebrow">Bài '+String(idx+1).padStart(2,"0")+' · Giai đoạn '+st.n+' · '+st.short+' · '+g.name+' · '+g.level+'</div>'+
     '<h1>'+esc(topic.t)+'</h1><p class="desc">'+esc(topic.d)+'</p>'+
+    '<div class="stageTask"><b>Nhiệm vụ Giai đoạn '+st.n+' — '+esc(st.name)+':</b> '+esc(st.task)+'<br><b>Ngữ pháp ở giai đoạn này:</b> '+esc(st.grammar)+'</div>'+
     '<ol class="objectives">'+objectives.map(function(o,i){return '<li><span class="onum">'+(i+1)+'</span><span>'+o+'</span></li>';}).join("")+'</ol></div>'+
     '<aside class="progressPanel"><span class="plab">Tiến độ bài</span><div class="pbig">'+p+'%</div>'+progressBar(p)+
-    '<ul><li><span>Từ vựng đã học</span><b>'+vw+'/'+L.vocab.length+'</b></li>'+
+    '<ul><li><span>Giai đoạn</span><b>'+st.n+' · '+st.short+'</b></li>'+
+    '<li><span>Từ vựng đã học</span><b>'+vw+'/'+L.vocab.length+'</b></li>'+
     '<li><span>Câu lõi đã thuộc</span><b>'+ss+'/'+L.sentences.length+'</b></li>'+
     '<li><span>Ngữ pháp đã học</span><b>'+grammarIdsOf(topic).filter(function(id){return state.grammar.indexOf(id)>=0;}).length+'/3</b></li>'+
     '<li><span>Điểm luyện tập cao nhất</span><b>'+(best!=null?best+"/13":"Chưa làm")+'</b></li>'+
@@ -942,7 +1079,7 @@ function sectionShell(topic,sec,inner,rightHtml){
   h+='<nav class="tabBar" aria-label="Các phần của bài">'+SECTIONS.map(function(s){
     return '<a href="#/topic/'+topic.id+'/'+s.id+'" class="'+(s.id===sec.id?"on":"")+'"'+(s.id===sec.id?' aria-current="page"':"")+'>'+icon(s.icon,16)+'<span>'+s.short+'</span></a>';
   }).join("")+'</nav>';
-  h+='<section class="card introPanel rise"><div><div class="eyebrow">'+esc(topic.t)+' · Phần '+(idx+1)+'/5</div><h1>'+sec.name+'</h1><p>'+sec.desc+'</p></div>'+
+  h+='<section class="card introPanel rise"><div><div class="eyebrow">'+esc(topic.t)+' · Giai đoạn '+STAGE_OF[topic.id]+' · Phần '+(idx+1)+'/5</div><h1>'+sec.name+'</h1><p>'+sec.desc+'</p></div>'+
      (rightHtml?'<div class="introRight">'+rightHtml+'</div>':"")+'</section>'+inner;
   h+='<div class="pager">';
   if(idx>0)h+='<a class="btn ghost" href="#/topic/'+topic.id+'/'+SECTIONS[idx-1].id+'">'+icon("back",16)+' Phần trước: '+SECTIONS[idx-1].short+'</a>';else h+='<a class="btn ghost" href="#/topic/'+topic.id+'">'+icon("back",16)+' Về bảng điều khiển bài</a>';
@@ -1008,7 +1145,7 @@ function grammarCard(topic,g,gi){
   var open=(ui.grammarOpen[topic.id]==null?gi===0:ui.grammarOpen[topic.id]===gi);
   var h='<article class="card gcard rise '+(learned?"learned":"")+'"><div class="ghead">'+
     '<button class="gheadMain" data-action="grammarToggle" data-topic="'+topic.id+'" data-index="'+gi+'" aria-expanded="'+open+'">'+
-    '<span class="num">Chuyên đề '+(gi+1)+' · '+g.lv+(learned?' · <span style="color:var(--good)">Đã học</span>':"")+'</span><h2>'+esc(g.t)+'</h2><p>'+esc(g.why)+'</p></button>'+
+    '<span class="num">Chuyên đề '+(gi+1)+' · '+g.lv+' · '+grammarStageLabel(g)+(learned?' · <span style="color:var(--good)">Đã học</span>':"")+'</span><h2>'+esc(g.t)+'</h2><p>'+esc(g.why)+'</p></button>'+
     '<button class="starBtn '+(starred?"on":"")+'" data-action="toggleStar" data-id="'+g.id+'" aria-pressed="'+starred+'" aria-label="'+(starred?"Bỏ đánh dấu sao":"Đánh dấu sao để ôn lại")+'" title="'+(starred?"Bỏ đánh dấu sao":"Đánh dấu sao để ôn lại")+'">'+icon("star",17)+'</button>'+
     '<button class="chevBtn '+(open?"open":"")+'" data-action="grammarToggle" data-topic="'+topic.id+'" data-index="'+gi+'" aria-label="'+(open?"Thu gọn chuyên đề":"Mở chuyên đề")+'">'+icon("chevD",17)+'</button></div>';
   if(!open)return h+'</article>';
@@ -1035,9 +1172,13 @@ function grammarCard(topic,g,gi){
   return h;
 }
 function viewGrammarSection(topic){
-  var gs=grammarOf(topic);
+  var gs=grammarOf(topic),st=stageOf(topic);
   var done=gs.filter(function(g){return state.grammar.indexOf(g.id)>=0;}).length;
-  var inner='<p class="lead">Ba chuyên đề của bài này nằm trong lộ trình 19 chuyên đề từ A1 đến B2. Bấm dấu sao để ghim chuyên đề cần ôn lại, đánh dấu đã học khi bạn tự đặt được ba câu của riêng mình theo công thức.</p>'+
+  var stageNote=st.n===1?"Bài này thuộc Giai đoạn 1: ưu tiên mẫu câu nền theo tình huống. Các chuyên đề dưới đây thuộc Giai đoạn 2 (ngữ pháp sơ cấp) và Giai đoạn 3 (ngữ pháp còn lại) — xem trước để đối chiếu cũng được, học hệ thống khi vào đúng giai đoạn."
+    :st.n===2?"Bài này thuộc Giai đoạn 2: học và củng cố ngữ pháp sơ cấp qua tình huống. Chuyên đề ghi “Giai đoạn 3” là phần ngữ pháp còn lại, sẽ học hệ thống ở giai đoạn sau."
+    :st.n===3?"Bài này thuộc Giai đoạn 3: học toàn bộ ngữ pháp còn lại và ứng dụng ngay vào đối đáp nhiều nhịp, chia sẻ dài. Chuyên đề ghi “Giai đoạn 2” là ngữ pháp sơ cấp cần củng cố nếu còn hổng."
+    :"Bài này thuộc Giai đoạn 4: không học ngữ pháp mới nữa. Ba chuyên đề dưới đây chỉ để tra cứu và sửa lỗi phát sinh khi thảo luận, viết phân tích.";
+  var inner='<p class="lead">'+stageNote+' Bấm dấu sao để ghim chuyên đề cần ôn lại, đánh dấu đã học khi bạn tự đặt được ba câu của riêng mình theo công thức.</p>'+
     '<div class="glist">'+gs.map(function(g,i){return grammarCard(topic,g,i);}).join("")+'</div>';
   var right='<div class="counter">Đã học <b>'+done+'/3</b> chuyên đề</div>'+progressBar(Math.round(done/3*100));
   return sectionShell(topic,SECTIONS[2],inner,right);
@@ -1130,7 +1271,7 @@ function viewRoleplay(topic){
   var right='<div class="introBtns"><span style="color:var(--faint);font-size:13px;font-weight:600">Ngôn ngữ đóng vai</span><div class="focusPick" role="group" aria-label="Ngôn ngữ đóng vai">'+
     ["de","en","zh"].map(function(l){return '<button data-action="rpLang" data-lang="'+l+'" class="'+(lang===l?"on":"")+'" aria-pressed="'+(lang===l)+'">'+LANGS[l].label+'</button>';}).join("")+'</div></div>'+
     '<div class="counter" style="margin-top:13px">Lượt <b>'+(R.done?4:Math.min(R.turn+1,4))+'/4</b></div>'+progressBar(R.done?100:R.turn/4*100);
-  var inner='<section class="card situation rise"><div class="slab2">Tình huống</div><p>'+esc(topic.t)+' — bạn trò chuyện với '+esc(R.data.role.toLowerCase())+'. Ba dòng Anh · Trung · Đức luôn hiện để đối chiếu, dòng '+LANGS[lang].name+' được làm nổi bật. Chọn câu trả lời phù hợp nhất, hoặc tự viết câu của bạn.</p></section>';
+  var inner='<section class="card situation rise"><div class="slab2">Tình huống · Nhiệm vụ Giai đoạn '+STAGE_OF[topic.id]+'</div><p>'+esc(topic.t)+' — bạn trò chuyện với '+esc(R.data.role.toLowerCase())+'. '+esc(stageOf(topic).task)+' Ba dòng Anh · Trung · Đức luôn hiện để đối chiếu, dòng '+LANGS[lang].name+' được làm nổi bật. Chọn câu trả lời phù hợp nhất, hoặc tự viết câu của bạn.</p></section>';
   inner+='<section class="chat">';
   R.history.forEach(function(m){
     if(m.who==="them")inner+=partnerBubble(topic,R,m.turn);
@@ -1159,25 +1300,46 @@ function viewRoadmap(){
     if(!q)return true;
     return norm(x.g.t+" "+x.g.why+" "+x.g.lv).indexOf(norm(q))>=0;
   });
-  var h='<section class="pageHead rise"><div class="eyebrow">Từ A1 đến B2</div><h1>Lộ trình ngữ pháp</h1><p class="desc">19 chuyên đề xếp theo trình độ, mỗi chuyên đề gắn với các bài tình huống chứa nó. Bấm một dòng để nhảy tới bài đầu tiên có chuyên đề đó, hoặc đánh dấu đã học ngay tại đây.</p>'+
+  var h='<section class="pageHead rise"><div class="eyebrow">Lộ trình 4 giai đoạn · Anh · Đức · Trung</div><h1>Lộ trình ngữ pháp</h1><p class="desc">Ngữ pháp không dồn hết vào một giai đoạn: Giai đoạn 1 học mẫu câu nền theo tình huống, Giai đoạn 2 học ngữ pháp sơ cấp, Giai đoạn 3 học toàn bộ ngữ pháp còn lại, Giai đoạn 4 không học chuyên đề mới nữa mà chỉ chia sẻ, phân tích và sửa lỗi phát sinh. Bấm một dòng để nhảy tới bài đầu tiên có chuyên đề đó, hoặc đánh dấu đã học ngay tại đây.</p>'+
     '<div class="prow" style="max-width:520px;margin-top:18px"><span>Đã học <b>'+done+'/19</b> chuyên đề</span><span>'+Math.round(done/19*100)+'%</span></div><div style="max-width:520px">'+progressBar(Math.round(done/19*100))+'</div></section>';
+  h+='<section class="stageSummary" aria-label="Vai trò ngữ pháp từng giai đoạn">'+
+    '<article class="card sumCard rise"><span class="snum2">GIAI ĐOẠN 1</span><h3>Kiến thức cơ bản</h3><p>Mẫu câu và tình huống nền cơ bản. Chưa học chuyên đề ngữ pháp hệ thống.</p></article>'+
+    '<article class="card sumCard rise"><span class="snum2">GIAI ĐOẠN 2</span><h3>Ngữ pháp sơ cấp</h3><p>13 chuyên đề A1–A2, học và củng cố qua tình huống ứng phó ngắn.</p></article>'+
+    '<article class="card sumCard rise"><span class="snum2">GIAI ĐOẠN 3</span><h3>Toàn bộ ngữ pháp còn lại</h3><p>6 chuyên đề B1–B2, ứng dụng trong đối đáp nhiều nhịp và chia sẻ dài.</p></article>'+
+    '<article class="card sumCard rise"><span class="snum2">GIAI ĐOẠN 4</span><h3>Không học ngữ pháp mới</h3><p>Đã kiện toàn ở Giai đoạn 3; chỉ thảo luận, viết phân tích và sửa lỗi phát sinh.</p></article></section>';
   h+='<div class="tools"><div class="searchRow"><label class="search">'+icon("search",18)+'<input id="roadSearch" type="search" placeholder="Tìm điểm ngữ pháp…" value="'+esc(q)+'" aria-label="Tìm điểm ngữ pháp"></label>'+
      '<span class="countPill">'+rows.length+' chuyên đề</span></div></div>';
   if(!rows.length){
     h+='<div class="card empty rise"><h3>Không tìm thấy chuyên đề</h3><p>Thử từ khóa ngắn hơn, ví dụ “mạo từ”, “quá khứ” hoặc “câu hỏi”.</p><button class="btn" data-action="clearRoadSearch">Xóa tìm kiếm</button></div>';
     return h;
   }
-  h+='<section class="road">';
-  rows.forEach(function(x){
+  [2,3].forEach(function(sn){
+    var grows=rows.filter(function(x){return grammarStage(x.g)===sn;});
+    if(!grows.length)return;
+    var allInStage=GRAMMAR.filter(function(g){return grammarStage(g)===sn;});
+    var doneInStage=allInStage.filter(function(g){return state.grammar.indexOf(g.id)>=0;}).length;
+    h+='<h2 class="roadGroupTitle">Giai đoạn '+sn+' — '+(sn===2?"Ngữ pháp sơ cấp":"Toàn bộ ngữ pháp còn lại")+'</h2>'+
+      '<p class="roadGroupSub">'+(sn===2
+        ?"13 chuyên đề A1–A2 học qua tình huống ứng phó ngắn 2–3 lượt: nền tảng để đặt câu đúng trong công việc và đời sống hằng ngày."
+        :"6 chuyên đề B1–B2 còn lại của hệ thống cách đặt câu, học để đối đáp nhiều nhịp và chia sẻ dài 2–4 phút.")+
+      ' Đã học '+doneInStage+'/'+allInStage.length+' chuyên đề ở giai đoạn này.</p><section class="road">';
+    grows.forEach(function(x){
     var g=x.g,topics=TOPICS.filter(function(t){return grammarIdsOf(t).indexOf(g.id)>=0;});
     var first=topics[0],learned=state.grammar.indexOf(g.id)>=0,starred=state.starred.indexOf(g.id)>=0;
     h+='<article class="card roadItem rise '+(learned?"learned":"")+'"><div class="n">'+(x.i+1)+'</div>'+
       '<a class="grow" href="#/topic/'+first.id+'/grammar"><h3>'+esc(g.t)+(starred?' <span style="color:var(--gold);font-size:12.5px">· đã ghim sao</span>':"")+'</h3><p>'+esc(g.why)+'</p>'+
-      '<p class="meta">'+GROUPS[first.g].name+' · '+g.lv+' · xuất hiện trong '+topics.length+' bài, đầu tiên là “'+esc(first.t)+'”'+(learned?' · <span style="color:var(--good);font-weight:700">Đã học</span>':"")+'</p></a>'+
+      '<p class="meta">'+grammarStageLabel(g)+' · '+GROUPS[first.g].name+' · '+g.lv+' · xuất hiện trong '+topics.length+' bài, đầu tiên là “'+esc(first.t)+'”'+(learned?' · <span style="color:var(--good);font-weight:700">Đã học</span>':"")+'</p></a>'+
       '<button class="btn '+(learned?"doneBtn":"ghost")+'" data-action="toggleGrammar" data-id="'+g.id+'" aria-pressed="'+learned+'">'+icon("check",15)+(learned?"Đã học":"Đánh dấu đã học")+'</button>'+
       '<a class="chev" href="#/topic/'+first.id+'/grammar" aria-label="Học chuyên đề trong bài '+esc(first.t)+'">'+icon("chevR",20)+'</a></article>';
+    });
+    h+='</section>';
   });
-  return h+'</section>';
+  if(!q){
+    h+='<h2 class="roadGroupTitle">Giai đoạn 4 — Chia sẻ và phân tích</h2>'+
+      '<p class="roadGroupSub">Không có chuyên đề ngữ pháp mới ở giai đoạn này, vì toàn bộ ngữ pháp đã được kiện toàn ở Giai đoạn 3. Thời gian dành cho thảo luận nói, viết phân tích, mở rộng từ trung cấp/sau trung cấp và sửa lỗi ngữ pháp phát sinh.</p>'+
+      '<section class="card empty rise" style="margin-top:6px"><h3>Ngữ pháp đã kiện toàn ở Giai đoạn 3</h3><p>Ở Giai đoạn 4, mỗi bài chỉ dùng phần ngữ pháp để tra cứu và sửa lỗi khi thảo luận, viết. Hoàn thành cổng Giai đoạn 4 ở trang chủ để tự đánh giá khả năng chia sẻ và phân tích.</p><a class="btn" href="#/">Về bản đồ 4 giai đoạn</a></section>';
+  }
+  return h;
 }
 function reviewItems(){
   var items=[];
@@ -1319,7 +1481,18 @@ document.addEventListener("click",function(e){
   else if(a==="focus"){state.focus=el.getAttribute("data-lang");save();ui.practice=null;rerender();}
   else if(a==="rpLang"){ui.rpLang=el.getAttribute("data-lang");rerender();}
   else if(a==="group"){ui.group=el.getAttribute("data-group");rerender();}
-  else if(a==="clearSearch"){ui.query="";ui.group="all";rerender();}
+  else if(a==="stageFilter"){
+    ui.stage=el.getAttribute("data-stage");rerender();
+    var tools=document.getElementById("topicTools");
+    if(tools&&el.classList.contains("stageGo"))tools.scrollIntoView({behavior:"auto",block:"start"});
+  }
+  else if(a==="gateToggle"){
+    var gs2=el.getAttribute("data-stage");
+    if(!state.stageGates[gs2])state.stageGates[gs2]=[];
+    toggleInList(state.stageGates[gs2],Number(el.getAttribute("data-index")));
+    save();rerender();
+  }
+  else if(a==="clearSearch"){ui.query="";ui.group="all";ui.stage="all";rerender();}
   else if(a==="clearRoadSearch"){ui.roadQuery="";rerender();}
   else if(a==="toggleVocab"){var tid=el.getAttribute("data-topic");if(!state.vocab[tid])state.vocab[tid]=[];toggleInList(state.vocab[tid],Number(el.getAttribute("data-index")));save();rerender();}
   else if(a==="toggleSentence"){var tid2=el.getAttribute("data-topic");if(!state.sentences[tid2])state.sentences[tid2]=[];toggleInList(state.sentences[tid2],Number(el.getAttribute("data-index")));save();rerender();}
