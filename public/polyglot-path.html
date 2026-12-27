@@ -386,6 +386,8 @@ footer{border-top:1px solid var(--line2);margin-top:48px;padding:20px 0 6px;colo
 .stageTask b{color:var(--gold2)}
 .tag.stageTag{color:var(--gold2);border-color:hsla(40,52%,63%,.6);font-weight:700}
 .topic .top{flex-wrap:wrap}
+.diffReason{font-size:12.5px;color:var(--faint);border-top:1px dashed var(--line2);padding-top:8px}
+.diffReason b{color:var(--gold2);font-weight:600}
 .topic .top .tag{margin-left:0}
 .topic .top .tag.stageTag{margin-left:auto}
 .roadGroupTitle{font-family:var(--font-display);font-size:20px;font-weight:600;margin:28px 0 4px;color:#fff}
@@ -549,20 +551,64 @@ var STAGES=[
   gate:["Trình bày quan điểm và bảo vệ bằng lý do, ví dụ","Phản biện lịch sự và trả lời được câu hỏi ngược","Viết bài phân tích có cấu trúc về một vấn đề bất kỳ","Dùng từ trung cấp/sau trung cấp chính xác theo ngữ cảnh"],
   mission:"Thảo luận 5 phút + viết 250 từ phân tích một vấn đề đi làm/đời sống, tự sửa lỗi sau khi viết."}
 ];
-/* 40 chủ đề chia đều 10/giai đoạn theo độ khó và kỹ năng đầu ra;
-   cùng một mảng đời sống/công việc quay lại ở giai đoạn sau với nhiệm vụ sâu dần. */
-var STAGE_OF={
- "gioi-thieu-ban-than":1,"gia-dinh-que-quan":1,"so-dem-thoi-gian":1,"thoi-tiet-lich-trinh":1,"so-thich-cuoi-tuan":1,
- "mieu-ta-nguoi-do-vat":1,"chao-hoi-tiep-don":1,"mua-sam-sieu-thi":1,"an-uong-nha-hang":1,"di-lai-phuong-tien":1,
- "tim-viec-cv":2,"ngay-dau-di-lam":2,"nhan-chi-dao":2,"hoi-lai-khi-chua-ro":2,"ca-lam-doi-ca":2,
- "xin-nghi-phep":2,"dong-nghiep-cap-tren":2,"thanh-toan-hoa-don":2,"thue-nha-hang-xom":2,"dien-thoai-internet":2,
- "phong-van":3,"thuong-luong-luong":3,"hop-dong-thu-viec":3,"gioi-thieu-kinh-nghiem":3,"bao-cao-tien-do":3,
- "bao-loi-su-co":3,"an-toan-lao-dong":3,"email-tin-nhan":3,"tu-van-san-pham":3,"tinh-huong-khan-cap":3,
- "hop-thao-luan":4,"danh-gia-phan-hoi":4,"thang-tien-dao-tao":4,"bao-gia":4,"khieu-nai":4,
- "ngan-hang-tien-bac":4,"visa-cu-tru":4,"bao-hiem":4,"kham-benh-nha-thuoc":4,"cong-an-giay-to":4
+/* 40 chủ đề xếp theo độ khó thật (không ép đều 10/giai đoạn): GĐ1 10 · GĐ2 10 · GĐ3 16 · GĐ4 4.
+   Chấm theo độ trừu tượng từ vựng, ngữ pháp cần dùng, nghe, số lượt đối đáp, bất ngờ,
+   độ dài chia sẻ, đọc/viết và rủi ro thực tế. Mảng [id, giai đoạn, điểm khó 1–10, lý do] theo đúng thứ tự học. */
+var TOPIC_ORDER=[
+ ["gioi-thieu-ban-than",1,1,"Câu mẫu ngắn, từ cụ thể về bản thân, ít lượt hỏi–đáp."],
+ ["gia-dinh-que-quan",1,1.5,"Từ vựng gia đình quen thuộc, kể ngắn theo mẫu."],
+ ["so-dem-thoi-gian",1,2,"Số, giờ, ngày tháng: nền tảng cho mọi lịch hẹn sau này."],
+ ["thoi-tiet-lich-trinh",1,2,"Nói thời tiết và lịch trình ngày bằng câu hiện tại ngắn."],
+ ["so-thich-cuoi-tuan",1,2.5,"Thích/không thích và kế hoạch cuối tuần, mẫu câu cố định."],
+ ["mieu-ta-nguoi-do-vat",1,2.5,"Tính từ cơ bản miêu tả người và đồ vật quanh mình."],
+ ["mua-sam-sieu-thi",1,3,"Hỏi giá, tìm đồ, thanh toán: tình huống nền, lượt ngắn."],
+ ["an-uong-nha-hang",1,3,"Đặt bàn, gọi món theo mẫu; từ vựng món ăn cụ thể."],
+ ["di-lai-phuong-tien",1,3.5,"Hỏi đường, mua vé; bắt đầu có tình huống lỡ chuyến."],
+ ["dien-thoai-internet",1,3.5,"Sim, gói cước, báo mất mạng ở mức cơ bản, câu ngắn."],
+ ["chao-hoi-tiep-don",2,4,"Chào khách, hỏi nhu cầu, hướng dẫn: ứng phó ngắn nơi làm việc."],
+ ["ngay-dau-di-lam",2,4,"Chào đồng nghiệp, hỏi chỗ ngồi và quy định ngày đầu."],
+ ["hoi-lai-khi-chua-ro",2,4,"Câu cứu hộ để hỏi lại lịch sự, phản xạ nghe sơ cấp."],
+ ["nhan-chi-dao",2,4.5,"Nghe hiểu nhiệm vụ, xác nhận lại và hỏi thời hạn."],
+ ["ca-lam-doi-ca",2,5,"Hỏi lịch ca, xin đổi ca, xác nhận với quản lý."],
+ ["xin-nghi-phep",2,5,"Xin nghỉ, nghỉ ốm và bàn giao ngắn bằng ngữ pháp sơ cấp."],
+ ["thanh-toan-hoa-don",2,5,"Hướng dẫn thanh toán, hóa đơn, xử lý thiếu tiền lẻ."],
+ ["tim-viec-cv",2,5.5,"Đọc tin tuyển dụng, viết CV và thư ứng tuyển ngắn cơ bản."],
+ ["gioi-thieu-kinh-nghiem",2,5.5,"Kể kinh nghiệm ngắn bằng quá khứ sơ cấp, chưa chia sẻ dài."],
+ ["ngan-hang-tien-bac",2,6,"Mở tài khoản, chuyển tiền, hỏi phí ở mức cơ bản."],
+ ["dong-nghiep-cap-tren",3,6.5,"Đối đáp nhiều nhịp với đồng nghiệp và báo cáo cấp trên."],
+ ["email-tin-nhan",3,6.5,"Viết email công việc có cấu trúc, đúng mực, nhiều ngữ cảnh."],
+ ["bao-cao-tien-do",3,7,"Báo cáo đã xong/đang làm/vướng mắc, nối ý nguyên nhân–kết quả."],
+ ["tu-van-san-pham",3,7,"Giới thiệu, so sánh lựa chọn và gợi ý theo nhu cầu khách."],
+ ["thue-nha-hang-xom",3,7,"Hỏi thuê, đặt cọc, điều kiện nhà: nhiều lượt thương lượng nhẹ."],
+ ["kham-benh-nha-thuoc",3,7.5,"Mô tả triệu chứng chính xác, đặt lịch, hiểu hướng dẫn thuốc."],
+ ["bao-loi-su-co",3,7.5,"Báo máy hỏng/sự cố kèm nguyên nhân, mức bất ngờ cao."],
+ ["an-toan-lao-dong",3,8,"Biển báo, bảo hộ, quy trình tai nạn: từ chuyên ngành, rủi ro thật."],
+ ["phong-van",3,8,"Đối đáp nhiều nhịp dưới áp lực, hỏi ngược nhà tuyển dụng."],
+ ["danh-gia-phan-hoi",3,8,"Nhận phản hồi, tự đánh giá, cam kết cải thiện có lý do."],
+ ["hop-thao-luan",3,8.5,"Nêu ý kiến, phản biện nhẹ, chốt kết luận trong cuộc họp."],
+ ["bao-gia",3,8.5,"Giải thích khoản phí, điều kiện thanh toán và giao hàng."],
+ ["thuong-luong-luong",3,9,"Thương lượng lương/phúc lợi lịch sự, điều kiện và nhượng bộ."],
+ ["hop-dong-thu-viec",3,9,"Đọc điều khoản hợp đồng, thử việc, chấm dứt: văn phong pháp lý."],
+ ["visa-cu-tru",3,9,"Gia hạn visa/cư trú, giấy tờ chứng minh: thủ tục nhiều bước."],
+ ["bao-hiem",3,9.5,"Bảo hiểm y tế/trách nhiệm, bồi thường: từ trừu tượng, điều kiện."],
+ ["thang-tien-dao-tao",4,9.5,"Phân tích lộ trình nghề nghiệp, so sánh lựa chọn đào tạo/thăng tiến."],
+ ["khieu-nai",4,10,"Phân tích nguyên nhân khiếu nại, phản biện và đề xuất giải pháp."],
+ ["cong-an-giay-to",4,10,"Trình báo sự việc phức tạp, phân tích trình tự và rủi ro giấy tờ."],
+ ["tinh-huong-khan-cap",4,10,"Ứng phó khẩn cấp rồi phân tích rủi ro, nguyên nhân–kết quả."]
+];
+var STAGE_OF={},ORDER_OF={},DIFF_OF={},REASON_OF={};
+TOPIC_ORDER.forEach(function(m,i){STAGE_OF[m[0]]=m[1];ORDER_OF[m[0]]=i+1;DIFF_OF[m[0]]=m[2];REASON_OF[m[0]]=m[3];});
+var STAGE4_TASK={
+ "thang-tien-dao-tao":"Trình bày và phân tích lộ trình thăng tiến/đào tạo của mình: so sánh ít nhất hai lựa chọn, nêu lý do, điều kiện, rủi ro và kế hoạch 12 tháng bằng nói 5 phút + viết 250 từ.",
+ "khieu-nai":"Phân tích một vụ khiếu nại: trình bày quan điểm hai phía, nguyên nhân gốc, mặt đúng/sai, phản biện lịch sự và đề xuất giải pháp có chi phí–lợi ích bằng nói + viết.",
+ "cong-an-giay-to":"Trình bày mạch lạc một sự việc mất giấy tờ/trình báo phức tạp theo trình tự thời gian, phân tích rủi ro và các bước xử lý; viết bản tường trình có cấu trúc.",
+ "tinh-huong-khan-cap":"Sau phần ứng phó khẩn cấp, phân tích một tình huống nguy hiểm: nguyên nhân, rủi ro, quyết định đúng/sai và bài học phòng ngừa bằng thảo luận nói + viết."
 };
+function diffLabel(d){return d<=3.5?"Dễ":(d<=6?"Trung bình":"Khó");}
+function diffText(topic){var d=DIFF_OF[topic.id];return diffLabel(d)+" · "+d+"/10";}
 function stageOf(topic){return STAGES[(STAGE_OF[topic.id]||1)-1];}
-function topicsInStage(n){return TOPICS.filter(function(t){return STAGE_OF[t.id]===n;});}
+function topicsInStage(n){return TOPICS.filter(function(t){return STAGE_OF[t.id]===n;}).sort(function(a,b){return ORDER_OF[a.id]-ORDER_OF[b.id];});}
+function nextTopic(topic){var id=(TOPIC_ORDER[ORDER_OF[topic.id]]||[])[0];return id?TOPICS.filter(function(t){return t.id===id;})[0]:null;}
 function stageProgress(n){
   var ts=topicsInStage(n);if(!ts.length)return 0;
   var sum=0;ts.forEach(function(t){sum+=progressOf(t);});
@@ -964,7 +1010,7 @@ function viewHome(){
   var learnedWords=0,learnedSent=0,started=0,sum=0;
   TOPICS.forEach(function(t){learnedWords+=(state.vocab[t.id]||[]).length;learnedSent+=(state.sentences[t.id]||[]).length;var p=progressOf(t);sum+=p;if(p>0)started++;});
   var avg=Math.round(sum/TOPICS.length);
-  var list=TOPICS.map(function(t,i){return{t:t,i:i};}).filter(function(x){
+  var list=TOPICS.slice().sort(function(a,b){return ORDER_OF[a.id]-ORDER_OF[b.id];}).map(function(t){return{t:t,i:ORDER_OF[t.id]-1};}).filter(function(x){
     if(ui.stage!=="all"&&STAGE_OF[x.t.id]!==Number(ui.stage))return false;
     if(ui.group!=="all"&&x.t.g!==Number(ui.group))return false;
     return topicMatchesQuery(x.t,ui.query);
@@ -984,7 +1030,7 @@ function viewHome(){
     '<span class="posChip"><b>Tiếng Trung</b> Giai đoạn 1</span>'+
     '<p class="posNote">Ba tiếng học cùng một chủ đề nhưng độ sâu khác nhau theo vị trí hiện tại; tiếng Đức là trọng tâm mặc định, Anh và Trung để đối chiếu, tiếng Trung luôn có chữ Hán + pinyin + nghĩa + audio. Band tiếng Anh ghi trên từng giai đoạn chỉ là quy đổi ước lượng theo năng lực giao tiếp, chưa phải điểm kiểm tra 4 kỹ năng.</p></section>';
   h+='<h2 class="sectionTitle">Bản đồ 4 giai đoạn</h2>'+
-    '<p class="lead">Giai đoạn 2 học ngữ pháp sơ cấp, Giai đoạn 3 học toàn bộ ngữ pháp còn lại, Giai đoạn 4 không học ngữ pháp mới nữa mà chỉ chia sẻ và phân tích. Mỗi giai đoạn có 10 chủ đề và một cổng hoàn thành tự đánh giá; thứ tự là gợi ý, không khóa cứng bài học.</p>'+
+    '<p class="lead">Giai đoạn 2 học ngữ pháp sơ cấp, Giai đoạn 3 học toàn bộ ngữ pháp còn lại, Giai đoạn 4 không học ngữ pháp mới nữa mà chỉ chia sẻ và phân tích. Chủ đề xếp theo độ khó thật nên số lượng không đều: Giai đoạn 1 có 10, Giai đoạn 2 có 10, Giai đoạn 3 có 16 và Giai đoạn 4 có 4 chủ đề phân tích. Mỗi giai đoạn có một cổng hoàn thành tự đánh giá; thứ tự học tăng dần độ khó là gợi ý, không khóa cứng bài học.</p>'+
     '<section class="stageGrid" aria-label="Bốn giai đoạn học">';
   STAGES.forEach(function(st){
     var p=stageProgress(st.n),gd=gateDone(st.n);
@@ -993,7 +1039,7 @@ function viewHome(){
       '<h3>'+esc(st.name)+'</h3><p class="goal">'+esc(st.goal)+'</p>'+
       '<div class="stageMeta"><span><b>Kỹ năng đầu ra:</b> '+esc(st.output)+'</span>'+
       '<span><b>Vai trò ngữ pháp:</b> '+esc(st.grammar)+'</span></div>'+
-      '<div class="prow"><span>10 chủ đề · tiến độ giai đoạn</span><b>'+p+'%</b></div>'+progressBar(p)+
+      '<div class="prow"><span>'+topicsInStage(st.n).length+' chủ đề · tiến độ giai đoạn</span><b>'+p+'%</b></div>'+progressBar(p)+
       '<button class="btn stageGo" data-action="stageFilter" data-stage="'+st.n+'">Vào học Giai đoạn '+st.n+' '+icon("arrow",15)+'</button>'+
       '<div class="gateBox"><div class="gateHead"><span>Cổng hoàn thành Giai đoạn '+st.n+'</span><span>'+gd+'/'+st.gate.length+' mục</span></div>'+
       '<div class="gateList">'+st.gate.map(function(item,i){
@@ -1006,7 +1052,7 @@ function viewHome(){
   h+='<div class="tools" id="topicTools"><div class="searchRow"><label class="search">'+icon("search",19)+'<input id="homeSearch" type="search" placeholder="Tìm chủ đề bằng tiếng Việt, ví dụ: phỏng vấn, thuê nhà, hóa đơn..." value="'+esc(ui.query)+'" aria-label="Tìm kiếm bài học"></label>'+
      '<span class="countPill">'+icon("filter",16)+list.length+' chủ đề</span></div><div class="chips" aria-label="Lọc theo giai đoạn">';
   h+='<button class="chip '+(ui.stage==="all"?"on":"")+'" data-action="stageFilter" data-stage="all">Tất cả giai đoạn</button>';
-  STAGES.forEach(function(st){h+='<button class="chip '+(ui.stage===String(st.n)?"on":"")+'" data-action="stageFilter" data-stage="'+st.n+'">Giai đoạn '+st.n+' · '+st.short+'</button>';});
+  STAGES.forEach(function(st){h+='<button class="chip '+(ui.stage===String(st.n)?"on":"")+'" data-action="stageFilter" data-stage="'+st.n+'">Giai đoạn '+st.n+' · '+st.short+' ('+topicsInStage(st.n).length+' chủ đề)</button>';});
   h+='</div><div class="chips" aria-label="Lọc theo nhóm chủ đề">';
   h+='<button class="chip '+(ui.group==="all"?"on":"")+'" data-action="group" data-group="all">Tất cả nhóm</button>';
   GROUPS.forEach(function(g,i){h+='<button class="chip '+(ui.group===String(i)?"on":"")+'" data-action="group" data-group="'+i+'">'+g.name+'</button>';});
@@ -1018,8 +1064,8 @@ function viewHome(){
     list.forEach(function(x){
       var t=x.t,p=progressOf(t),g=GROUPS[t.g];
       var m=ui.query?searchMatches(t,ui.query)[0]:null;
-      h+='<a class="card topic rise" href="#/topic/'+t.id+'"><div class="top"><span class="num">'+String(x.i+1).padStart(2,"0")+'</span><span class="groupName">'+g.name+'</span><span class="tag stageTag">Giai đoạn '+STAGE_OF[t.id]+'</span><span class="tag lv">'+g.level+'</span></div>'+
-        '<h3>'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p>'+(m?'<div class="match">'+esc(m.kind)+': '+esc(m.main)+'</div>':"")+
+      h+='<a class="card topic rise" href="#/topic/'+t.id+'"><div class="top"><span class="num">'+String(x.i+1).padStart(2,"0")+'</span><span class="groupName">'+g.name+'</span><span class="tag stageTag">Giai đoạn '+STAGE_OF[t.id]+'</span><span class="tag lv">'+diffText(t)+'</span></div>'+
+        '<h3>'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p><div class="diffReason"><b>Vì sao Giai đoạn '+STAGE_OF[t.id]+':</b> '+esc(REASON_OF[t.id])+'</div>'+(m?'<div class="match">'+esc(m.kind)+': '+esc(m.main)+'</div>':"")+
         '<div class="prow"><span>Tiến độ</span><b>'+p+'%</b></div>'+progressBar(p)+
         '<div class="topicFoot"><span class="goTxt">Vào bài học '+icon("arrow",15)+'</span></div></a>';
     });
@@ -1038,7 +1084,7 @@ function viewHome(){
   return h;
 }
 function viewTopic(topic){
-  var g=GROUPS[topic.g],p=progressOf(topic),idx=TOPICS.indexOf(topic),L=lesson(topic),st=stageOf(topic);
+  var g=GROUPS[topic.g],p=progressOf(topic),idx=ORDER_OF[topic.id]-1,L=lesson(topic),st=stageOf(topic);
   var vw=(state.vocab[topic.id]||[]).length,ss=(state.sentences[topic.id]||[]).length,best=state.bestScores[topic.id];
   var objectives=[
     "<b>"+esc(topic.o)+"</b>",
@@ -1048,12 +1094,12 @@ function viewTopic(topic){
     "Hoàn thành <b>13 câu luyện tập</b> và <b>đóng vai 4 lượt</b> để chốt bài ở mức 100%."
   ];
   var h='<div class="topRow"><a class="backLink" href="#/">'+icon("back",16)+' Tất cả chủ đề</a><span class="lessonCount">Bài '+(idx+1)+' / 40</span></div>';
-  h+='<section class="card lessonPanel rise"><div><div class="eyebrow">Bài '+String(idx+1).padStart(2,"0")+' · Giai đoạn '+st.n+' · '+st.short+' · '+g.name+' · '+g.level+'</div>'+
+  h+='<section class="card lessonPanel rise"><div><div class="eyebrow">Bài '+String(idx+1).padStart(2,"0")+' · Giai đoạn '+st.n+' · '+st.short+' · '+g.name+' · Độ khó '+diffText(topic)+'</div>'+
     '<h1>'+esc(topic.t)+'</h1><p class="desc">'+esc(topic.d)+'</p>'+
-    '<div class="stageTask"><b>Nhiệm vụ Giai đoạn '+st.n+' — '+esc(st.name)+':</b> '+esc(st.task)+'<br><b>Ngữ pháp ở giai đoạn này:</b> '+esc(st.grammar)+'</div>'+
+    '<div class="stageTask"><b>Nhiệm vụ Giai đoạn '+st.n+' — '+esc(st.name)+':</b> '+esc(STAGE4_TASK[topic.id]||st.task)+'<br><b>Vì sao chủ đề ở Giai đoạn '+st.n+':</b> '+esc(REASON_OF[topic.id])+'<br><b>Ngữ pháp ở giai đoạn này:</b> '+esc(st.grammar)+'</div>'+
     '<ol class="objectives">'+objectives.map(function(o,i){return '<li><span class="onum">'+(i+1)+'</span><span>'+o+'</span></li>';}).join("")+'</ol></div>'+
     '<aside class="progressPanel"><span class="plab">Tiến độ bài</span><div class="pbig">'+p+'%</div>'+progressBar(p)+
-    '<ul><li><span>Giai đoạn</span><b>'+st.n+' · '+st.short+'</b></li>'+
+    '<ul><li><span>Giai đoạn</span><b>'+st.n+' · '+st.short+'</b></li><li><span>Độ khó</span><b>'+diffText(topic)+'</b></li>'+
     '<li><span>Từ vựng đã học</span><b>'+vw+'/'+L.vocab.length+'</b></li>'+
     '<li><span>Câu lõi đã thuộc</span><b>'+ss+'/'+L.sentences.length+'</b></li>'+
     '<li><span>Ngữ pháp đã học</span><b>'+grammarIdsOf(topic).filter(function(id){return state.grammar.indexOf(id)>=0;}).length+'/3</b></li>'+
@@ -1068,13 +1114,13 @@ function viewTopic(topic){
       '<div class="dfoot"><span class="status '+st+'">'+label+' · '+counts[s.id]+'</span><span class="openTxt">Mở phần này '+icon("arrow",14)+'</span></div></a>';
   });
   h+='</section><div class="pager"><a class="btn ghost" href="#/">'+icon("back",16)+' Về trang chủ</a>';
-  var next=TOPICS[idx+1];
+  var next=nextTopic(topic);
   if(next)h+='<a class="btn" href="#/topic/'+next.id+'">Bài tiếp theo: '+esc(next.t)+' '+icon("arrow",16)+'</a>';
   h+='</div>';
   return h;
 }
 function sectionShell(topic,sec,inner,rightHtml){
-  var idx=SECTIONS.map(function(s){return s.id;}).indexOf(sec.id),ti=TOPICS.indexOf(topic);
+  var idx=SECTIONS.map(function(s){return s.id;}).indexOf(sec.id),ti=ORDER_OF[topic.id]-1;
   var h='<div class="topRow"><a class="backLink" href="#/topic/'+topic.id+'">'+icon("back",16)+' '+esc(topic.t)+'</a><span class="lessonCount">Bài '+(ti+1)+' / 40</span></div>';
   h+='<nav class="tabBar" aria-label="Các phần của bài">'+SECTIONS.map(function(s){
     return '<a href="#/topic/'+topic.id+'/'+s.id+'" class="'+(s.id===sec.id?"on":"")+'"'+(s.id===sec.id?' aria-current="page"':"")+'>'+icon(s.icon,16)+'<span>'+s.short+'</span></a>';
