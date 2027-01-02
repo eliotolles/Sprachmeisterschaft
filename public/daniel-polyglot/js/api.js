@@ -32,4 +32,6 @@ export const api = {
   adminAiConfigs: () => req('/api/core/admin/ai/configs'),
   adminDeepl: () => req('/api/core/admin/deepl/status'),
   adminRouting: () => req('/api/core/admin/ai/routing'),
+  getState: keys => req(`/api/core/state?keys=${encodeURIComponent(keys.join(','))}`),
+  putState: (name, value, version) => req('/api/core/state', { method: 'PUT', body: JSON.stringify({ name, value, version }) }),
 };

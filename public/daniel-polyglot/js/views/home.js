@@ -1,5 +1,5 @@
 import { S, esc, srsDue } from '../store.js';
-import { LANGS, LESSONS, loadVideos } from '../lessons.js';
+import { LANGS, LESSONS, VIDEO_LEVELS, CURRENT_VIDEO_LEVEL, loadVideoManifest, loadVideos, loadRecommendedVideos, fmtTime } from '../lessons.js';
 
 const ROADMAP = {
   en: ['A1 Foundation', 'A2 Everyday', 'B1 Work & Travel', 'B2 IELTS 6.5', 'C1 IELTS 7.0+', 'C2 Mastery'],
@@ -7,10 +7,12 @@ const ROADMAP = {
   de: ['A1', 'A2', 'B1 telc', 'B2 telc', 'C1', 'C2'],
 };
 export function videoCard(v) {
+  const level = String(v.level || '').replace(/^HSK(\d)$/, 'HSK $1');
   return `<a class="vcard" href="#/video/${esc(v.id)}">
     <img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg">
-    <div class="pad"><span class="badge">${esc(LANGS[v.lang].name)} · ${esc(v.level)}</span>
-    <h3>${esc(v.title)}</h3><p class="muted small">${esc(v.topic)}</p></div></a>`;
+    <div class="pad"><span class="badge">${esc(LANGS[v.lang].name)} · ${esc(level)}</span>
+    ${v.durationSec ? `<span class="badge">${fmtTime(v.durationSec)}</span>` : ''}
+    <h3>${esc(v.title)}</h3><p class="muted small">${esc(v.topic || '')}${v.channel ? ` · ${esc(v.channel)}` : ''}</p></div></a>`;
 }
 export function homeView() {
   const st = S();
@@ -37,15 +39,22 @@ export function homeView() {
     <h2>Hôm nay</h2><div class="row">${today}</div>
     <h2>Video gợi ý <span class="muted small">(phát nhúng ngay trong app)</span></h2>
     <div class="row" id="home-videos"><p class="muted">Đang tải thư viện video…</p></div>
-    <div class="notice"><strong>Giai đoạn 1:</strong> mỗi tiếng có 1 bài mẫu tích hợp đầy đủ để anh duyệt chuẩn nội dung.
-    Lộ trình tới cấp cao nhất (Anh/Đức C2, Trung HSK 7–9) đã có khung; nội dung các cấp còn lại đang biên soạn, chưa hiển thị số liệu giả.</div>`,
-    bind(el) { loadVideos().then(vs => { const n = el.querySelector('#home-videos'); if (n) n.innerHTML = vs.map(videoCard).join('') || '<p class="muted">Chưa có video.</p>'; }); } };
+    <div class="notice" id="library-note">Đang kiểm tra quy mô thư viện video phân cấp…</div>`,
+    bind(el) {
+      Promise.all([loadVideoManifest(), loadRecommendedVideos(6)]).then(([manifest, vs]) => {
+        const n = el.querySelector('#home-videos');
+        if (n) n.innerHTML = vs.map(videoCard).join('') || '<p class="muted">Chưa có video.</p>';
+        const note = el.querySelector('#library-note');
+        if (note) note.innerHTML = `<strong>Thư viện video:</strong> ${manifest.total || vs.length} video đã kiểm tra metadata/embed, chia theo cấp và chủ đề. ` +
+          `Gợi ý hôm nay lấy từ cấp hiện tại của anh: English A1, 中文 HSK 1, Deutsch B1. <a href="#/video">Mở toàn bộ thư viện</a>.`;
+      });
+    } };
 }
 export function programView(lang) {
   const l = LANGS[lang], L = LESSONS[lang], st = S(), p = st.progress[lang];
   const road = ROADMAP[lang].map((r, i) => `<div class="card" style="margin:0;${i === 0 || (lang === 'de' && i === 2) ? 'border-color:var(--accent)' : ''}">
     <h3 style="margin:.2rem 0">${esc(r)}</h3>
-    <p class="muted small">${(lang === 'de' && i === 2) || (lang !== 'de' && i === 0) ? 'Bài mẫu giai đoạn 1 đã sẵn sàng bên dưới.' : 'Đang biên soạn theo giáo trình — chưa mở.'}</p></div>`).join('');
+    <p class="muted small">${(lang === 'de' && i === 2) || (lang !== 'de' && i === 0) ? 'Bài tích hợp hiện tại đã sẵn sàng bên dưới.' : 'Đang biên soạn theo giáo trình — chưa mở.'}</p></div>`).join('');
   return { html: `
     <section class="hero"><div class="eyebrow">${esc(l.level)}</div>
       <h1 class="${lang === 'zh' ? 'zh' : ''}">${esc(l.native)}</h1><p>${esc(l.tag)}. Mục tiêu: ${esc(st.goals[lang] || '')}</p>
@@ -53,8 +62,16 @@ export function programView(lang) {
       <p><a class="btn" href="#/lesson/${lang}">Bài hôm nay: ${esc(L.titleVi)}</a>
       <a class="btn ghost" href="#/video">Thư viện video</a> <a class="btn ghost" href="#/read/${lang}">Đọc truyện</a></p></section>
     <h2>Lộ trình</h2><div class="row">${road}</div>
-    <h2>Video ${esc(l.name)}</h2><div class="row" id="prog-videos"><p class="muted">Đang tải…</p></div>`,
-    bind(el) { loadVideos().then(vs => { const n = el.querySelector('#prog-videos'); if (n) n.innerHTML = vs.filter(v => v.lang === lang).map(videoCard).join(''); }); } };
+    <h2>Video ${esc(l.name)} theo cấp</h2><div id="prog-videos"><p class="muted">Đang tải…</p></div>`,
+    bind(el) {
+      Promise.all([loadVideoManifest(), loadVideos(lang, CURRENT_VIDEO_LEVEL[lang])]).then(([manifest, vs]) => {
+        const n = el.querySelector('#prog-videos');
+        if (!n) return;
+        const counts = VIDEO_LEVELS[lang].map(lv =>
+          `<span class="badge">${String(lv).replace(/^HSK(\d)$/, 'HSK $1')}: ${manifest.levels?.[lang]?.[lv]?.count ?? 0}</span>`).join(' ');
+        n.innerHTML = `<p class="chiprow">${counts}</p><h3>Gợi ý cấp hiện tại</h3><div class="row">${vs.slice(0, 12).map(videoCard).join('')}</div>`;
+      });
+    } };
 }
 export function progressView() {
   const st = S();

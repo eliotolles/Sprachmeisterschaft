@@ -213,7 +213,7 @@ export function readerView(lang) {
   const L = LESSONS[lang];
   return { html: `<section class="hero"><div class="eyebrow">Đọc · ${esc(LANGS[lang].name)} · ${esc(L.level)}</div>
     <h1 class="${lang === 'zh' ? 'zh' : ''}">${esc(L.reading.title)}</h1>
-    <p>Bấm bất kỳ từ/chữ nào để tra ngay. Bôi đen một cụm để tra cả cụm. Truyện phân cấp tự biên soạn cho bài mẫu giai đoạn 1.</p></section>
+    <p>Bấm bất kỳ từ/chữ nào để tra ngay. Bôi đen một cụm để tra cả cụm. Truyện phân cấp tự biên soạn theo bài tích hợp.</p></section>
     <article class="card"><div class="reader ${lang === 'zh' ? 'zh' : ''}">${L.reading.paragraphs.map(p => `<p>${clickable(p, lang)}</p>`).join('')}</div>
     <p class="muted"><strong>Tóm tắt:</strong> ${esc(L.reading.viSummary)}</p>
     <button class="btn small" type="button" id="reader-aloud">▶ Đọc toàn bài (TTS)</button>

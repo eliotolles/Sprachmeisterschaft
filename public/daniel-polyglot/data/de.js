@@ -4,7 +4,7 @@ export const lessonDE = {
   title: 'Der erste Arbeitstag — ein Problem melden',
   titleVi: 'Ngày đầu đi làm — báo cáo một sự cố',
   goal: 'Chào hỏi đồng nghiệp, nhận hướng dẫn, và báo cáo rõ ràng khi máy/thiết bị có vấn đề: chuyện gì xảy ra, từ khi nào, đã thử gì, cần ai giúp.',
-  minutes: 45, videoId: 'pL11TdDUF70',
+  minutes: 45, videoId: 'QcZZCs_jWro',
   vocab: [
     ['der erste Arbeitstag','—','n.','ngày làm việc đầu tiên','am ersten Arbeitstag','Heute ist mein erster Arbeitstag.','Hôm nay là ngày làm việc đầu tiên của tôi.'],
     ['sich vorstellen','stellt sich vor','v.','tự giới thiệu','sich kurz vorstellen','Ich möchte mich kurz vorstellen.','Tôi muốn giới thiệu ngắn gọn về mình.'],

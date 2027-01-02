@@ -4,7 +4,7 @@ export const lessonEN = {
   title: 'First Day at Work — Understanding Instructions',
   titleVi: 'Ngày đầu đi làm — hiểu và xác nhận chỉ dẫn',
   goal: 'Giới thiệu bản thân, hỏi lại khi chưa hiểu, xác nhận thứ tự công việc (first / then / after that) và báo khi xong hoặc cần thêm thời gian.',
-  minutes: 40, videoId: 'zhXSGlzTyBU',
+  minutes: 40, videoId: 'K5GJt-CRiFk',
   vocab: [
     ['first day','/fɜːst deɪ/','n.','ngày đầu tiên','my first day at work','Today is my first day at work.','Hôm nay là ngày đầu tiên tôi đi làm.'],
     ['new here','/njuː hɪə/','phrase','mới ở đây','I am new here','Hi, I am new here.','Chào, tôi mới ở đây.'],
