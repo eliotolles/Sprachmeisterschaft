@@ -1,5 +1,5 @@
 import {fetchPlaylist} from './playlist-backend.js';
-import { DANIEL_POLYGLOT_STATE_KEYS } from './daniel-polyglot.js';
+import { DANIEL_POLYGLOT_STATE_KEYS, handleDanielCore, verifyDanielTotpGate } from './daniel-polyglot.js';
 import {installTelcBundle} from './telc-bundle.js';
 import {renameCollection} from './collections.js';
 import {enrichDictionaryWord} from './dictionary-enrichment.js';
@@ -107,6 +107,8 @@ async function auth(request, env, path) {
       throw coreError(401, 'INVALID_CREDENTIALS', 'Email hoặc mật khẩu không chính xác.');
     }
     if (existing.blocked) throw coreError(403, 'ACCOUNT_BLOCKED', 'Tài khoản đang bị khóa.');
+    const totpGate = await verifyDanielTotpGate(env, existing.id, data.totp);
+    if (totpGate.required && !totpGate.ok) throw coreError(401, totpGate.code, totpGate.code === 'TOTP_REQUIRED' ? 'Tài khoản bật 2FA: nhập mã 6 số (hoặc mã khôi phục) để đăng nhập.' : 'Mã 2FA không đúng.');
     return issueSession(env, existing);
   }
   if (data.password.length < 8) throw coreError(400, 'AUTH_INPUT', 'Mật khẩu mới cần ít nhất 8 ký tự.');
@@ -147,16 +149,17 @@ export async function handleElioCore(request, env) {
   if (env.ELIO_CORE_ENABLED !== 'true') return json({ code: 'CORE_DISABLED', error: 'Core migration chưa được kích hoạt.' }, 503);
   try {
     if (!['GET', 'HEAD'].includes(request.method) && request.headers.get('Origin') !== url.origin) throw coreError(403, 'ORIGIN', 'Origin không hợp lệ.');
+    if (path.startsWith('/api/core/daniel/')) return await handleDanielCore(request, env, { json, body, throttle, authenticate, issueSession, publicUser, cookieValue });
     if (path === '/api/core/auth/google/start' && request.method === 'POST') {
       await throttle(env,'core-google:'+await digest(request.headers.get('CF-Connecting-IP')||'unknown'),20,60000);const input=await body(request,1000);const user=input.link===true?await authenticate(request,env):null;
       if(user&&request.headers.get('X-Elio-User')!==user.id)throw coreError(409,'ACCOUNT_CHANGED','Tài khoản đã thay đổi.');
-      const result=await startGoogleAuth(request,env,input,user);return json({url:result.url},200,{'Set-Cookie':result.cookie});
+      const result=await startGoogleAuth(request,env,input,user);const response=json({url:result.url},200,{'Set-Cookie':result.cookie});if(input.returnTo==='daniel')response.headers.append('Set-Cookie','__Host-daniel_return=1; Path=/api/core/auth/google; HttpOnly; Secure; SameSite=Lax; Max-Age=600');return response;
     }
     if (path === '/api/core/auth/google/callback' && request.method === 'GET') {
-      let destination,sessionCookie=null;
-      try{const user=await completeGoogleAuth(request,env),session=await issueSession(env,user);sessionCookie=session.headers.get('Set-Cookie');destination=publicUser(user).role==='admin'?'/#/admin':'/#/';}
-      catch(error){const allowed=['GOOGLE_NOT_LINKED','GOOGLE_ALREADY_LINKED','GOOGLE_STATE','ACCOUNT_BLOCKED','GOOGLE_NOT_CONFIGURED','GOOGLE_IDENTITY'];const code=allowed.includes(error.code)?error.code:'GOOGLE_IDENTITY';destination='/#/login?coreAuthError='+code;}
-      const headers=new Headers({'Location':new URL(destination,request.url).href,'Cache-Control':'no-store','Referrer-Policy':'no-referrer'});if(sessionCookie)headers.append('Set-Cookie',sessionCookie);headers.append('Set-Cookie',googleStateCookie('',0));return new Response(null,{status:303,headers});
+      let destination,sessionCookie=null;const danielReturn=/(?:^|;\s*)__Host-daniel_return=1(?:;|$)/.test(request.headers.get('Cookie')||'');
+      try{const user=await completeGoogleAuth(request,env),session=await issueSession(env,user);sessionCookie=session.headers.get('Set-Cookie');destination=danielReturn?'/daniel-polyglot/#/auth':publicUser(user).role==='admin'?'/#/admin':'/#/';}
+      catch(error){const allowed=['GOOGLE_NOT_LINKED','GOOGLE_ALREADY_LINKED','GOOGLE_STATE','ACCOUNT_BLOCKED','GOOGLE_NOT_CONFIGURED','GOOGLE_IDENTITY'];const code=allowed.includes(error.code)?error.code:'GOOGLE_IDENTITY';destination=(danielReturn?'/daniel-polyglot/#/auth?coreAuthError=':'/#/login?coreAuthError=')+code;}
+      const headers=new Headers({'Location':new URL(destination,request.url).href,'Cache-Control':'no-store','Referrer-Policy':'no-referrer'});if(sessionCookie)headers.append('Set-Cookie',sessionCookie);headers.append('Set-Cookie',googleStateCookie('',0));if(danielReturn)headers.append('Set-Cookie','__Host-daniel_return=; Path=/api/core/auth/google; HttpOnly; Secure; SameSite=Lax; Max-Age=0');return new Response(null,{status:303,headers});
     }
     if (['/api/core/auth/login', '/api/core/auth/register'].includes(path)) return await auth(request, env, path);
     const user = await authenticate(request, env);

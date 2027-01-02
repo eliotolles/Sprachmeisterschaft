@@ -1,0 +1,5442 @@
+{
+  "lang": "zh",
+  "version": "1.0.0",
+  "topics": [
+    {
+      "id": "zh-hsk1-01",
+      "level": 1,
+      "order": 1,
+      "globalOrder": 1,
+      "difficultyScore": 101,
+      "titleVi": "Chào hỏi và giới thiệu",
+      "titleZh": "你好，自我介绍",
+      "pinyin": "nǐ hǎo, zìwǒ jièshào",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về chào hỏi và giới thiệu.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về chào hỏi và giới thiệu."
+      ],
+      "videoIds": [
+        "8MTp5dZoFGM"
+      ],
+      "readingId": "zh-hsk1-01-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 42
+      }
+    },
+    {
+      "id": "zh-hsk1-02",
+      "level": 1,
+      "order": 2,
+      "globalOrder": 2,
+      "difficultyScore": 102,
+      "titleVi": "Số, giờ và ngày",
+      "titleZh": "数字、时间、日期",
+      "pinyin": "shùzì, shíjiān, rìqī",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về số, giờ và ngày.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về số, giờ và ngày."
+      ],
+      "videoIds": [
+        "nQ8KqkVIb1k"
+      ],
+      "readingId": "zh-hsk1-02-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 37
+      }
+    },
+    {
+      "id": "zh-hsk1-03",
+      "level": 1,
+      "order": 3,
+      "globalOrder": 3,
+      "difficultyScore": 103,
+      "titleVi": "Gia đình",
+      "titleZh": "家庭",
+      "pinyin": "jiātíng",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về gia đình.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về gia đình."
+      ],
+      "videoIds": [
+        "wXMWRJ7ppyI"
+      ],
+      "readingId": "zh-hsk1-03-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 39
+      }
+    },
+    {
+      "id": "zh-hsk1-04",
+      "level": 1,
+      "order": 4,
+      "globalOrder": 4,
+      "difficultyScore": 104,
+      "titleVi": "Ăn uống",
+      "titleZh": "吃饭喝水",
+      "pinyin": "chīfàn hēshuǐ",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về ăn uống.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về ăn uống."
+      ],
+      "videoIds": [
+        "gu-wyNCLwbc"
+      ],
+      "readingId": "zh-hsk1-04-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 37
+      }
+    },
+    {
+      "id": "zh-hsk1-05",
+      "level": 1,
+      "order": 5,
+      "globalOrder": 5,
+      "difficultyScore": 105,
+      "titleVi": "Mua sắm",
+      "titleZh": "买东西",
+      "pinyin": "mǎi dōngxi",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về mua sắm.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về mua sắm."
+      ],
+      "videoIds": [
+        "RYOM9AUoue4"
+      ],
+      "readingId": "zh-hsk1-05-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 40
+      }
+    },
+    {
+      "id": "zh-hsk1-06",
+      "level": 1,
+      "order": 6,
+      "globalOrder": 6,
+      "difficultyScore": 106,
+      "titleVi": "Nhà ở",
+      "titleZh": "住在家里",
+      "pinyin": "zhù zài jiālǐ",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về nhà ở.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về nhà ở."
+      ],
+      "videoIds": [
+        "-FN_dRl59k0"
+      ],
+      "readingId": "zh-hsk1-06-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 39
+      }
+    },
+    {
+      "id": "zh-hsk1-07",
+      "level": 1,
+      "order": 7,
+      "globalOrder": 7,
+      "difficultyScore": 107,
+      "titleVi": "Đi lại",
+      "titleZh": "坐车出行",
+      "pinyin": "zuòchē chūxíng",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về đi lại.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về đi lại."
+      ],
+      "videoIds": [
+        "OV-F8JI9r9U"
+      ],
+      "readingId": "zh-hsk1-07-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 36
+      }
+    },
+    {
+      "id": "zh-hsk1-08",
+      "level": 1,
+      "order": 8,
+      "globalOrder": 8,
+      "difficultyScore": 108,
+      "titleVi": "Công việc đầu tiên",
+      "titleZh": "第一份工作",
+      "pinyin": "dì-yī fèn gōngzuò",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về công việc đầu tiên.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về công việc đầu tiên."
+      ],
+      "videoIds": [
+        "tcIHMDVTowI"
+      ],
+      "readingId": "zh-hsk1-08-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 45
+      }
+    },
+    {
+      "id": "zh-hsk1-09",
+      "level": 1,
+      "order": 9,
+      "globalOrder": 9,
+      "difficultyScore": 109,
+      "titleVi": "Sức khỏe",
+      "titleZh": "身体健康",
+      "pinyin": "shēntǐ jiànkāng",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về sức khỏe.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về sức khỏe."
+      ],
+      "videoIds": [
+        "U4wIM8kQ27c"
+      ],
+      "readingId": "zh-hsk1-09-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 41
+      }
+    },
+    {
+      "id": "zh-hsk1-10",
+      "level": 1,
+      "order": 10,
+      "globalOrder": 10,
+      "difficultyScore": 110,
+      "titleVi": "Điện thoại và lịch hẹn",
+      "titleZh": "打电话，约时间",
+      "pinyin": "dǎ diànhuà, yuē shíjiān",
+      "outcomes": [
+        "Nghe: nghe câu ngắn chậm về điện thoại và lịch hẹn.",
+        "Nói: nói hỏi–đáp 3–5 lượt; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc biển hiệu/tin nhắn ngắn; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết thông tin cá nhân về điện thoại và lịch hẹn."
+      ],
+      "videoIds": [
+        "laAw5Lws7Wo"
+      ],
+      "readingId": "zh-hsk1-10-reading-1",
+      "counts": {
+        "vocab": 30,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 43
+      }
+    },
+    {
+      "id": "zh-hsk2-01",
+      "level": 2,
+      "order": 1,
+      "globalOrder": 11,
+      "difficultyScore": 201,
+      "titleVi": "Sinh hoạt hằng ngày",
+      "titleZh": "日常生活",
+      "pinyin": "rìcháng shēnghuó",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về sinh hoạt hằng ngày.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về sinh hoạt hằng ngày."
+      ],
+      "videoIds": [
+        "1Zh9-AVACAI"
+      ],
+      "readingId": "zh-hsk2-01-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 29
+      }
+    },
+    {
+      "id": "zh-hsk2-02",
+      "level": 2,
+      "order": 2,
+      "globalOrder": 12,
+      "difficultyScore": 202,
+      "titleVi": "Thời tiết",
+      "titleZh": "天气",
+      "pinyin": "tiānqì",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về thời tiết.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về thời tiết."
+      ],
+      "videoIds": [
+        "o0n4B5hA1Z8"
+      ],
+      "readingId": "zh-hsk2-02-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 31
+      }
+    },
+    {
+      "id": "zh-hsk2-03",
+      "level": 2,
+      "order": 3,
+      "globalOrder": 13,
+      "difficultyScore": 203,
+      "titleVi": "Mua hàng và trả giá",
+      "titleZh": "买东西，讲价",
+      "pinyin": "mǎi dōngxi, jiǎngjià",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về mua hàng và trả giá.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về mua hàng và trả giá."
+      ],
+      "videoIds": [
+        "Fym3l08fNMU"
+      ],
+      "readingId": "zh-hsk2-03-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 29
+      }
+    },
+    {
+      "id": "zh-hsk2-04",
+      "level": 2,
+      "order": 4,
+      "globalOrder": 14,
+      "difficultyScore": 204,
+      "titleVi": "Nhà hàng",
+      "titleZh": "在饭馆吃饭",
+      "pinyin": "zài fànguǎn chīfàn",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về nhà hàng.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về nhà hàng."
+      ],
+      "videoIds": [
+        "Khb_4WyGncU"
+      ],
+      "readingId": "zh-hsk2-04-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 31
+      }
+    },
+    {
+      "id": "zh-hsk2-05",
+      "level": 2,
+      "order": 5,
+      "globalOrder": 15,
+      "difficultyScore": 205,
+      "titleVi": "Phương tiện",
+      "titleZh": "交通工具",
+      "pinyin": "jiāotōng gōngjù",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về phương tiện.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về phương tiện."
+      ],
+      "videoIds": [
+        "IEFPcSfGL7Q"
+      ],
+      "readingId": "zh-hsk2-05-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 29
+      }
+    },
+    {
+      "id": "zh-hsk2-06",
+      "level": 2,
+      "order": 6,
+      "globalOrder": 16,
+      "difficultyScore": 206,
+      "titleVi": "Hỏi đường",
+      "titleZh": "问路",
+      "pinyin": "wèn lù",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về hỏi đường.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về hỏi đường."
+      ],
+      "videoIds": [
+        "p51qUZXAIxA"
+      ],
+      "readingId": "zh-hsk2-06-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 25
+      }
+    },
+    {
+      "id": "zh-hsk2-07",
+      "level": 2,
+      "order": 7,
+      "globalOrder": 17,
+      "difficultyScore": 207,
+      "titleVi": "Khám bệnh",
+      "titleZh": "看病",
+      "pinyin": "kàn bìng",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về khám bệnh.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về khám bệnh."
+      ],
+      "videoIds": [
+        "iKY_oYPzZkk"
+      ],
+      "readingId": "zh-hsk2-07-reading-1",
+      "counts": {
+        "vocab": 20,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 31
+      }
+    },
+    {
+      "id": "zh-hsk2-08",
+      "level": 2,
+      "order": 8,
+      "globalOrder": 18,
+      "difficultyScore": 208,
+      "titleVi": "Công việc và ca làm",
+      "titleZh": "工作和班次",
+      "pinyin": "gōngzuò hé bāncì",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về công việc và ca làm.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về công việc và ca làm."
+      ],
+      "videoIds": [
+        "u10M5uDxngs"
+      ],
+      "readingId": "zh-hsk2-08-reading-1",
+      "counts": {
+        "vocab": 19,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 29
+      }
+    },
+    {
+      "id": "zh-hsk2-09",
+      "level": 2,
+      "order": 9,
+      "globalOrder": 19,
+      "difficultyScore": 209,
+      "titleVi": "Du lịch ngắn",
+      "titleZh": "短途旅行",
+      "pinyin": "duǎntú lǚxíng",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về du lịch ngắn.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về du lịch ngắn."
+      ],
+      "videoIds": [
+        "bq6CqXpfwuM"
+      ],
+      "readingId": "zh-hsk2-09-reading-1",
+      "counts": {
+        "vocab": 19,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 28
+      }
+    },
+    {
+      "id": "zh-hsk2-10",
+      "level": 2,
+      "order": 10,
+      "globalOrder": 20,
+      "difficultyScore": 210,
+      "titleVi": "Kế hoạch cuối tuần",
+      "titleZh": "周末计划",
+      "pinyin": "zhōumò jìhuà",
+      "outcomes": [
+        "Nghe: nghe trao đổi quen thuộc về kế hoạch cuối tuần.",
+        "Nói: nói về sinh hoạt và kế hoạch; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc thông báo/lịch trình; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết tin nhắn 40–80 chữ về kế hoạch cuối tuần."
+      ],
+      "videoIds": [
+        "Vg6WAmEiMOs"
+      ],
+      "readingId": "zh-hsk2-10-reading-1",
+      "counts": {
+        "vocab": 19,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 31
+      }
+    },
+    {
+      "id": "zh-hsk3-01",
+      "level": 3,
+      "order": 1,
+      "globalOrder": 21,
+      "difficultyScore": 301,
+      "titleVi": "Phỏng vấn",
+      "titleZh": "面试",
+      "pinyin": "miànshì",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về phỏng vấn.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về phỏng vấn."
+      ],
+      "videoIds": [
+        "qkUq7mVhaZE"
+      ],
+      "readingId": "zh-hsk3-01-reading-1",
+      "counts": {
+        "vocab": 36,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 61
+      }
+    },
+    {
+      "id": "zh-hsk3-02",
+      "level": 3,
+      "order": 2,
+      "globalOrder": 22,
+      "difficultyScore": 302,
+      "titleVi": "Nhận việc, ngày đầu đi làm",
+      "titleZh": "上班第一天",
+      "pinyin": "shàngbān dì-yī tiān",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về nhận việc, ngày đầu đi làm.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về nhận việc, ngày đầu đi làm."
+      ],
+      "videoIds": [
+        "LYTfpyAU6X4"
+      ],
+      "readingId": "zh-hsk3-02-reading-1",
+      "counts": {
+        "vocab": 36,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 62
+      }
+    },
+    {
+      "id": "zh-hsk3-03",
+      "level": 3,
+      "order": 3,
+      "globalOrder": 23,
+      "difficultyScore": 303,
+      "titleVi": "An toàn",
+      "titleZh": "安全",
+      "pinyin": "ānquán",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về an toàn.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về an toàn."
+      ],
+      "videoIds": [
+        "Ha7EIAyn-sk"
+      ],
+      "readingId": "zh-hsk3-03-reading-1",
+      "counts": {
+        "vocab": 36,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 58
+      }
+    },
+    {
+      "id": "zh-hsk3-04",
+      "level": 3,
+      "order": 4,
+      "globalOrder": 24,
+      "difficultyScore": 304,
+      "titleVi": "Thuê nhà",
+      "titleZh": "租房",
+      "pinyin": "zūfáng",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về thuê nhà.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về thuê nhà."
+      ],
+      "videoIds": [
+        "TlFJ0yIlDmg"
+      ],
+      "readingId": "zh-hsk3-04-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 59
+      }
+    },
+    {
+      "id": "zh-hsk3-05",
+      "level": 3,
+      "order": 5,
+      "globalOrder": 25,
+      "difficultyScore": 305,
+      "titleVi": "Ngân hàng",
+      "titleZh": "银行",
+      "pinyin": "yínháng",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về ngân hàng.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về ngân hàng."
+      ],
+      "videoIds": [
+        "XGNBZ8_pxUk"
+      ],
+      "readingId": "zh-hsk3-05-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 54
+      }
+    },
+    {
+      "id": "zh-hsk3-06",
+      "level": 3,
+      "order": 6,
+      "globalOrder": 26,
+      "difficultyScore": 306,
+      "titleVi": "Bưu điện và gửi hàng",
+      "titleZh": "邮局，寄快递",
+      "pinyin": "yóujú, jì kuàidì",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về bưu điện và gửi hàng.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về bưu điện và gửi hàng."
+      ],
+      "videoIds": [
+        "ZmqCie0eQbc"
+      ],
+      "readingId": "zh-hsk3-06-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 53
+      }
+    },
+    {
+      "id": "zh-hsk3-07",
+      "level": 3,
+      "order": 7,
+      "globalOrder": 27,
+      "difficultyScore": 307,
+      "titleVi": "Bệnh viện",
+      "titleZh": "医院",
+      "pinyin": "yīyuàn",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về bệnh viện.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về bệnh viện."
+      ],
+      "videoIds": [
+        "PVVFoHw3FH0"
+      ],
+      "readingId": "zh-hsk3-07-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 57
+      }
+    },
+    {
+      "id": "zh-hsk3-08",
+      "level": 3,
+      "order": 8,
+      "globalOrder": 28,
+      "difficultyScore": 308,
+      "titleVi": "Trường học",
+      "titleZh": "学校",
+      "pinyin": "xuéxiào",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về trường học.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về trường học."
+      ],
+      "videoIds": [
+        "DSFbK9qlq3k"
+      ],
+      "readingId": "zh-hsk3-08-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 54
+      }
+    },
+    {
+      "id": "zh-hsk3-09",
+      "level": 3,
+      "order": 9,
+      "globalOrder": 29,
+      "difficultyScore": 309,
+      "titleVi": "Thể thao",
+      "titleZh": "运动",
+      "pinyin": "yùndòng",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về thể thao.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về thể thao."
+      ],
+      "videoIds": [
+        "rFaUTrhom5Y"
+      ],
+      "readingId": "zh-hsk3-09-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 59
+      }
+    },
+    {
+      "id": "zh-hsk3-10",
+      "level": 3,
+      "order": 10,
+      "globalOrder": 30,
+      "difficultyScore": 310,
+      "titleVi": "Internet và điện thoại",
+      "titleZh": "上网，用手机",
+      "pinyin": "shàngwǎng, yòng shǒujī",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về internet và điện thoại.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về internet và điện thoại."
+      ],
+      "videoIds": [
+        "ynOBSTGv54c"
+      ],
+      "readingId": "zh-hsk3-10-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 56
+      }
+    },
+    {
+      "id": "zh-hsk3-11",
+      "level": 3,
+      "order": 11,
+      "globalOrder": 31,
+      "difficultyScore": 311,
+      "titleVi": "Du lịch",
+      "titleZh": "旅行",
+      "pinyin": "lǚxíng",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về du lịch.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về du lịch."
+      ],
+      "videoIds": [
+        "yfESzaDx7ZY"
+      ],
+      "readingId": "zh-hsk3-11-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 58
+      }
+    },
+    {
+      "id": "zh-hsk3-12",
+      "level": 3,
+      "order": 12,
+      "globalOrder": 32,
+      "difficultyScore": 312,
+      "titleVi": "Cảm xúc",
+      "titleZh": "心情，感受",
+      "pinyin": "xīnqíng, gǎnshòu",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về cảm xúc.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về cảm xúc."
+      ],
+      "videoIds": [
+        "gr-PvRnUIjA"
+      ],
+      "readingId": "zh-hsk3-12-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 53
+      }
+    },
+    {
+      "id": "zh-hsk3-13",
+      "level": 3,
+      "order": 13,
+      "globalOrder": 33,
+      "difficultyScore": 313,
+      "titleVi": "So sánh và lựa chọn",
+      "titleZh": "比较和选择",
+      "pinyin": "bǐjiào hé xuǎnzé",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về so sánh và lựa chọn.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về so sánh và lựa chọn."
+      ],
+      "videoIds": [
+        "BXol9Oc_KGM"
+      ],
+      "readingId": "zh-hsk3-13-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 54
+      }
+    },
+    {
+      "id": "zh-hsk3-14",
+      "level": 3,
+      "order": 14,
+      "globalOrder": 34,
+      "difficultyScore": 314,
+      "titleVi": "Báo sự cố",
+      "titleZh": "报告问题",
+      "pinyin": "bàogào wèntí",
+      "outcomes": [
+        "Nghe: nghe hội thoại đời sống/công việc về báo sự cố.",
+        "Nói: kể việc đã xảy ra 2 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc email/thông báo 300–500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết đoạn 100–150 chữ về báo sự cố."
+      ],
+      "videoIds": [
+        "nADiMLoiiqY"
+      ],
+      "readingId": "zh-hsk3-14-reading-1",
+      "counts": {
+        "vocab": 35,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 57
+      }
+    },
+    {
+      "id": "zh-hsk4-01",
+      "level": 4,
+      "order": 1,
+      "globalOrder": 35,
+      "difficultyScore": 401,
+      "titleVi": "Họp nhóm",
+      "titleZh": "小组开会",
+      "pinyin": "xiǎozǔ kāihuì",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về họp nhóm.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về họp nhóm."
+      ],
+      "videoIds": [
+        "dXR3AaVzBBc"
+      ],
+      "readingId": "zh-hsk4-01-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 85
+      }
+    },
+    {
+      "id": "zh-hsk4-02",
+      "level": 4,
+      "order": 2,
+      "globalOrder": 36,
+      "difficultyScore": 402,
+      "titleVi": "Khách hàng",
+      "titleZh": "客户",
+      "pinyin": "kèhù",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về khách hàng.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về khách hàng."
+      ],
+      "videoIds": [
+        "OO3ZP_a1DJE"
+      ],
+      "readingId": "zh-hsk4-02-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 88
+      }
+    },
+    {
+      "id": "zh-hsk4-03",
+      "level": 4,
+      "order": 3,
+      "globalOrder": 37,
+      "difficultyScore": 403,
+      "titleVi": "Sản xuất và chất lượng",
+      "titleZh": "生产和质量",
+      "pinyin": "shēngchǎn hé zhìliàng",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về sản xuất và chất lượng.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về sản xuất và chất lượng."
+      ],
+      "videoIds": [
+        "Obq2wr3Oz3o"
+      ],
+      "readingId": "zh-hsk4-03-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 90
+      }
+    },
+    {
+      "id": "zh-hsk4-04",
+      "level": 4,
+      "order": 4,
+      "globalOrder": 38,
+      "difficultyScore": 404,
+      "titleVi": "Lịch trình dự án",
+      "titleZh": "项目日程",
+      "pinyin": "xiàngmù rìchéng",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về lịch trình dự án.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về lịch trình dự án."
+      ],
+      "videoIds": [
+        "E2i8jESK1kM"
+      ],
+      "readingId": "zh-hsk4-04-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 78
+      }
+    },
+    {
+      "id": "zh-hsk4-05",
+      "level": 4,
+      "order": 5,
+      "globalOrder": 39,
+      "difficultyScore": 405,
+      "titleVi": "Nhà ở và hợp đồng",
+      "titleZh": "住房和合同",
+      "pinyin": "zhùfáng hé hétong",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về nhà ở và hợp đồng.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về nhà ở và hợp đồng."
+      ],
+      "videoIds": [
+        "f5aWjCiGdT0"
+      ],
+      "readingId": "zh-hsk4-05-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 78
+      }
+    },
+    {
+      "id": "zh-hsk4-06",
+      "level": 4,
+      "order": 6,
+      "globalOrder": 40,
+      "difficultyScore": 406,
+      "titleVi": "Giáo dục",
+      "titleZh": "教育",
+      "pinyin": "jiàoyù",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về giáo dục.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về giáo dục."
+      ],
+      "videoIds": [
+        "B0wfGY7xwi8"
+      ],
+      "readingId": "zh-hsk4-06-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 82
+      }
+    },
+    {
+      "id": "zh-hsk4-07",
+      "level": 4,
+      "order": 7,
+      "globalOrder": 41,
+      "difficultyScore": 407,
+      "titleVi": "Môi trường",
+      "titleZh": "环境",
+      "pinyin": "huánjìng",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về môi trường.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về môi trường."
+      ],
+      "videoIds": [
+        "fP2WVeMxRJE"
+      ],
+      "readingId": "zh-hsk4-07-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 84
+      }
+    },
+    {
+      "id": "zh-hsk4-08",
+      "level": 4,
+      "order": 8,
+      "globalOrder": 42,
+      "difficultyScore": 408,
+      "titleVi": "Công nghệ",
+      "titleZh": "科技",
+      "pinyin": "kējì",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về công nghệ.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về công nghệ."
+      ],
+      "videoIds": [
+        "Q1FO6dr5T_Y"
+      ],
+      "readingId": "zh-hsk4-08-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 82
+      }
+    },
+    {
+      "id": "zh-hsk4-09",
+      "level": 4,
+      "order": 9,
+      "globalOrder": 43,
+      "difficultyScore": 409,
+      "titleVi": "Văn hóa",
+      "titleZh": "文化",
+      "pinyin": "wénhuà",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về văn hóa.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về văn hóa."
+      ],
+      "videoIds": [
+        "SrMD4UoQVzc"
+      ],
+      "readingId": "zh-hsk4-09-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 74
+      }
+    },
+    {
+      "id": "zh-hsk4-10",
+      "level": 4,
+      "order": 10,
+      "globalOrder": 44,
+      "difficultyScore": 410,
+      "titleVi": "Du lịch độc lập",
+      "titleZh": "自助旅行",
+      "pinyin": "zìzhù lǚxíng",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về du lịch độc lập.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về du lịch độc lập."
+      ],
+      "videoIds": [
+        "7s1LXQM0cW4"
+      ],
+      "readingId": "zh-hsk4-10-reading-1",
+      "counts": {
+        "vocab": 50,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 82
+      }
+    },
+    {
+      "id": "zh-hsk4-11",
+      "level": 4,
+      "order": 11,
+      "globalOrder": 45,
+      "difficultyScore": 411,
+      "titleVi": "Sức khỏe",
+      "titleZh": "健康",
+      "pinyin": "jiànkāng",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về sức khỏe.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về sức khỏe."
+      ],
+      "videoIds": [
+        "wZDej3Logc4"
+      ],
+      "readingId": "zh-hsk4-11-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 74
+      }
+    },
+    {
+      "id": "zh-hsk4-12",
+      "level": 4,
+      "order": 12,
+      "globalOrder": 46,
+      "difficultyScore": 412,
+      "titleVi": "Tài chính cá nhân",
+      "titleZh": "个人理财",
+      "pinyin": "gèrén lǐcái",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về tài chính cá nhân.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về tài chính cá nhân."
+      ],
+      "videoIds": [
+        "2JOOR366FYg"
+      ],
+      "readingId": "zh-hsk4-12-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 80
+      }
+    },
+    {
+      "id": "zh-hsk4-13",
+      "level": 4,
+      "order": 13,
+      "globalOrder": 47,
+      "difficultyScore": 413,
+      "titleVi": "Truyền thông",
+      "titleZh": "媒体",
+      "pinyin": "méitǐ",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về truyền thông.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về truyền thông."
+      ],
+      "videoIds": [
+        "l6kBSvtuc_8"
+      ],
+      "readingId": "zh-hsk4-13-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 85
+      }
+    },
+    {
+      "id": "zh-hsk4-14",
+      "level": 4,
+      "order": 14,
+      "globalOrder": 48,
+      "difficultyScore": 414,
+      "titleVi": "Quan hệ công sở",
+      "titleZh": "职场关系",
+      "pinyin": "zhíchǎng guānxì",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về quan hệ công sở.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về quan hệ công sở."
+      ],
+      "videoIds": [
+        "-fi4dHqaif8"
+      ],
+      "readingId": "zh-hsk4-14-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 79
+      }
+    },
+    {
+      "id": "zh-hsk4-15",
+      "level": 4,
+      "order": 15,
+      "globalOrder": 49,
+      "difficultyScore": 415,
+      "titleVi": "Khiếu nại",
+      "titleZh": "投诉",
+      "pinyin": "tóusù",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về khiếu nại.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về khiếu nại."
+      ],
+      "videoIds": [
+        "OhicosGMdHA"
+      ],
+      "readingId": "zh-hsk4-15-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 83
+      }
+    },
+    {
+      "id": "zh-hsk4-16",
+      "level": 4,
+      "order": 16,
+      "globalOrder": 50,
+      "difficultyScore": 416,
+      "titleVi": "Đàm phán cơ bản",
+      "titleZh": "基本谈判",
+      "pinyin": "jīběn tánpàn",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về đàm phán cơ bản.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về đàm phán cơ bản."
+      ],
+      "videoIds": [
+        "KgJd80BrD3Q"
+      ],
+      "readingId": "zh-hsk4-16-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 83
+      }
+    },
+    {
+      "id": "zh-hsk4-17",
+      "level": 4,
+      "order": 17,
+      "globalOrder": 51,
+      "difficultyScore": 417,
+      "titleVi": "Đào tạo",
+      "titleZh": "培训",
+      "pinyin": "péixùn",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về đào tạo.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về đào tạo."
+      ],
+      "videoIds": [
+        "XBr_XERk9hs"
+      ],
+      "readingId": "zh-hsk4-17-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 82
+      }
+    },
+    {
+      "id": "zh-hsk4-18",
+      "level": 4,
+      "order": 18,
+      "globalOrder": 52,
+      "difficultyScore": 418,
+      "titleVi": "An toàn lao động",
+      "titleZh": "劳动安全",
+      "pinyin": "láodòng ānquán",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về an toàn lao động.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về an toàn lao động."
+      ],
+      "videoIds": [
+        "wI68UlrcrgM"
+      ],
+      "readingId": "zh-hsk4-18-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 81
+      }
+    },
+    {
+      "id": "zh-hsk4-19",
+      "level": 4,
+      "order": 19,
+      "globalOrder": 53,
+      "difficultyScore": 419,
+      "titleVi": "Đời sống đô thị",
+      "titleZh": "城市生活",
+      "pinyin": "chéngshì shēnghuó",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về đời sống đô thị.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về đời sống đô thị."
+      ],
+      "videoIds": [
+        "rloQEKYUnQY"
+      ],
+      "readingId": "zh-hsk4-19-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 78
+      }
+    },
+    {
+      "id": "zh-hsk4-20",
+      "level": 4,
+      "order": 20,
+      "globalOrder": 54,
+      "difficultyScore": 420,
+      "titleVi": "Kế hoạch nghề nghiệp",
+      "titleZh": "职业计划",
+      "pinyin": "zhíyè jìhuà",
+      "outcomes": [
+        "Nghe: nghe một lượt ý chính và chi tiết về kế hoạch nghề nghiệp.",
+        "Nói: trình bày 3 phút, phản biện nhẹ; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 600–900 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết email/báo cáo 200–300 chữ về kế hoạch nghề nghiệp."
+      ],
+      "videoIds": [
+        "rTOwIJeG7sM"
+      ],
+      "readingId": "zh-hsk4-20-reading-1",
+      "counts": {
+        "vocab": 49,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 80
+      }
+    },
+    {
+      "id": "zh-hsk5-01",
+      "level": 5,
+      "order": 1,
+      "globalOrder": 55,
+      "difficultyScore": 501,
+      "titleVi": "Quản lý",
+      "titleZh": "管理",
+      "pinyin": "guǎnlǐ",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về quản lý.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về quản lý."
+      ],
+      "videoIds": [
+        "hpsznB9L0Xo"
+      ],
+      "readingId": "zh-hsk5-01-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 111
+      }
+    },
+    {
+      "id": "zh-hsk5-02",
+      "level": 5,
+      "order": 2,
+      "globalOrder": 56,
+      "difficultyScore": 502,
+      "titleVi": "Kinh doanh",
+      "titleZh": "做生意",
+      "pinyin": "zuò shēngyì",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về kinh doanh.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về kinh doanh."
+      ],
+      "videoIds": [
+        "J2jP5IfOfFg"
+      ],
+      "readingId": "zh-hsk5-02-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk5-03",
+      "level": 5,
+      "order": 3,
+      "globalOrder": 57,
+      "difficultyScore": 503,
+      "titleVi": "Thương mại điện tử",
+      "titleZh": "电子商务",
+      "pinyin": "diànzǐ shāngwù",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về thương mại điện tử.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về thương mại điện tử."
+      ],
+      "videoIds": [
+        "tjOxjK4ikUI"
+      ],
+      "readingId": "zh-hsk5-03-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk5-04",
+      "level": 5,
+      "order": 4,
+      "globalOrder": 58,
+      "difficultyScore": 504,
+      "titleVi": "Logistics",
+      "titleZh": "物流",
+      "pinyin": "wùliú",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về logistics.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về logistics."
+      ],
+      "videoIds": [
+        "rFkzf8oF5ks"
+      ],
+      "readingId": "zh-hsk5-04-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 96
+      }
+    },
+    {
+      "id": "zh-hsk5-05",
+      "level": 5,
+      "order": 5,
+      "globalOrder": 59,
+      "difficultyScore": 505,
+      "titleVi": "Nhân sự",
+      "titleZh": "人力资源",
+      "pinyin": "rénlì zīyuán",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về nhân sự.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về nhân sự."
+      ],
+      "videoIds": [
+        "kAipr0h8ByQ"
+      ],
+      "readingId": "zh-hsk5-05-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 111
+      }
+    },
+    {
+      "id": "zh-hsk5-06",
+      "level": 5,
+      "order": 6,
+      "globalOrder": 60,
+      "difficultyScore": 506,
+      "titleVi": "Pháp luật đời sống",
+      "titleZh": "生活中的法律",
+      "pinyin": "shēnghuó zhōng de fǎlǜ",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về pháp luật đời sống.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về pháp luật đời sống."
+      ],
+      "videoIds": [
+        "mU70846MI4A"
+      ],
+      "readingId": "zh-hsk5-06-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 111
+      }
+    },
+    {
+      "id": "zh-hsk5-07",
+      "level": 5,
+      "order": 7,
+      "globalOrder": 61,
+      "difficultyScore": 507,
+      "titleVi": "Y tế",
+      "titleZh": "医疗",
+      "pinyin": "yīliáo",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về y tế.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về y tế."
+      ],
+      "videoIds": [
+        "HVMlXBMpFEc"
+      ],
+      "readingId": "zh-hsk5-07-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 111
+      }
+    },
+    {
+      "id": "zh-hsk5-08",
+      "level": 5,
+      "order": 8,
+      "globalOrder": 62,
+      "difficultyScore": 508,
+      "titleVi": "Khoa học phổ thông",
+      "titleZh": "科普",
+      "pinyin": "kēpǔ",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về khoa học phổ thông.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về khoa học phổ thông."
+      ],
+      "videoIds": [
+        "1tcFC7dzx4o"
+      ],
+      "readingId": "zh-hsk5-08-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk5-09",
+      "level": 5,
+      "order": 9,
+      "globalOrder": 63,
+      "difficultyScore": 509,
+      "titleVi": "Lịch sử",
+      "titleZh": "历史",
+      "pinyin": "lìshì",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về lịch sử.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về lịch sử."
+      ],
+      "videoIds": [
+        "Uhvp1tTryWE"
+      ],
+      "readingId": "zh-hsk5-09-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk5-10",
+      "level": 5,
+      "order": 10,
+      "globalOrder": 64,
+      "difficultyScore": 510,
+      "titleVi": "Nghệ thuật",
+      "titleZh": "艺术",
+      "pinyin": "yìshù",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về nghệ thuật.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về nghệ thuật."
+      ],
+      "videoIds": [
+        "oJdfQ9Nvsa0"
+      ],
+      "readingId": "zh-hsk5-10-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 115
+      }
+    },
+    {
+      "id": "zh-hsk5-11",
+      "level": 5,
+      "order": 11,
+      "globalOrder": 65,
+      "difficultyScore": 511,
+      "titleVi": "Báo chí",
+      "titleZh": "新闻媒体",
+      "pinyin": "xīnwén méitǐ",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về báo chí.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về báo chí."
+      ],
+      "videoIds": [
+        "aX-qaYy2TU4"
+      ],
+      "readingId": "zh-hsk5-11-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk5-12",
+      "level": 5,
+      "order": 12,
+      "globalOrder": 66,
+      "difficultyScore": 512,
+      "titleVi": "Đại học",
+      "titleZh": "大学",
+      "pinyin": "dàxué",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về đại học.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về đại học."
+      ],
+      "videoIds": [
+        "8hiwg0Ggrq8"
+      ],
+      "readingId": "zh-hsk5-12-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk5-13",
+      "level": 5,
+      "order": 13,
+      "globalOrder": 67,
+      "difficultyScore": 513,
+      "titleVi": "Môi trường và năng lượng",
+      "titleZh": "环境与能源",
+      "pinyin": "huánjìng yǔ néngyuán",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về môi trường và năng lượng.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về môi trường và năng lượng."
+      ],
+      "videoIds": [
+        "go1WkERFIoE"
+      ],
+      "readingId": "zh-hsk5-13-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk5-14",
+      "level": 5,
+      "order": 14,
+      "globalOrder": 68,
+      "difficultyScore": 514,
+      "titleVi": "Đô thị hóa",
+      "titleZh": "城市化",
+      "pinyin": "chéngshìhuà",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về đô thị hóa.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về đô thị hóa."
+      ],
+      "videoIds": [
+        "jDp_PS0NCOk"
+      ],
+      "readingId": "zh-hsk5-14-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 105
+      }
+    },
+    {
+      "id": "zh-hsk5-15",
+      "level": 5,
+      "order": 15,
+      "globalOrder": 69,
+      "difficultyScore": 515,
+      "titleVi": "Tiêu dùng",
+      "titleZh": "消费",
+      "pinyin": "xiāofèi",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về tiêu dùng.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về tiêu dùng."
+      ],
+      "videoIds": [
+        "ENq65yFhvPY"
+      ],
+      "readingId": "zh-hsk5-15-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 104
+      }
+    },
+    {
+      "id": "zh-hsk5-16",
+      "level": 5,
+      "order": 16,
+      "globalOrder": 70,
+      "difficultyScore": 516,
+      "titleVi": "Du lịch văn hóa",
+      "titleZh": "文化旅游",
+      "pinyin": "wénhuà lǚyóu",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về du lịch văn hóa.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về du lịch văn hóa."
+      ],
+      "videoIds": [
+        "6hdbmr2YT0I",
+        "8bE2zw0hA2w",
+        "dUnIbOl6NZk",
+        "fcZ2zimZLaQ",
+        "1SWP7EpCvz4"
+      ],
+      "readingId": "zh-hsk5-16-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk5-17",
+      "level": 5,
+      "order": 17,
+      "globalOrder": 71,
+      "difficultyScore": 517,
+      "titleVi": "Thể thao chuyên nghiệp",
+      "titleZh": "职业体育",
+      "pinyin": "zhíyè tǐyù",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về thể thao chuyên nghiệp.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về thể thao chuyên nghiệp."
+      ],
+      "videoIds": [
+        "vOPCG8d3o48"
+      ],
+      "readingId": "zh-hsk5-17-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 116
+      }
+    },
+    {
+      "id": "zh-hsk5-18",
+      "level": 5,
+      "order": 18,
+      "globalOrder": 72,
+      "difficultyScore": 518,
+      "titleVi": "Tâm lý",
+      "titleZh": "心理",
+      "pinyin": "xīnlǐ",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về tâm lý.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về tâm lý."
+      ],
+      "videoIds": [
+        "dCShnYgRURQ"
+      ],
+      "readingId": "zh-hsk5-18-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 99
+      }
+    },
+    {
+      "id": "zh-hsk5-19",
+      "level": 5,
+      "order": 19,
+      "globalOrder": 73,
+      "difficultyScore": 519,
+      "titleVi": "Quan hệ quốc tế phổ thông",
+      "titleZh": "国际关系入门",
+      "pinyin": "guójì guānxì rùmén",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về quan hệ quốc tế phổ thông.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về quan hệ quốc tế phổ thông."
+      ],
+      "videoIds": [
+        "LX566-ksBeY"
+      ],
+      "readingId": "zh-hsk5-19-reading-1",
+      "counts": {
+        "vocab": 66,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 115
+      }
+    },
+    {
+      "id": "zh-hsk5-20",
+      "level": 5,
+      "order": 20,
+      "globalOrder": 74,
+      "difficultyScore": 520,
+      "titleVi": "Doanh nghiệp",
+      "titleZh": "企业",
+      "pinyin": "qǐyè",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về doanh nghiệp.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về doanh nghiệp."
+      ],
+      "videoIds": [
+        "Ua9di_mzmkQ"
+      ],
+      "readingId": "zh-hsk5-20-reading-1",
+      "counts": {
+        "vocab": 65,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 116
+      }
+    },
+    {
+      "id": "zh-hsk5-21",
+      "level": 5,
+      "order": 21,
+      "globalOrder": 75,
+      "difficultyScore": 521,
+      "titleVi": "Phỏng vấn sâu",
+      "titleZh": "深度访谈",
+      "pinyin": "shēndù fǎngtán",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về phỏng vấn sâu.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về phỏng vấn sâu."
+      ],
+      "videoIds": [
+        "N-YoIbr6-1Q"
+      ],
+      "readingId": "zh-hsk5-21-reading-1",
+      "counts": {
+        "vocab": 65,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk5-22",
+      "level": 5,
+      "order": 22,
+      "globalOrder": 76,
+      "difficultyScore": 522,
+      "titleVi": "Thuyết trình",
+      "titleZh": "演讲汇报",
+      "pinyin": "yǎnjiǎng huìbào",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về thuyết trình.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về thuyết trình."
+      ],
+      "videoIds": [
+        "A4vAdiZ1_dI"
+      ],
+      "readingId": "zh-hsk5-22-reading-1",
+      "counts": {
+        "vocab": 65,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk5-23",
+      "level": 5,
+      "order": 23,
+      "globalOrder": 77,
+      "difficultyScore": 523,
+      "titleVi": "Tranh luận",
+      "titleZh": "辩论讨论",
+      "pinyin": "biànlùn tǎolùn",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về tranh luận.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về tranh luận."
+      ],
+      "videoIds": [
+        "vwXrAYVgIyg"
+      ],
+      "readingId": "zh-hsk5-23-reading-1",
+      "counts": {
+        "vocab": 65,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 111
+      }
+    },
+    {
+      "id": "zh-hsk5-24",
+      "level": 5,
+      "order": 24,
+      "globalOrder": 78,
+      "difficultyScore": 524,
+      "titleVi": "Viết ứng dụng",
+      "titleZh": "应用文写作",
+      "pinyin": "yìngyòngwén xiězuò",
+      "outcomes": [
+        "Nghe: nghe tin/phỏng vấn về viết ứng dụng.",
+        "Nói: thuyết trình 4–5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc báo/truyện 1.000–1.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết 300–500 chữ có cấu trúc về viết ứng dụng."
+      ],
+      "videoIds": [
+        "sBWl2fCYErc"
+      ],
+      "readingId": "zh-hsk5-24-reading-1",
+      "counts": {
+        "vocab": 65,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 106
+      }
+    },
+    {
+      "id": "zh-hsk6-01",
+      "level": 6,
+      "order": 1,
+      "globalOrder": 79,
+      "difficultyScore": 601,
+      "titleVi": "Kinh tế",
+      "titleZh": "经济",
+      "pinyin": "jīngjì",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về kinh tế.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về kinh tế."
+      ],
+      "videoIds": [
+        "okYBEv0KUaU"
+      ],
+      "readingId": "zh-hsk6-01-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk6-02",
+      "level": 6,
+      "order": 2,
+      "globalOrder": 80,
+      "difficultyScore": 602,
+      "titleVi": "Chính sách",
+      "titleZh": "政策",
+      "pinyin": "zhèngcè",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về chính sách.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về chính sách."
+      ],
+      "videoIds": [
+        "hQvXhdKepkw"
+      ],
+      "readingId": "zh-hsk6-02-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk6-03",
+      "level": 6,
+      "order": 3,
+      "globalOrder": 81,
+      "difficultyScore": 603,
+      "titleVi": "Khoa học",
+      "titleZh": "科学",
+      "pinyin": "kēxué",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về khoa học.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về khoa học."
+      ],
+      "videoIds": [
+        "UvbozJxtVvs"
+      ],
+      "readingId": "zh-hsk6-03-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk6-04",
+      "level": 6,
+      "order": 4,
+      "globalOrder": 82,
+      "difficultyScore": 604,
+      "titleVi": "Công nghệ mới",
+      "titleZh": "新技术",
+      "pinyin": "xīn jìshù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về công nghệ mới.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về công nghệ mới."
+      ],
+      "videoIds": [
+        "_iYriNedOdA"
+      ],
+      "readingId": "zh-hsk6-04-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk6-05",
+      "level": 6,
+      "order": 5,
+      "globalOrder": 83,
+      "difficultyScore": 605,
+      "titleVi": "Y học",
+      "titleZh": "医学",
+      "pinyin": "yīxué",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về y học.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về y học."
+      ],
+      "videoIds": [
+        "WoyG7pa93HE"
+      ],
+      "readingId": "zh-hsk6-05-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 112
+      }
+    },
+    {
+      "id": "zh-hsk6-06",
+      "level": 6,
+      "order": 6,
+      "globalOrder": 84,
+      "difficultyScore": 606,
+      "titleVi": "Pháp luật",
+      "titleZh": "法律",
+      "pinyin": "fǎlǜ",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về pháp luật.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về pháp luật."
+      ],
+      "videoIds": [
+        "wcsex3kcQEY"
+      ],
+      "readingId": "zh-hsk6-06-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 108
+      }
+    },
+    {
+      "id": "zh-hsk6-07",
+      "level": 6,
+      "order": 7,
+      "globalOrder": 85,
+      "difficultyScore": 607,
+      "titleVi": "Giáo dục",
+      "titleZh": "教育",
+      "pinyin": "jiàoyù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về giáo dục.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về giáo dục."
+      ],
+      "videoIds": [
+        "4PjOaMjIUqI"
+      ],
+      "readingId": "zh-hsk6-07-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 108
+      }
+    },
+    {
+      "id": "zh-hsk6-08",
+      "level": 6,
+      "order": 8,
+      "globalOrder": 86,
+      "difficultyScore": 608,
+      "titleVi": "Văn hóa và triết học nhập môn",
+      "titleZh": "文化与哲学入门",
+      "pinyin": "wénhuà yǔ zhéxué rùmén",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về văn hóa và triết học nhập môn.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về văn hóa và triết học nhập môn."
+      ],
+      "videoIds": [
+        "ozgnq-pmneY"
+      ],
+      "readingId": "zh-hsk6-08-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 108
+      }
+    },
+    {
+      "id": "zh-hsk6-09",
+      "level": 6,
+      "order": 9,
+      "globalOrder": 87,
+      "difficultyScore": 609,
+      "titleVi": "Lịch sử hiện đại",
+      "titleZh": "现代历史",
+      "pinyin": "xiàndài lìshì",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về lịch sử hiện đại.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về lịch sử hiện đại."
+      ],
+      "videoIds": [
+        "e6mcsD308Zg"
+      ],
+      "readingId": "zh-hsk6-09-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 102
+      }
+    },
+    {
+      "id": "zh-hsk6-10",
+      "level": 6,
+      "order": 10,
+      "globalOrder": 88,
+      "difficultyScore": 610,
+      "titleVi": "Môi trường",
+      "titleZh": "环境",
+      "pinyin": "huánjìng",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về môi trường.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về môi trường."
+      ],
+      "videoIds": [
+        "_tU2ndo01KY"
+      ],
+      "readingId": "zh-hsk6-10-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk6-11",
+      "level": 6,
+      "order": 11,
+      "globalOrder": 89,
+      "difficultyScore": 611,
+      "titleVi": "Truyền thông",
+      "titleZh": "传媒",
+      "pinyin": "chuánméi",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về truyền thông.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về truyền thông."
+      ],
+      "videoIds": [
+        "ERPf3TbiK0E"
+      ],
+      "readingId": "zh-hsk6-11-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk6-12",
+      "level": 6,
+      "order": 12,
+      "globalOrder": 90,
+      "difficultyScore": 612,
+      "titleVi": "Doanh nghiệp",
+      "titleZh": "企业经营",
+      "pinyin": "qǐyè jīngyíng",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về doanh nghiệp.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về doanh nghiệp."
+      ],
+      "videoIds": [
+        "ywJLiq9IYTM"
+      ],
+      "readingId": "zh-hsk6-12-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 105
+      }
+    },
+    {
+      "id": "zh-hsk6-13",
+      "level": 6,
+      "order": 13,
+      "globalOrder": 91,
+      "difficultyScore": 613,
+      "titleVi": "Quản trị",
+      "titleZh": "管理学",
+      "pinyin": "guǎnlǐxué",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về quản trị.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về quản trị."
+      ],
+      "videoIds": [
+        "EGlM7oN9XBY"
+      ],
+      "readingId": "zh-hsk6-13-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 116
+      }
+    },
+    {
+      "id": "zh-hsk6-14",
+      "level": 6,
+      "order": 14,
+      "globalOrder": 92,
+      "difficultyScore": 614,
+      "titleVi": "Lao động",
+      "titleZh": "劳动与就业",
+      "pinyin": "láodòng yǔ jiùyè",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về lao động.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về lao động."
+      ],
+      "videoIds": [
+        "r-Fu93DYD18"
+      ],
+      "readingId": "zh-hsk6-14-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk6-15",
+      "level": 6,
+      "order": 15,
+      "globalOrder": 93,
+      "difficultyScore": 615,
+      "titleVi": "Quốc tế",
+      "titleZh": "国际事务",
+      "pinyin": "guójì shìwù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về quốc tế.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về quốc tế."
+      ],
+      "videoIds": [
+        "b3X9c9X11fU"
+      ],
+      "readingId": "zh-hsk6-15-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 113
+      }
+    },
+    {
+      "id": "zh-hsk6-16",
+      "level": 6,
+      "order": 16,
+      "globalOrder": 94,
+      "difficultyScore": 616,
+      "titleVi": "Nghệ thuật",
+      "titleZh": "艺术",
+      "pinyin": "yìshù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về nghệ thuật.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về nghệ thuật."
+      ],
+      "videoIds": [
+        "ut_jtAVNVZg"
+      ],
+      "readingId": "zh-hsk6-16-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk6-17",
+      "level": 6,
+      "order": 17,
+      "globalOrder": 95,
+      "difficultyScore": 617,
+      "titleVi": "Văn học",
+      "titleZh": "文学",
+      "pinyin": "wénxué",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về văn học.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về văn học."
+      ],
+      "videoIds": [
+        "e9vYrIBDglg"
+      ],
+      "readingId": "zh-hsk6-17-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk6-18",
+      "level": 6,
+      "order": 18,
+      "globalOrder": 96,
+      "difficultyScore": 618,
+      "titleVi": "Xã hội",
+      "titleZh": "社会",
+      "pinyin": "shèhuì",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về xã hội.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về xã hội."
+      ],
+      "videoIds": [
+        "u9s5u3TsfC8"
+      ],
+      "readingId": "zh-hsk6-18-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 106
+      }
+    },
+    {
+      "id": "zh-hsk6-19",
+      "level": 6,
+      "order": 19,
+      "globalOrder": 97,
+      "difficultyScore": 619,
+      "titleVi": "Gia đình hiện đại",
+      "titleZh": "现代家庭",
+      "pinyin": "xiàndài jiātíng",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về gia đình hiện đại.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về gia đình hiện đại."
+      ],
+      "videoIds": [
+        "xMyJYctCzKM"
+      ],
+      "readingId": "zh-hsk6-19-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 91
+      }
+    },
+    {
+      "id": "zh-hsk6-20",
+      "level": 6,
+      "order": 20,
+      "globalOrder": 98,
+      "difficultyScore": 620,
+      "titleVi": "Đạo đức công nghệ",
+      "titleZh": "科技伦理",
+      "pinyin": "kējì lúnlǐ",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về đạo đức công nghệ.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về đạo đức công nghệ."
+      ],
+      "videoIds": [
+        "o4GO6737pyI"
+      ],
+      "readingId": "zh-hsk6-20-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk6-21",
+      "level": 6,
+      "order": 21,
+      "globalOrder": 99,
+      "difficultyScore": 621,
+      "titleVi": "Dữ liệu",
+      "titleZh": "数据",
+      "pinyin": "shùjù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về dữ liệu.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về dữ liệu."
+      ],
+      "videoIds": [
+        "MazHOrQ0XU8"
+      ],
+      "readingId": "zh-hsk6-21-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk6-22",
+      "level": 6,
+      "order": 22,
+      "globalOrder": 100,
+      "difficultyScore": 622,
+      "titleVi": "Khí hậu",
+      "titleZh": "气候变化",
+      "pinyin": "qìhòu biànhuà",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về khí hậu.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về khí hậu."
+      ],
+      "videoIds": [
+        "Ky9QbBs_Ymg"
+      ],
+      "readingId": "zh-hsk6-22-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk6-23",
+      "level": 6,
+      "order": 23,
+      "globalOrder": 101,
+      "difficultyScore": 623,
+      "titleVi": "Thành phố",
+      "titleZh": "城市发展",
+      "pinyin": "chéngshì fāzhǎn",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về thành phố.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về thành phố."
+      ],
+      "videoIds": [
+        "j50kbS04_vg"
+      ],
+      "readingId": "zh-hsk6-23-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk6-24",
+      "level": 6,
+      "order": 24,
+      "globalOrder": 102,
+      "difficultyScore": 624,
+      "titleVi": "Nông thôn",
+      "titleZh": "农村",
+      "pinyin": "nóngcūn",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về nông thôn.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về nông thôn."
+      ],
+      "videoIds": [
+        "NtVQaFut-0g"
+      ],
+      "readingId": "zh-hsk6-24-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk6-25",
+      "level": 6,
+      "order": 25,
+      "globalOrder": 103,
+      "difficultyScore": 625,
+      "titleVi": "Di sản",
+      "titleZh": "文化遗产",
+      "pinyin": "wénhuà yíchǎn",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về di sản.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về di sản."
+      ],
+      "videoIds": [
+        "WB9XTERyTuo"
+      ],
+      "readingId": "zh-hsk6-25-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 102
+      }
+    },
+    {
+      "id": "zh-hsk6-26",
+      "level": 6,
+      "order": 26,
+      "globalOrder": 104,
+      "difficultyScore": 626,
+      "titleVi": "Thể thao",
+      "titleZh": "体育",
+      "pinyin": "tǐyù",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về thể thao.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về thể thao."
+      ],
+      "videoIds": [
+        "XZoio--NlXo"
+      ],
+      "readingId": "zh-hsk6-26-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk6-27",
+      "level": 6,
+      "order": 27,
+      "globalOrder": 105,
+      "difficultyScore": 627,
+      "titleVi": "Tâm lý học",
+      "titleZh": "心理学",
+      "pinyin": "xīnlǐxué",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về tâm lý học.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về tâm lý học."
+      ],
+      "videoIds": [
+        "4OEG33NfEK0"
+      ],
+      "readingId": "zh-hsk6-27-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 97
+      }
+    },
+    {
+      "id": "zh-hsk6-28",
+      "level": 6,
+      "order": 28,
+      "globalOrder": 106,
+      "difficultyScore": 628,
+      "titleVi": "Nghề tương lai",
+      "titleZh": "未来职业",
+      "pinyin": "wèilái zhíyè",
+      "outcomes": [
+        "Nghe: nghe giảng/tranh luận về nghề tương lai.",
+        "Nói: bảo vệ quan điểm 5 phút; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc 1.500–2.500 chữ; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết ứng dụng/nghị luận về nghề tương lai."
+      ],
+      "videoIds": [
+        "45TjkzAMEn4"
+      ],
+      "readingId": "zh-hsk6-28-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 107
+      }
+    },
+    {
+      "id": "zh-hsk7-01",
+      "level": 7,
+      "order": 1,
+      "globalOrder": 107,
+      "difficultyScore": 701,
+      "titleVi": "Nghề chuyên môn",
+      "titleZh": "专业职业",
+      "pinyin": "zhuānyè zhíyè",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về nghề chuyên môn.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về nghề chuyên môn."
+      ],
+      "videoIds": [
+        "MdOHg-Yu_Zk"
+      ],
+      "readingId": "zh-hsk7-01-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk7-02",
+      "level": 7,
+      "order": 2,
+      "globalOrder": 108,
+      "difficultyScore": 702,
+      "titleVi": "Quản trị",
+      "titleZh": "企业管理",
+      "pinyin": "qǐyè guǎnlǐ",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về quản trị.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về quản trị."
+      ],
+      "videoIds": [
+        "Qbsr09YToWs"
+      ],
+      "readingId": "zh-hsk7-02-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 136
+      }
+    },
+    {
+      "id": "zh-hsk7-03",
+      "level": 7,
+      "order": 3,
+      "globalOrder": 109,
+      "difficultyScore": 703,
+      "titleVi": "Thương mại",
+      "titleZh": "商贸",
+      "pinyin": "shāngmào",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về thương mại.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về thương mại."
+      ],
+      "videoIds": [
+        "h9Gq3tE95rA"
+      ],
+      "readingId": "zh-hsk7-03-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 112
+      }
+    },
+    {
+      "id": "zh-hsk7-04",
+      "level": 7,
+      "order": 4,
+      "globalOrder": 110,
+      "difficultyScore": 704,
+      "titleVi": "Luật",
+      "titleZh": "法律实务",
+      "pinyin": "fǎlǜ shíwù",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về luật.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về luật."
+      ],
+      "videoIds": [
+        "bXo4AfHlg4Q"
+      ],
+      "readingId": "zh-hsk7-04-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk7-05",
+      "level": 7,
+      "order": 5,
+      "globalOrder": 111,
+      "difficultyScore": 705,
+      "titleVi": "Tài chính",
+      "titleZh": "金融",
+      "pinyin": "jīnróng",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về tài chính.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về tài chính."
+      ],
+      "videoIds": [
+        "pfCxL7G69KQ"
+      ],
+      "readingId": "zh-hsk7-05-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 128
+      }
+    },
+    {
+      "id": "zh-hsk7-06",
+      "level": 7,
+      "order": 6,
+      "globalOrder": 112,
+      "difficultyScore": 706,
+      "titleVi": "Y tế",
+      "titleZh": "医疗卫生",
+      "pinyin": "yīliáo wèishēng",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về y tế.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về y tế."
+      ],
+      "videoIds": [
+        "1a4HrHijlrs"
+      ],
+      "readingId": "zh-hsk7-06-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-07",
+      "level": 7,
+      "order": 7,
+      "globalOrder": 113,
+      "difficultyScore": 707,
+      "titleVi": "Giáo dục",
+      "titleZh": "教育发展",
+      "pinyin": "jiàoyù fāzhǎn",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về giáo dục.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về giáo dục."
+      ],
+      "videoIds": [
+        "aBRpIXtRAZA"
+      ],
+      "readingId": "zh-hsk7-07-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk7-08",
+      "level": 7,
+      "order": 8,
+      "globalOrder": 114,
+      "difficultyScore": 708,
+      "titleVi": "Nghiên cứu",
+      "titleZh": "科学研究",
+      "pinyin": "kēxué yánjiū",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về nghiên cứu.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về nghiên cứu."
+      ],
+      "videoIds": [
+        "UKyD7XtIlWU"
+      ],
+      "readingId": "zh-hsk7-08-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk7-09",
+      "level": 7,
+      "order": 9,
+      "globalOrder": 115,
+      "difficultyScore": 709,
+      "titleVi": "Truyền thông",
+      "titleZh": "新闻传播",
+      "pinyin": "xīnwén chuánbō",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về truyền thông.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về truyền thông."
+      ],
+      "videoIds": [
+        "z-w2HpCECaM"
+      ],
+      "readingId": "zh-hsk7-09-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 123
+      }
+    },
+    {
+      "id": "zh-hsk7-10",
+      "level": 7,
+      "order": 10,
+      "globalOrder": 116,
+      "difficultyScore": 710,
+      "titleVi": "Công nghệ",
+      "titleZh": "前沿科技",
+      "pinyin": "qiányán kējì",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về công nghệ.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về công nghệ."
+      ],
+      "videoIds": [
+        "txiZ5j54wcA"
+      ],
+      "readingId": "zh-hsk7-10-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 123
+      }
+    },
+    {
+      "id": "zh-hsk7-11",
+      "level": 7,
+      "order": 11,
+      "globalOrder": 117,
+      "difficultyScore": 711,
+      "titleVi": "Môi trường",
+      "titleZh": "生态环境",
+      "pinyin": "shēngtài huánjìng",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về môi trường.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về môi trường."
+      ],
+      "videoIds": [
+        "hyJdWzorf3Y"
+      ],
+      "readingId": "zh-hsk7-11-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk7-12",
+      "level": 7,
+      "order": 12,
+      "globalOrder": 118,
+      "difficultyScore": 712,
+      "titleVi": "Văn hóa",
+      "titleZh": "文化传承",
+      "pinyin": "wénhuà chuánchéng",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về văn hóa.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về văn hóa."
+      ],
+      "videoIds": [
+        "U7NCEMtzmdM"
+      ],
+      "readingId": "zh-hsk7-12-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk7-13",
+      "level": 7,
+      "order": 13,
+      "globalOrder": 119,
+      "difficultyScore": 713,
+      "titleVi": "Lịch sử",
+      "titleZh": "历史研究",
+      "pinyin": "lìshì yánjiū",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về lịch sử.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về lịch sử."
+      ],
+      "videoIds": [
+        "Jw1d6Eo1TZk"
+      ],
+      "readingId": "zh-hsk7-13-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 115
+      }
+    },
+    {
+      "id": "zh-hsk7-14",
+      "level": 7,
+      "order": 14,
+      "globalOrder": 120,
+      "difficultyScore": 714,
+      "titleVi": "Xã hội",
+      "titleZh": "社会议题",
+      "pinyin": "shèhuì yìtí",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về xã hội.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về xã hội."
+      ],
+      "videoIds": [
+        "sd5YmoaV_M4"
+      ],
+      "readingId": "zh-hsk7-14-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 125
+      }
+    },
+    {
+      "id": "zh-hsk7-15",
+      "level": 7,
+      "order": 15,
+      "globalOrder": 121,
+      "difficultyScore": 715,
+      "titleVi": "Quốc tế",
+      "titleZh": "国际合作",
+      "pinyin": "guójì hézuò",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về quốc tế.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về quốc tế."
+      ],
+      "videoIds": [
+        "1RRbhLEZ8ng"
+      ],
+      "readingId": "zh-hsk7-15-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-16",
+      "level": 7,
+      "order": 16,
+      "globalOrder": 122,
+      "difficultyScore": 716,
+      "titleVi": "Dịch thuật",
+      "titleZh": "翻译",
+      "pinyin": "fānyì",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về dịch thuật.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về dịch thuật."
+      ],
+      "videoIds": [
+        "yoYMAoSVBV4"
+      ],
+      "readingId": "zh-hsk7-16-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-17",
+      "level": 7,
+      "order": 17,
+      "globalOrder": 123,
+      "difficultyScore": 717,
+      "titleVi": "Thuyết trình",
+      "titleZh": "演讲表达",
+      "pinyin": "yǎnjiǎng biǎodá",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về thuyết trình.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về thuyết trình."
+      ],
+      "videoIds": [
+        "xsf7HRTcaQw"
+      ],
+      "readingId": "zh-hsk7-17-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk7-18",
+      "level": 7,
+      "order": 18,
+      "globalOrder": 124,
+      "difficultyScore": 718,
+      "titleVi": "Đàm phán",
+      "titleZh": "谈判",
+      "pinyin": "tánpàn",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về đàm phán.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về đàm phán."
+      ],
+      "videoIds": [
+        "pmrI2n6d6VU"
+      ],
+      "readingId": "zh-hsk7-18-reading-1",
+      "counts": {
+        "vocab": 64,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk7-19",
+      "level": 7,
+      "order": 19,
+      "globalOrder": 125,
+      "difficultyScore": 719,
+      "titleVi": "Báo cáo",
+      "titleZh": "报告分析",
+      "pinyin": "bàogào fēnxī",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về báo cáo.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về báo cáo."
+      ],
+      "videoIds": [
+        "CKQ5szYsA0w"
+      ],
+      "readingId": "zh-hsk7-19-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-20",
+      "level": 7,
+      "order": 20,
+      "globalOrder": 126,
+      "difficultyScore": 720,
+      "titleVi": "Phỏng vấn",
+      "titleZh": "人物访谈",
+      "pinyin": "rénwù fǎngtán",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về phỏng vấn.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về phỏng vấn."
+      ],
+      "videoIds": [
+        "aPl7aYg3_0o"
+      ],
+      "readingId": "zh-hsk7-20-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 124
+      }
+    },
+    {
+      "id": "zh-hsk7-21",
+      "level": 7,
+      "order": 21,
+      "globalOrder": 127,
+      "difficultyScore": 721,
+      "titleVi": "Hội nghị",
+      "titleZh": "会议论坛",
+      "pinyin": "huìyì lùntán",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về hội nghị.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về hội nghị."
+      ],
+      "videoIds": [
+        "GoMG_0gAt5M"
+      ],
+      "readingId": "zh-hsk7-21-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk7-22",
+      "level": 7,
+      "order": 22,
+      "globalOrder": 128,
+      "difficultyScore": 722,
+      "titleVi": "Dự án",
+      "titleZh": "项目管理",
+      "pinyin": "xiàngmù guǎnlǐ",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về dự án.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về dự án."
+      ],
+      "videoIds": [
+        "TmxN1F_XTpM"
+      ],
+      "readingId": "zh-hsk7-22-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-23",
+      "level": 7,
+      "order": 23,
+      "globalOrder": 129,
+      "difficultyScore": 723,
+      "titleVi": "Rủi ro",
+      "titleZh": "风险管理",
+      "pinyin": "fēngxiǎn guǎnlǐ",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về rủi ro.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về rủi ro."
+      ],
+      "videoIds": [
+        "Ql07XfznG4c"
+      ],
+      "readingId": "zh-hsk7-23-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk7-24",
+      "level": 7,
+      "order": 24,
+      "globalOrder": 130,
+      "difficultyScore": 724,
+      "titleVi": "Đạo đức",
+      "titleZh": "伦理道德",
+      "pinyin": "lúnlǐ dàodé",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về đạo đức.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về đạo đức."
+      ],
+      "videoIds": [
+        "U7K6hyhhgOM"
+      ],
+      "readingId": "zh-hsk7-24-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 126
+      }
+    },
+    {
+      "id": "zh-hsk7-25",
+      "level": 7,
+      "order": 25,
+      "globalOrder": 131,
+      "difficultyScore": 725,
+      "titleVi": "Dữ liệu",
+      "titleZh": "数据与智能",
+      "pinyin": "shùjù yǔ zhìnéng",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về dữ liệu.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về dữ liệu."
+      ],
+      "videoIds": [
+        "IGSdd-EBtG0"
+      ],
+      "readingId": "zh-hsk7-25-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk7-26",
+      "level": 7,
+      "order": 26,
+      "globalOrder": 132,
+      "difficultyScore": 726,
+      "titleVi": "Chính sách",
+      "titleZh": "公共政策",
+      "pinyin": "gōnggòng zhèngcè",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về chính sách.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về chính sách."
+      ],
+      "videoIds": [
+        "3r8Lu-qDhAI"
+      ],
+      "readingId": "zh-hsk7-26-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk7-27",
+      "level": 7,
+      "order": 27,
+      "globalOrder": 133,
+      "difficultyScore": 727,
+      "titleVi": "Văn học",
+      "titleZh": "文学作品",
+      "pinyin": "wénxué zuòpǐn",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về văn học.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về văn học."
+      ],
+      "videoIds": [
+        "MCiRopCfOAc"
+      ],
+      "readingId": "zh-hsk7-27-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk7-28",
+      "level": 7,
+      "order": 28,
+      "globalOrder": 134,
+      "difficultyScore": 728,
+      "titleVi": "Đời sống chuyên gia",
+      "titleZh": "专家生活",
+      "pinyin": "zhuānjiā shēnghuó",
+      "outcomes": [
+        "Nghe: nghe giao tiếp chuyên môn về đời sống chuyên gia.",
+        "Nói: trình bày và đàm phán nơi làm việc; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc tài liệu chuyên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết phân tích và dịch đoạn ngắn về đời sống chuyên gia."
+      ],
+      "videoIds": [
+        "BOgH6sZJX5w"
+      ],
+      "readingId": "zh-hsk7-28-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 126
+      }
+    },
+    {
+      "id": "zh-hsk8-01",
+      "level": 8,
+      "order": 1,
+      "globalOrder": 135,
+      "difficultyScore": 801,
+      "titleVi": "Triết học",
+      "titleZh": "哲学",
+      "pinyin": "zhéxué",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về triết học.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về triết học."
+      ],
+      "videoIds": [
+        "TB7BF6O6lYg"
+      ],
+      "readingId": "zh-hsk8-01-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 130
+      }
+    },
+    {
+      "id": "zh-hsk8-02",
+      "level": 8,
+      "order": 2,
+      "globalOrder": 136,
+      "difficultyScore": 802,
+      "titleVi": "Kinh tế vĩ mô",
+      "titleZh": "宏观经济",
+      "pinyin": "hóngguān jīngjì",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về kinh tế vĩ mô.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về kinh tế vĩ mô."
+      ],
+      "videoIds": [
+        "Kq4Cp4mTHDM"
+      ],
+      "readingId": "zh-hsk8-02-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 128
+      }
+    },
+    {
+      "id": "zh-hsk8-03",
+      "level": 8,
+      "order": 3,
+      "globalOrder": 137,
+      "difficultyScore": 803,
+      "titleVi": "Luật so sánh",
+      "titleZh": "比较法",
+      "pinyin": "bǐjiào fǎ",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về luật so sánh.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về luật so sánh."
+      ],
+      "videoIds": [
+        "KLiAJF4wI2A"
+      ],
+      "readingId": "zh-hsk8-03-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk8-04",
+      "level": 8,
+      "order": 4,
+      "globalOrder": 138,
+      "difficultyScore": 804,
+      "titleVi": "Y học cộng đồng",
+      "titleZh": "公共卫生",
+      "pinyin": "gōnggòng wèishēng",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về y học cộng đồng.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về y học cộng đồng."
+      ],
+      "videoIds": [
+        "-I9Q4ESm_5E"
+      ],
+      "readingId": "zh-hsk8-04-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk8-05",
+      "level": 8,
+      "order": 5,
+      "globalOrder": 139,
+      "difficultyScore": 805,
+      "titleVi": "Trí tuệ nhân tạo",
+      "titleZh": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về trí tuệ nhân tạo.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về trí tuệ nhân tạo."
+      ],
+      "videoIds": [
+        "pd6-l0H3lOo"
+      ],
+      "readingId": "zh-hsk8-05-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk8-06",
+      "level": 8,
+      "order": 6,
+      "globalOrder": 140,
+      "difficultyScore": 806,
+      "titleVi": "An ninh",
+      "titleZh": "国家安全",
+      "pinyin": "guójiā ānquán",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về an ninh.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về an ninh."
+      ],
+      "videoIds": [
+        "8bMGOY3c8A4"
+      ],
+      "readingId": "zh-hsk8-06-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk8-07",
+      "level": 8,
+      "order": 7,
+      "globalOrder": 141,
+      "difficultyScore": 807,
+      "titleVi": "Ngoại giao",
+      "titleZh": "外交",
+      "pinyin": "wàijiāo",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về ngoại giao.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về ngoại giao."
+      ],
+      "videoIds": [
+        "ISWNLWK3k5o"
+      ],
+      "readingId": "zh-hsk8-07-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 120
+      }
+    },
+    {
+      "id": "zh-hsk8-08",
+      "level": 8,
+      "order": 8,
+      "globalOrder": 142,
+      "difficultyScore": 808,
+      "titleVi": "Học thuật liên ngành",
+      "titleZh": "跨学科研究",
+      "pinyin": "kuàxuékē yánjiū",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về học thuật liên ngành.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về học thuật liên ngành."
+      ],
+      "videoIds": [
+        "4-auUoGSjFQ"
+      ],
+      "readingId": "zh-hsk8-08-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk8-09",
+      "level": 8,
+      "order": 9,
+      "globalOrder": 143,
+      "difficultyScore": 809,
+      "titleVi": "Quản trị và lãnh đạo",
+      "titleZh": "管理与领导力",
+      "pinyin": "guǎnlǐ yǔ lǐngdǎolì",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về quản trị và lãnh đạo.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về quản trị và lãnh đạo."
+      ],
+      "videoIds": [
+        "T_TEfiYJxfk"
+      ],
+      "readingId": "zh-hsk8-09-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk8-10",
+      "level": 8,
+      "order": 10,
+      "globalOrder": 144,
+      "difficultyScore": 810,
+      "titleVi": "Thương mại và chuỗi cung ứng",
+      "titleZh": "贸易与供应链",
+      "pinyin": "màoyì yǔ gōngyìngliàn",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về thương mại và chuỗi cung ứng.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về thương mại và chuỗi cung ứng."
+      ],
+      "videoIds": [
+        "nMagBxQzpkA"
+      ],
+      "readingId": "zh-hsk8-10-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 108
+      }
+    },
+    {
+      "id": "zh-hsk8-11",
+      "level": 8,
+      "order": 11,
+      "globalOrder": 145,
+      "difficultyScore": 811,
+      "titleVi": "Tài chính và rủi ro",
+      "titleZh": "金融与风险",
+      "pinyin": "jīnróng yǔ fēngxiǎn",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về tài chính và rủi ro.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về tài chính và rủi ro."
+      ],
+      "videoIds": [
+        "WT2F-OzMICA"
+      ],
+      "readingId": "zh-hsk8-11-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 128
+      }
+    },
+    {
+      "id": "zh-hsk8-12",
+      "level": 8,
+      "order": 12,
+      "globalOrder": 146,
+      "difficultyScore": 812,
+      "titleVi": "Pháp luật và tuân thủ",
+      "titleZh": "法律与合规",
+      "pinyin": "fǎlǜ yǔ héguī",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về pháp luật và tuân thủ.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về pháp luật và tuân thủ."
+      ],
+      "videoIds": [
+        "NCs6AQLrn8M"
+      ],
+      "readingId": "zh-hsk8-12-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk8-13",
+      "level": 8,
+      "order": 13,
+      "globalOrder": 147,
+      "difficultyScore": 813,
+      "titleVi": "Y tế và đạo đức",
+      "titleZh": "医疗伦理",
+      "pinyin": "yīliáo lúnlǐ",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về y tế và đạo đức.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về y tế và đạo đức."
+      ],
+      "videoIds": [
+        "FTRRC9hY71Q"
+      ],
+      "readingId": "zh-hsk8-13-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk8-14",
+      "level": 8,
+      "order": 14,
+      "globalOrder": 148,
+      "difficultyScore": 814,
+      "titleVi": "Chính sách giáo dục",
+      "titleZh": "教育政策",
+      "pinyin": "jiàoyù zhèngcè",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về chính sách giáo dục.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về chính sách giáo dục."
+      ],
+      "videoIds": [
+        "uHwb6azRQUI"
+      ],
+      "readingId": "zh-hsk8-14-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk8-15",
+      "level": 8,
+      "order": 15,
+      "globalOrder": 149,
+      "difficultyScore": 815,
+      "titleVi": "Truyền thông và dư luận",
+      "titleZh": "媒体与舆论",
+      "pinyin": "méitǐ yǔ yúlùn",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về truyền thông và dư luận.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về truyền thông và dư luận."
+      ],
+      "videoIds": [
+        "XmTLHXNZezg"
+      ],
+      "readingId": "zh-hsk8-15-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 110
+      }
+    },
+    {
+      "id": "zh-hsk8-16",
+      "level": 8,
+      "order": 16,
+      "globalOrder": 150,
+      "difficultyScore": 816,
+      "titleVi": "Đạo đức công nghệ",
+      "titleZh": "科技伦理",
+      "pinyin": "kējì lúnlǐ",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về đạo đức công nghệ.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về đạo đức công nghệ."
+      ],
+      "videoIds": [
+        "C770A_uiuSQ"
+      ],
+      "readingId": "zh-hsk8-16-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 120
+      }
+    },
+    {
+      "id": "zh-hsk8-17",
+      "level": 8,
+      "order": 17,
+      "globalOrder": 151,
+      "difficultyScore": 817,
+      "titleVi": "Môi trường và khí hậu",
+      "titleZh": "环境与气候",
+      "pinyin": "huánjìng yǔ qìhòu",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về môi trường và khí hậu.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về môi trường và khí hậu."
+      ],
+      "videoIds": [
+        "0FKxMgWv4eA"
+      ],
+      "readingId": "zh-hsk8-17-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 116
+      }
+    },
+    {
+      "id": "zh-hsk8-18",
+      "level": 8,
+      "order": 18,
+      "globalOrder": 152,
+      "difficultyScore": 818,
+      "titleVi": "Văn hóa và bản sắc",
+      "titleZh": "文化与认同",
+      "pinyin": "wénhuà yǔ rèntóng",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về văn hóa và bản sắc.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về văn hóa và bản sắc."
+      ],
+      "videoIds": [
+        "rhy_nU4DZT4"
+      ],
+      "readingId": "zh-hsk8-18-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 112
+      }
+    },
+    {
+      "id": "zh-hsk8-19",
+      "level": 8,
+      "order": 19,
+      "globalOrder": 153,
+      "difficultyScore": 819,
+      "titleVi": "Lịch sử và ký ức",
+      "titleZh": "历史与记忆",
+      "pinyin": "lìshì yǔ jìyì",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về lịch sử và ký ức.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về lịch sử và ký ức."
+      ],
+      "videoIds": [
+        "CtvqqoBVvGo"
+      ],
+      "readingId": "zh-hsk8-19-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk8-20",
+      "level": 8,
+      "order": 20,
+      "globalOrder": 154,
+      "difficultyScore": 820,
+      "titleVi": "Cấu trúc xã hội",
+      "titleZh": "社会结构",
+      "pinyin": "shèhuì jiégòu",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về cấu trúc xã hội.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về cấu trúc xã hội."
+      ],
+      "videoIds": [
+        "utC5BaUdBvs"
+      ],
+      "readingId": "zh-hsk8-20-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk8-21",
+      "level": 8,
+      "order": 21,
+      "globalOrder": 155,
+      "difficultyScore": 821,
+      "titleVi": "Quan hệ quốc tế",
+      "titleZh": "国际关系",
+      "pinyin": "guójì guānxì",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về quan hệ quốc tế.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về quan hệ quốc tế."
+      ],
+      "videoIds": [
+        "bibZoDSfbp4"
+      ],
+      "readingId": "zh-hsk8-21-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 115
+      }
+    },
+    {
+      "id": "zh-hsk8-22",
+      "level": 8,
+      "order": 22,
+      "globalOrder": 156,
+      "difficultyScore": 822,
+      "titleVi": "Dịch thuật và thuật ngữ",
+      "titleZh": "翻译与术语",
+      "pinyin": "fānyì yǔ shùyǔ",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về dịch thuật và thuật ngữ.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về dịch thuật và thuật ngữ."
+      ],
+      "videoIds": [
+        "c-WCdH4AI80"
+      ],
+      "readingId": "zh-hsk8-22-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 125
+      }
+    },
+    {
+      "id": "zh-hsk8-23",
+      "level": 8,
+      "order": 23,
+      "globalOrder": 157,
+      "difficultyScore": 823,
+      "titleVi": "Diễn thuyết và tranh biện",
+      "titleZh": "演讲与辩论",
+      "pinyin": "yǎnjiǎng yǔ biànlùn",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về diễn thuyết và tranh biện.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về diễn thuyết và tranh biện."
+      ],
+      "videoIds": [
+        "xj_titD0jOA"
+      ],
+      "readingId": "zh-hsk8-23-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 130
+      }
+    },
+    {
+      "id": "zh-hsk8-24",
+      "level": 8,
+      "order": 24,
+      "globalOrder": 158,
+      "difficultyScore": 824,
+      "titleVi": "Chiến lược đàm phán",
+      "titleZh": "谈判策略",
+      "pinyin": "tánpàn cèlüè",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về chiến lược đàm phán.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về chiến lược đàm phán."
+      ],
+      "videoIds": [
+        "bbqmXLdWUSY"
+      ],
+      "readingId": "zh-hsk8-24-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk8-25",
+      "level": 8,
+      "order": 25,
+      "globalOrder": 159,
+      "difficultyScore": 825,
+      "titleVi": "Phương pháp nghiên cứu",
+      "titleZh": "研究方法",
+      "pinyin": "yánjiū fāngfǎ",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về phương pháp nghiên cứu.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về phương pháp nghiên cứu."
+      ],
+      "videoIds": [
+        "Wq8hxAp2YsE"
+      ],
+      "readingId": "zh-hsk8-25-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk8-26",
+      "level": 8,
+      "order": 26,
+      "globalOrder": 160,
+      "difficultyScore": 826,
+      "titleVi": "Dữ liệu và riêng tư",
+      "titleZh": "数据与隐私",
+      "pinyin": "shùjù yǔ yǐnsī",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về dữ liệu và riêng tư.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về dữ liệu và riêng tư."
+      ],
+      "videoIds": [
+        "AFpdj-rRzAQ"
+      ],
+      "readingId": "zh-hsk8-26-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk8-27",
+      "level": 8,
+      "order": 27,
+      "globalOrder": 161,
+      "difficultyScore": 827,
+      "titleVi": "Đánh giá chính sách",
+      "titleZh": "政策评估",
+      "pinyin": "zhèngcè pínggū",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về đánh giá chính sách.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về đánh giá chính sách."
+      ],
+      "videoIds": [
+        "6AC_Adgl3mc"
+      ],
+      "readingId": "zh-hsk8-27-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk8-28",
+      "level": 8,
+      "order": 28,
+      "globalOrder": 162,
+      "difficultyScore": 828,
+      "titleVi": "Phê bình văn học",
+      "titleZh": "文学批评",
+      "pinyin": "wénxué pīpíng",
+      "outcomes": [
+        "Nghe: nghe tranh luận/nghiên cứu về phê bình văn học.",
+        "Nói: thảo luận sâu, nhận hàm ý; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc học thuật liên ngành; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết báo cáo/luận chứng dài về phê bình văn học."
+      ],
+      "videoIds": [
+        "nP8Lx69g4kA"
+      ],
+      "readingId": "zh-hsk8-28-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 123
+      }
+    },
+    {
+      "id": "zh-hsk9-01",
+      "level": 9,
+      "order": 1,
+      "globalOrder": 163,
+      "difficultyScore": 901,
+      "titleVi": "Chuyên ngành sâu: tự động hóa và chế tạo",
+      "titleZh": "自动化与制造",
+      "pinyin": "zìdònghuà yǔ zhìzào",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về chuyên ngành sâu: tự động hóa và chế tạo.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về chuyên ngành sâu: tự động hóa và chế tạo."
+      ],
+      "videoIds": [
+        "okqmZxV3jXw"
+      ],
+      "readingId": "zh-hsk9-01-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 125
+      }
+    },
+    {
+      "id": "zh-hsk9-02",
+      "level": 9,
+      "order": 2,
+      "globalOrder": 164,
+      "difficultyScore": 902,
+      "titleVi": "Viết học thuật và xuất bản",
+      "titleZh": "学术写作与发表",
+      "pinyin": "xuéshù xiězuò yǔ fābiǎo",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về viết học thuật và xuất bản.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về viết học thuật và xuất bản."
+      ],
+      "videoIds": [
+        "vOX_TPRlooQ"
+      ],
+      "readingId": "zh-hsk9-02-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 125
+      }
+    },
+    {
+      "id": "zh-hsk9-03",
+      "level": 9,
+      "order": 3,
+      "globalOrder": 165,
+      "difficultyScore": 903,
+      "titleVi": "Phân tích chính sách công",
+      "titleZh": "公共政策分析",
+      "pinyin": "gōnggòng zhèngcè fēnxī",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về phân tích chính sách công.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về phân tích chính sách công."
+      ],
+      "videoIds": [
+        "hrNrOCY9F38"
+      ],
+      "readingId": "zh-hsk9-03-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk9-04",
+      "level": 9,
+      "order": 4,
+      "globalOrder": 166,
+      "difficultyScore": 904,
+      "titleVi": "Văn học nguyên tác",
+      "titleZh": "文学原著",
+      "pinyin": "wénxué yuánzhù",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về văn học nguyên tác.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về văn học nguyên tác."
+      ],
+      "videoIds": [
+        "rRyYz-CqeF4"
+      ],
+      "readingId": "zh-hsk9-04-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk9-05",
+      "level": 9,
+      "order": 5,
+      "globalOrder": 167,
+      "difficultyScore": 905,
+      "titleVi": "Lịch sử tư tưởng",
+      "titleZh": "思想史",
+      "pinyin": "sīxiǎng shǐ",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về lịch sử tư tưởng.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về lịch sử tư tưởng."
+      ],
+      "videoIds": [
+        "d5nQpZsB3qY"
+      ],
+      "readingId": "zh-hsk9-05-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk9-06",
+      "level": 9,
+      "order": 6,
+      "globalOrder": 168,
+      "difficultyScore": 906,
+      "titleVi": "Luật học tiên phong",
+      "titleZh": "法学前沿",
+      "pinyin": "fǎxué qiányán",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về luật học tiên phong.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về luật học tiên phong."
+      ],
+      "videoIds": [
+        "1u2GzcFAH7o"
+      ],
+      "readingId": "zh-hsk9-06-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk9-07",
+      "level": 9,
+      "order": 7,
+      "globalOrder": 169,
+      "difficultyScore": 907,
+      "titleVi": "Kinh tế học tiên phong",
+      "titleZh": "经济学前沿",
+      "pinyin": "jīngjìxué qiányán",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về kinh tế học tiên phong.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về kinh tế học tiên phong."
+      ],
+      "videoIds": [
+        "mA5oh7pzztM"
+      ],
+      "readingId": "zh-hsk9-07-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk9-08",
+      "level": 9,
+      "order": 8,
+      "globalOrder": 170,
+      "difficultyScore": 908,
+      "titleVi": "Khoa học tiên phong",
+      "titleZh": "科学前沿",
+      "pinyin": "kēxué qiányán",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về khoa học tiên phong.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về khoa học tiên phong."
+      ],
+      "videoIds": [
+        "gHSDTMHscNg"
+      ],
+      "readingId": "zh-hsk9-08-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk9-09",
+      "level": 9,
+      "order": 9,
+      "globalOrder": 171,
+      "difficultyScore": 909,
+      "titleVi": "Công nghệ và xã hội",
+      "titleZh": "技术与社会",
+      "pinyin": "jìshù yǔ shèhuì",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về công nghệ và xã hội.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về công nghệ và xã hội."
+      ],
+      "videoIds": [
+        "VCTwNf0FMg0"
+      ],
+      "readingId": "zh-hsk9-09-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 126
+      }
+    },
+    {
+      "id": "zh-hsk9-10",
+      "level": 9,
+      "order": 10,
+      "globalOrder": 172,
+      "difficultyScore": 910,
+      "titleVi": "Y học tiên phong",
+      "titleZh": "医学前沿",
+      "pinyin": "yīxué qiányán",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về y học tiên phong.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về y học tiên phong."
+      ],
+      "videoIds": [
+        "Ke_UeE35s8w"
+      ],
+      "readingId": "zh-hsk9-10-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 124
+      }
+    },
+    {
+      "id": "zh-hsk9-11",
+      "level": 9,
+      "order": 11,
+      "globalOrder": 173,
+      "difficultyScore": 911,
+      "titleVi": "Truyền thông và không gian công cộng",
+      "titleZh": "媒体与公共领域",
+      "pinyin": "méitǐ yǔ gōnggòng lǐngyù",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về truyền thông và không gian công cộng.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về truyền thông và không gian công cộng."
+      ],
+      "videoIds": [
+        "Foff7XbiRCI"
+      ],
+      "readingId": "zh-hsk9-11-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 114
+      }
+    },
+    {
+      "id": "zh-hsk9-12",
+      "level": 9,
+      "order": 12,
+      "globalOrder": 174,
+      "difficultyScore": 912,
+      "titleVi": "Ngoại giao và quản trị toàn cầu",
+      "titleZh": "外交与全球治理",
+      "pinyin": "wàijiāo yǔ quánqiú zhìlǐ",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về ngoại giao và quản trị toàn cầu.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về ngoại giao và quản trị toàn cầu."
+      ],
+      "videoIds": [
+        "WnkfLCOflWQ"
+      ],
+      "readingId": "zh-hsk9-12-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 118
+      }
+    },
+    {
+      "id": "zh-hsk9-13",
+      "level": 9,
+      "order": 13,
+      "globalOrder": 175,
+      "difficultyScore": 913,
+      "titleVi": "Dịch chuyên nghiệp",
+      "titleZh": "专业翻译",
+      "pinyin": "zhuānyè fānyì",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về dịch chuyên nghiệp.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về dịch chuyên nghiệp."
+      ],
+      "videoIds": [
+        "9muQCvHN17w"
+      ],
+      "readingId": "zh-hsk9-13-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 123
+      }
+    },
+    {
+      "id": "zh-hsk9-14",
+      "level": 9,
+      "order": 14,
+      "globalOrder": 176,
+      "difficultyScore": 914,
+      "titleVi": "Biên tập và xuất bản",
+      "titleZh": "编辑与出版",
+      "pinyin": "biānjí yǔ chūbǎn",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về biên tập và xuất bản.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về biên tập và xuất bản."
+      ],
+      "videoIds": [
+        "4cb_RMwKFoU"
+      ],
+      "readingId": "zh-hsk9-14-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 131
+      }
+    },
+    {
+      "id": "zh-hsk9-15",
+      "level": 9,
+      "order": 15,
+      "globalOrder": 177,
+      "difficultyScore": 915,
+      "titleVi": "Diễn thuyết và tu từ",
+      "titleZh": "演说与修辞",
+      "pinyin": "yǎnshuō yǔ xiūcí",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về diễn thuyết và tu từ.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về diễn thuyết và tu từ."
+      ],
+      "videoIds": [
+        "wBl0iB9fXys"
+      ],
+      "readingId": "zh-hsk9-15-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    },
+    {
+      "id": "zh-hsk9-16",
+      "level": 9,
+      "order": 16,
+      "globalOrder": 178,
+      "difficultyScore": 916,
+      "titleVi": "Đàm phán phức tạp",
+      "titleZh": "复杂谈判",
+      "pinyin": "fùzá tánpàn",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về đàm phán phức tạp.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về đàm phán phức tạp."
+      ],
+      "videoIds": [
+        "k8fShqX2hFQ"
+      ],
+      "readingId": "zh-hsk9-16-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 130
+      }
+    },
+    {
+      "id": "zh-hsk9-17",
+      "level": 9,
+      "order": 17,
+      "globalOrder": 179,
+      "difficultyScore": 917,
+      "titleVi": "Tổng hợp liên ngành",
+      "titleZh": "跨学科综合",
+      "pinyin": "kuàxuékē zōnghé",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về tổng hợp liên ngành.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về tổng hợp liên ngành."
+      ],
+      "videoIds": [
+        "2G7H6UMD1zA"
+      ],
+      "readingId": "zh-hsk9-17-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk9-18",
+      "level": 9,
+      "order": 18,
+      "globalOrder": 180,
+      "difficultyScore": 918,
+      "titleVi": "Diễn giải lịch sử",
+      "titleZh": "历史阐释",
+      "pinyin": "lìshì chǎnshì",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về diễn giải lịch sử.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về diễn giải lịch sử."
+      ],
+      "videoIds": [
+        "eAWjmVvR1qU"
+      ],
+      "readingId": "zh-hsk9-18-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 119
+      }
+    },
+    {
+      "id": "zh-hsk9-19",
+      "level": 9,
+      "order": 19,
+      "globalOrder": 181,
+      "difficultyScore": 919,
+      "titleVi": "Lập luận triết học",
+      "titleZh": "哲学论证",
+      "pinyin": "zhéxué lùnzhèng",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về lập luận triết học.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về lập luận triết học."
+      ],
+      "videoIds": [
+        "EjGcwwgsg0s"
+      ],
+      "readingId": "zh-hsk9-19-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 120
+      }
+    },
+    {
+      "id": "zh-hsk9-20",
+      "level": 9,
+      "order": 20,
+      "globalOrder": 182,
+      "difficultyScore": 920,
+      "titleVi": "Lý luận văn hóa",
+      "titleZh": "文化理论",
+      "pinyin": "wénhuà lǐlùn",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về lý luận văn hóa.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về lý luận văn hóa."
+      ],
+      "videoIds": [
+        "M0iSQ3YGVOo"
+      ],
+      "readingId": "zh-hsk9-20-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 127
+      }
+    },
+    {
+      "id": "zh-hsk9-21",
+      "level": 9,
+      "order": 21,
+      "globalOrder": 183,
+      "difficultyScore": 921,
+      "titleVi": "Lý luận xã hội",
+      "titleZh": "社会理论",
+      "pinyin": "shèhuì lǐlùn",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về lý luận xã hội.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về lý luận xã hội."
+      ],
+      "videoIds": [
+        "DeC_ojbuTbk"
+      ],
+      "readingId": "zh-hsk9-21-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk9-22",
+      "level": 9,
+      "order": 22,
+      "globalOrder": 184,
+      "difficultyScore": 922,
+      "titleVi": "Giáo dục tiên phong",
+      "titleZh": "教育前沿",
+      "pinyin": "jiàoyù qiányán",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về giáo dục tiên phong.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về giáo dục tiên phong."
+      ],
+      "videoIds": [
+        "0vVs40tGKPw"
+      ],
+      "readingId": "zh-hsk9-22-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk9-23",
+      "level": 9,
+      "order": 23,
+      "globalOrder": 185,
+      "difficultyScore": 923,
+      "titleVi": "Quản trị môi trường",
+      "titleZh": "环境治理",
+      "pinyin": "huánjìng zhìlǐ",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về quản trị môi trường.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về quản trị môi trường."
+      ],
+      "videoIds": [
+        "vvd7f7cuDMU"
+      ],
+      "readingId": "zh-hsk9-23-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk9-24",
+      "level": 9,
+      "order": 24,
+      "globalOrder": 186,
+      "difficultyScore": 924,
+      "titleVi": "Khoa học dữ liệu",
+      "titleZh": "数据科学",
+      "pinyin": "shùjù kēxué",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về khoa học dữ liệu.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về khoa học dữ liệu."
+      ],
+      "videoIds": [
+        "ySH0Fqo-CaA"
+      ],
+      "readingId": "zh-hsk9-24-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 120
+      }
+    },
+    {
+      "id": "zh-hsk9-25",
+      "level": 9,
+      "order": 25,
+      "globalOrder": 187,
+      "difficultyScore": 925,
+      "titleVi": "Quản trị trí tuệ nhân tạo",
+      "titleZh": "人工智能治理",
+      "pinyin": "réngōng zhìnéng zhìlǐ",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về quản trị trí tuệ nhân tạo.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về quản trị trí tuệ nhân tạo."
+      ],
+      "videoIds": [
+        "v-VSQait8q4"
+      ],
+      "readingId": "zh-hsk9-25-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 122
+      }
+    },
+    {
+      "id": "zh-hsk9-26",
+      "level": 9,
+      "order": 26,
+      "globalOrder": 188,
+      "difficultyScore": 926,
+      "titleVi": "Hệ thống tài chính",
+      "titleZh": "金融体系",
+      "pinyin": "jīnróng tǐxì",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về hệ thống tài chính.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về hệ thống tài chính."
+      ],
+      "videoIds": [
+        "bM3okAf_0ws"
+      ],
+      "readingId": "zh-hsk9-26-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 117
+      }
+    },
+    {
+      "id": "zh-hsk9-27",
+      "level": 9,
+      "order": 27,
+      "globalOrder": 189,
+      "difficultyScore": 927,
+      "titleVi": "Chiến lược doanh nghiệp",
+      "titleZh": "企业战略",
+      "pinyin": "qǐyè zhànlüè",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về chiến lược doanh nghiệp.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về chiến lược doanh nghiệp."
+      ],
+      "videoIds": [
+        "E-EI309arBg"
+      ],
+      "readingId": "zh-hsk9-27-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 116
+      }
+    },
+    {
+      "id": "zh-hsk9-28",
+      "level": 9,
+      "order": 28,
+      "globalOrder": 190,
+      "difficultyScore": 928,
+      "titleVi": "Tổ chức và lãnh đạo",
+      "titleZh": "组织与领导",
+      "pinyin": "zǔzhī yǔ lǐngdǎo",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về tổ chức và lãnh đạo.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về tổ chức và lãnh đạo."
+      ],
+      "videoIds": [
+        "m4k-71VHBYE"
+      ],
+      "readingId": "zh-hsk9-28-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 130
+      }
+    },
+    {
+      "id": "zh-hsk9-29",
+      "level": 9,
+      "order": 29,
+      "globalOrder": 191,
+      "difficultyScore": 929,
+      "titleVi": "Đạo đức và giá trị",
+      "titleZh": "伦理与价值",
+      "pinyin": "lúnlǐ yǔ jiàzhí",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về đạo đức và giá trị.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về đạo đức và giá trị."
+      ],
+      "videoIds": [
+        "JpbqrLbFarY"
+      ],
+      "readingId": "zh-hsk9-29-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 129
+      }
+    },
+    {
+      "id": "zh-hsk9-30",
+      "level": 9,
+      "order": 30,
+      "globalOrder": 192,
+      "difficultyScore": 930,
+      "titleVi": "Ngôn ngữ và nhận thức",
+      "titleZh": "语言与认知",
+      "pinyin": "yǔyán yǔ rènzhī",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về ngôn ngữ và nhận thức.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về ngôn ngữ và nhận thức."
+      ],
+      "videoIds": [
+        "0Qv_6z6iad4"
+      ],
+      "readingId": "zh-hsk9-30-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 126
+      }
+    },
+    {
+      "id": "zh-hsk9-31",
+      "level": 9,
+      "order": 31,
+      "globalOrder": 193,
+      "difficultyScore": 931,
+      "titleVi": "Nghệ thuật và mỹ học",
+      "titleZh": "艺术与美学",
+      "pinyin": "yìshù yǔ měixué",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về nghệ thuật và mỹ học.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về nghệ thuật và mỹ học."
+      ],
+      "videoIds": [
+        "JtBV-Wftxtc"
+      ],
+      "readingId": "zh-hsk9-31-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 124
+      }
+    },
+    {
+      "id": "zh-hsk9-32",
+      "level": 9,
+      "order": 32,
+      "globalOrder": 194,
+      "difficultyScore": 932,
+      "titleVi": "Nghiên cứu tương lai",
+      "titleZh": "未来研究",
+      "pinyin": "wèilái yánjiū",
+      "outcomes": [
+        "Nghe: nghe gần như mọi nói chuẩn và hàm ý về nghiên cứu tương lai.",
+        "Nói: diễn thuyết/đàm phán phức tạp; dùng tối thiểu 10 câu lõi của chủ đề.",
+        "Đọc: đọc nguyên tác/báo cáo học thuật; nhận mặt chữ Hán kèm pinyin của từ mới.",
+        "Viết: viết có phong cách, dịch chuyên nghiệp về nghiên cứu tương lai."
+      ],
+      "videoIds": [
+        "ThKov0TlJVw"
+      ],
+      "readingId": "zh-hsk9-32-reading-1",
+      "counts": {
+        "vocab": 63,
+        "coreSentences": 10,
+        "dialogues": 2,
+        "grammar": 3,
+        "exercises": 30,
+        "characters": 121
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "version": "1.0.0",
+  "lang": "zh",
+  "generatedAt": "2027-01-02T18:11:55.344Z",
+  "sources": [
+    "public/daniel-polyglot/data/hsk/*.json (10,898 entries, Elio-supplied New HSK PDFs)",
+    "public/daniel-polyglot/data/videos/zh-hsk*.json (194 topic slots)"
+  ],
+  "notes": [
+    "HSK 7–9 source is one combined pool (5,562 entries); entries are assigned once across HSK7/8/9 topics by semantic match + balance, sourceLevel stays \"7-9\".",
+    "Vocab assignment: 3104 entries matched a topic keyword, 7794 filled by balance (no keyword hit).",
+    "Sentences/dialogues/readings/exercises are generated deterministically from real assigned vocab; pinyin concatenated from source pinyin; vi/en/de from source glosses.",
+    "POS is heuristic (posSource per item); measure word only when a curated rule matches, otherwise null.",
+    "Characters: radical/strokes are null — no licensed stroke/radical dataset in repo; counted as missing, not invented.",
+    "No standalone pinyin lesson; every item has 汉字 + pinyin + ttsText + Vietnamese meaning."
+  ],
+  "targets": {
+    "topics": 194,
+    "vocabEntries": 10898,
+    "coreSentences": 1940,
+    "dialogues": 388,
+    "grammarSlots": 582,
+    "readings": 194,
+    "exercises": 5820
+  },
+  "totals": {
+    "topics": 194,
+    "vocabEntries": 10898,
+    "coreSentences": 1940,
+    "dialogues": 388,
+    "dialogueTurns": 4712,
+    "grammarSlots": 582,
+    "grammarUniquePoints": 108,
+    "readings": 194,
+    "exercises": 5820,
+    "charactersUnique": 3088,
+    "charactersWithRadical": 0,
+    "charactersWithStrokes": 0,
+    "vocabWithMeasure": 555,
+    "srsCards": 12838
+  },
+  "perLevel": {
+    "1": {
+      "topics": 10,
+      "vocabEntries": 300,
+      "coreSentences": 100,
+      "dialogues": 20,
+      "grammarSlots": 30,
+      "readings": 10,
+      "exercises": 300,
+      "targets": {
+        "topics": 10,
+        "coreSentences": 100,
+        "dialogues": 20,
+        "grammarSlots": 30,
+        "readings": 10,
+        "exercises": 300
+      }
+    },
+    "2": {
+      "topics": 10,
+      "vocabEntries": 197,
+      "coreSentences": 100,
+      "dialogues": 20,
+      "grammarSlots": 30,
+      "readings": 10,
+      "exercises": 300,
+      "targets": {
+        "topics": 10,
+        "coreSentences": 100,
+        "dialogues": 20,
+        "grammarSlots": 30,
+        "readings": 10,
+        "exercises": 300
+      }
+    },
+    "3": {
+      "topics": 14,
+      "vocabEntries": 493,
+      "coreSentences": 140,
+      "dialogues": 28,
+      "grammarSlots": 42,
+      "readings": 14,
+      "exercises": 420,
+      "targets": {
+        "topics": 14,
+        "coreSentences": 140,
+        "dialogues": 28,
+        "grammarSlots": 42,
+        "readings": 14,
+        "exercises": 420
+      }
+    },
+    "4": {
+      "topics": 20,
+      "vocabEntries": 990,
+      "coreSentences": 200,
+      "dialogues": 40,
+      "grammarSlots": 60,
+      "readings": 20,
+      "exercises": 600,
+      "targets": {
+        "topics": 20,
+        "coreSentences": 200,
+        "dialogues": 40,
+        "grammarSlots": 60,
+        "readings": 20,
+        "exercises": 600
+      }
+    },
+    "5": {
+      "topics": 24,
+      "vocabEntries": 1579,
+      "coreSentences": 240,
+      "dialogues": 48,
+      "grammarSlots": 72,
+      "readings": 24,
+      "exercises": 720,
+      "targets": {
+        "topics": 24,
+        "coreSentences": 240,
+        "dialogues": 48,
+        "grammarSlots": 72,
+        "readings": 24,
+        "exercises": 720
+      }
+    },
+    "6": {
+      "topics": 28,
+      "vocabEntries": 1777,
+      "coreSentences": 280,
+      "dialogues": 56,
+      "grammarSlots": 84,
+      "readings": 28,
+      "exercises": 840,
+      "targets": {
+        "topics": 28,
+        "coreSentences": 280,
+        "dialogues": 56,
+        "grammarSlots": 84,
+        "readings": 28,
+        "exercises": 840
+      }
+    },
+    "7": {
+      "topics": 28,
+      "vocabEntries": 1782,
+      "coreSentences": 280,
+      "dialogues": 56,
+      "grammarSlots": 84,
+      "readings": 28,
+      "exercises": 840,
+      "targets": {
+        "topics": 28,
+        "coreSentences": 280,
+        "dialogues": 56,
+        "grammarSlots": 84,
+        "readings": 28,
+        "exercises": 840
+      }
+    },
+    "8": {
+      "topics": 28,
+      "vocabEntries": 1764,
+      "coreSentences": 280,
+      "dialogues": 56,
+      "grammarSlots": 84,
+      "readings": 28,
+      "exercises": 840,
+      "targets": {
+        "topics": 28,
+        "coreSentences": 280,
+        "dialogues": 56,
+        "grammarSlots": 84,
+        "readings": 28,
+        "exercises": 840
+      }
+    },
+    "9": {
+      "topics": 32,
+      "vocabEntries": 2016,
+      "coreSentences": 320,
+      "dialogues": 64,
+      "grammarSlots": 96,
+      "readings": 32,
+      "exercises": 960,
+      "targets": {
+        "topics": 32,
+        "coreSentences": 320,
+        "dialogues": 64,
+        "grammarSlots": 96,
+        "readings": 32,
+        "exercises": 960
+      }
+    }
+  },
+  "files": [
+    "curriculum-map.json",
+    "hsk1.json",
+    "hsk2.json",
+    "hsk3.json",
+    "hsk4.json",
+    "hsk5.json",
+    "hsk6.json",
+    "hsk7.json",
+    "hsk8.json",
+    "hsk9.json"
+  ]
+}

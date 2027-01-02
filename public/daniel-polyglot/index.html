@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daniel PolyGlot — English · 中文 · Deutsch</title>
-<meta name="description" content="Học viện ngôn ngữ Daniel PolyGlot: Anh, Trung, Đức theo thụ đắc ngôn ngữ — bài tích hợp, video nhúng, đọc, SRS, Winner AI.">
+<meta name="description" content="Học viện ngôn ngữ Daniel PolyGlot: Anh, Trung, Đức theo thụ đắc ngôn ngữ — bài tích hợp, nghe bằng video nhúng, đọc, SRS, Winner AI.">
 <meta name="theme-color" content="#0a0f1e">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -20,11 +20,10 @@
     <a class="logo" href="#/"><span class="d" aria-hidden="true">D</span>
       <span><b>Daniel PolyGlot</b><small>Language Academy</small></span></a>
     <a class="nav" data-nav="home" href="#/">⌂ Hôm nay</a>
-    <a class="nav" data-nav="learn" href="#/de">✦ Học · Deutsch</a>
-    <a class="nav" href="#/en">✦ Học · English</a>
-    <a class="nav" href="#/zh">✦ Học · <span class="zh">中文</span></a>
-    <a class="nav" data-nav="video" href="#/video">▶ Video</a>
+    <a class="nav" data-nav="learn" href="#/learn">✦ Học</a>
+    <a class="nav" data-nav="listen" href="#/listen">▶ Nghe</a>
     <a class="nav" data-nav="read" href="#/read">▤ Đọc</a>
+    <a class="nav" data-nav="skills" href="#/skills">◔ Luyện tập</a>
     <a class="nav" data-nav="progress" href="#/progress">◔ Tiến độ</a>
     <a class="nav" data-nav="data" href="#/data">⛁ Trung tâm dữ liệu</a>
     <a class="nav" data-nav="admin" href="#/admin">⚙ Quản trị</a>
@@ -36,11 +35,20 @@
     <button class="nav" type="button" id="font-btn">A+ Cỡ chữ</button>
   </aside>
   <main id="main" tabindex="-1"></main>
+  <div class="lang-switch">
+    <button class="lang-btn" type="button" id="lang-btn" aria-haspopup="menu" aria-expanded="false"
+      aria-label="Chọn ngôn ngữ học"><span id="lang-btn-label">Deutsch</span><span aria-hidden="true">▾</span></button>
+    <div class="lang-menu" id="lang-menu" role="menu" aria-label="Ngôn ngữ" hidden>
+      <button type="button" role="menuitemradio" data-lang-pick="en">English</button>
+      <button type="button" role="menuitemradio" data-lang-pick="zh"><span class="zh">中文</span></button>
+      <button type="button" role="menuitemradio" data-lang-pick="de">Deutsch</button>
+    </div>
+  </div>
 </div>
 <nav class="bottomnav" aria-label="Điều hướng di động">
   <a data-nav="home" href="#/"><span class="ic" aria-hidden="true">⌂</span>Hôm nay</a>
-  <a data-nav="learn" href="#/de"><span class="ic" aria-hidden="true">✦</span>Học</a>
-  <a data-nav="video" href="#/video"><span class="ic" aria-hidden="true">▶</span>Video</a>
+  <a data-nav="learn" href="#/learn"><span class="ic" aria-hidden="true">✦</span>Học</a>
+  <a data-nav="listen" href="#/listen"><span class="ic" aria-hidden="true">▶</span>Nghe</a>
   <a data-nav="read" href="#/read"><span class="ic" aria-hidden="true">▤</span>Đọc</a>
   <button type="button" data-open-winner><span class="ic" aria-hidden="true">✧</span>Winner</button>
 </nav>

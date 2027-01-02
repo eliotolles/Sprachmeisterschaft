@@ -1,0 +1,164 @@
+{
+ "lang": "en",
+ "version": 1,
+ "generatedAt": "2027-01-02",
+ "totalTopics": 156,
+ "counts": {
+  "topics": 156,
+  "lexical": 11440,
+  "coreSentences": 1968,
+  "dialogues": 312,
+  "readings": 312,
+  "listening": 312,
+  "roleplays": 312,
+  "grammarSlots": 312,
+  "exercises": 13340,
+  "srs": 3744,
+  "videos": 312,
+  "grammarUnique": 302,
+  "grammarUsedUnique": 302
+ },
+ "targets": {
+  "topics": 156,
+  "lexical": 10000,
+  "coreSentences": 1968,
+  "dialogues": 312,
+  "readings": 312,
+  "listening": 312,
+  "roleplays": 312,
+  "grammarUnique": 300,
+  "exercises": 13340,
+  "videos": 312
+ },
+ "missing": {
+  "topics": 0,
+  "lexical": 0,
+  "coreSentences": 0,
+  "dialogues": 0,
+  "readings": 0,
+  "listening": 0,
+  "roleplays": 0,
+  "grammarUnique": 0,
+  "exercises": 0,
+  "videos": 0
+ },
+ "sources": {
+  "lexical": {
+   "ielts-bank-5000": 5000,
+   "polyglot-path": 421,
+   "authored": 3884,
+   "ielts-bank-derivative": 2135
+  },
+  "grammar": {
+   "ielts-grammar-24": 24,
+   "ielts-grammar-72": 72,
+   "polyglot-path": 10,
+   "authored-grammar": 196
+  },
+  "note": "ZH/DE equivalents for bank items come from EN_BANK_QUAD (dictionary/offline-built, not human-reviewed item by item). Generated dialogues/readings are composed from each topic own real core/example sentences and labelled by source."
+ },
+ "levels": {
+  "A1": {
+   "file": "a1.json",
+   "topics": 20,
+   "counts": {
+    "topics": 20,
+    "lexical": 1460,
+    "coreSentences": 240,
+    "dialogues": 40,
+    "readings": 40,
+    "listening": 40,
+    "roleplays": 40,
+    "grammarSlots": 40,
+    "exercises": 1720,
+    "srs": 480,
+    "videos": 40
+   }
+  },
+  "A2": {
+   "file": "a2.json",
+   "topics": 22,
+   "counts": {
+    "topics": 22,
+    "lexical": 1606,
+    "coreSentences": 264,
+    "dialogues": 44,
+    "readings": 44,
+    "listening": 44,
+    "roleplays": 44,
+    "grammarSlots": 44,
+    "exercises": 1892,
+    "srs": 528,
+    "videos": 44
+   }
+  },
+  "B1": {
+   "file": "b1.json",
+   "topics": 26,
+   "counts": {
+    "topics": 26,
+    "lexical": 1898,
+    "coreSentences": 338,
+    "dialogues": 52,
+    "readings": 52,
+    "listening": 52,
+    "roleplays": 52,
+    "grammarSlots": 52,
+    "exercises": 2236,
+    "srs": 624,
+    "videos": 52
+   }
+  },
+  "B2": {
+   "file": "b2.json",
+   "topics": 28,
+   "counts": {
+    "topics": 28,
+    "lexical": 2044,
+    "coreSentences": 364,
+    "dialogues": 56,
+    "readings": 56,
+    "listening": 56,
+    "roleplays": 56,
+    "grammarSlots": 56,
+    "exercises": 2392,
+    "srs": 672,
+    "videos": 56
+   }
+  },
+  "C1": {
+   "file": "c1.json",
+   "topics": 30,
+   "counts": {
+    "topics": 30,
+    "lexical": 2212,
+    "coreSentences": 390,
+    "dialogues": 60,
+    "readings": 60,
+    "listening": 60,
+    "roleplays": 60,
+    "grammarSlots": 60,
+    "exercises": 2550,
+    "srs": 720,
+    "videos": 60
+   }
+  },
+  "C2": {
+   "file": "c2.json",
+   "topics": 30,
+   "counts": {
+    "topics": 30,
+    "lexical": 2220,
+    "coreSentences": 372,
+    "dialogues": 60,
+    "readings": 60,
+    "listening": 60,
+    "roleplays": 60,
+    "grammarSlots": 60,
+    "exercises": 2550,
+    "srs": 720,
+    "videos": 60
+   }
+  }
+ }
+}

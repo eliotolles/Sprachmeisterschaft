@@ -2,8 +2,11 @@ import { S, esc, save, srsAdd, toast } from './store.js';
 import { LANGS, LESSONS, buildDictionary, lookup, speak } from './lessons.js';
 import { api, currentUser } from './api.js';
 import { homeView, programView, progressView } from './views/home.js';
-import { lessonView, readerView } from './views/lesson.js';
-import { videoLibraryView, videoPlayerView } from './views/video.js';
+import { lessonView } from './views/lesson.js';
+import { listenLibraryView, listenPlayerView } from './views/video.js';
+import { learnView, topicView } from './views/learn.js';
+import { readingView } from './views/reading.js';
+import { skillsView } from './views/skills.js';
 import { dataView, authView, adminView } from './views/data.js';
 import { initSync, syncPull } from './sync.js';
 
@@ -18,17 +21,71 @@ function applyPrefs() {
   document.documentElement.dataset.theme = S().theme;
   document.documentElement.style.setProperty('--font-scale', S().fontScale);
   document.body.dataset.lang = S().lang;
-  document.querySelectorAll('.bottomnav [data-nav="learn"]').forEach(a => a.href = '#/' + S().lang);
+  document.querySelectorAll('[data-nav="learn"]').forEach(a => a.href = '#/learn/' + S().lang);
+  document.querySelectorAll('[data-nav="read"]').forEach(a => a.href = '#/read/' + S().lang);
+  updateLangBtn();
 }
+// Compact language switcher (top corner): shows current language, menu picks
+// English/中文/Deutsch, jumps straight to that language's learning page and
+// remembers the choice (store.lang, persisted + synced as settings).
+function updateLangBtn() {
+  const label = document.getElementById('lang-btn-label');
+  if (label) label.textContent = LANGS[S().lang]?.native || S().lang;
+  document.querySelectorAll('[data-lang-pick]').forEach(b =>
+    b.setAttribute('aria-checked', b.dataset.langPick === S().lang));
+}
+function closeLangMenu() {
+  const menu = document.getElementById('lang-menu');
+  if (menu) menu.hidden = true;
+  document.getElementById('lang-btn')?.setAttribute('aria-expanded', 'false');
+}
+document.getElementById('lang-btn')?.addEventListener('click', e => {
+  e.stopPropagation();
+  const menu = document.getElementById('lang-menu');
+  const open = menu.hidden;
+  menu.hidden = !open;
+  e.currentTarget.setAttribute('aria-expanded', open);
+  if (open) menu.querySelector(`[data-lang-pick="${S().lang}"]`)?.focus();
+});
+document.querySelectorAll('[data-lang-pick]').forEach(b => b.addEventListener('click', () => {
+  S().lang = b.dataset.langPick;
+  save();
+  closeLangMenu();
+  const target = '#/learn/' + S().lang;
+  if (location.hash === target) render(); else location.hash = target;
+}));
+document.addEventListener('click', e => { if (!e.target.closest('.lang-switch')) closeLangMenu(); });
+window.addEventListener('daniel-polyglot-state', updateLangBtn);
 function route() {
   const h = location.hash.replace(/^#\/?/, '');
-  const [a, b] = h.split('/');
+  const parts = h.split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
+  const [a, b, c] = parts;
   if (!a) return { view: homeView(), nav: 'home' };
+  // Học / lộ trình (curriculum). #/learn, #/hoc, #/learn/{lang}; legacy #/{lang} = program page.
+  if (a === 'learn' || a === 'hoc') {
+    if (LANGS[b]) { S().lang = b; save(); }
+    return { view: learnView(LANGS[b] ? b : S().lang), nav: 'learn' };
+  }
   if (LANGS[a] && !b) { S().lang = a; save(); return { view: programView(a), nav: 'learn' }; }
   if (a === 'lesson' && LANGS[b]) { S().lang = b; save(); return { view: lessonView(b), nav: 'learn' }; }
-  if (a === 'read') return { view: readerView(LANGS[b] ? b : S().lang), nav: 'read' };
-  if (a === 'video' && b) return { view: videoPlayerView(b), nav: 'video' };
-  if (a === 'video') return { view: videoLibraryView(), nav: 'video' };
+  if (a === 'topic' && LANGS[b] && c) { S().lang = b; save(); return { view: topicView(b, c), nav: 'learn' }; }
+  // Đọc: #/read[/{lang}[/{id}]], #/doc alias.
+  if (a === 'read' || a === 'doc') {
+    const lang = LANGS[b] ? b : S().lang;
+    if (LANGS[b]) { S().lang = b; save(); }
+    return { view: readingView(lang, LANGS[b] ? c : b), nav: 'read' };
+  }
+  // Nghe = nghe bằng video. #/listen, #/nghe; legacy #/video[/{id}] redirects
+  // to the same Nghe library/player (no separate Video page).
+  if (a === 'video') {
+    const target = b ? `#/listen/${encodeURIComponent(b)}` : '#/listen';
+    if (location.hash !== target) history.replaceState(null, '', target);
+    return b ? { view: listenPlayerView(b), nav: 'listen' } : { view: listenLibraryView(), nav: 'listen' };
+  }
+  if (a === 'listen' || a === 'nghe') {
+    return b ? { view: listenPlayerView(b), nav: 'listen' } : { view: listenLibraryView(), nav: 'listen' };
+  }
+  if (a === 'skills' || a === 'luyen-tap') return { view: skillsView(b || 'overview'), nav: 'skills' };
   if (a === 'progress') return { view: progressView(), nav: 'progress' };
   if (a === 'data') return { view: dataView(), nav: 'data' };
   if (a === 'admin') return { view: adminView(), nav: 'admin' };
@@ -73,7 +130,7 @@ function openWinner(prefill) {
 function closeWinner() { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); }
 document.querySelectorAll('[data-open-winner]').forEach(b => b.onclick = () => openWinner());
 document.getElementById('winner-close').onclick = closeWinner;
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeWinner(); hidePopup(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeWinner(); hidePopup(); closeLangMenu(); } });
 document.getElementById('winner-form').onsubmit = async e => {
   e.preventDefault();
   const input = document.getElementById('winner-input');
