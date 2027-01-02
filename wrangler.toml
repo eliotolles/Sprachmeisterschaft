@@ -6,7 +6,7 @@ compatibility_date = "2024-11-01"
 directory = "./dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
-run_worker_first = ["/api/*", "/daniel-polyglot"]
+run_worker_first = ["/api/*", "/daniel-polyglot", "/daniel-polyglot/*"]
 
 [vars]
 ADMIN_EMAILS = "dat.nguyenviet.1999@gmail.com,elio.nv260399@gmail.com,dat.nv260399@gmail.com,dat.nguyenviet.99@gmail.com,dat.uneti.1999@gmail.com,dat.uneti.99@gmail.com,dat.sunlife99@gmail.com,admin@sprachmeisterschaft.de,admin@sprach.de"
