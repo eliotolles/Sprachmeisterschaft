@@ -1,0 +1,5154 @@
+{
+ "lang": "en",
+ "totalTopics": 156,
+ "topics": [
+  {
+   "id": "en-a1-01",
+   "level": "A1",
+   "order": 1,
+   "globalOrder": 1,
+   "difficultyScore": 1,
+   "titleVi": "chào hỏi/tên/tuổi/quốc tịch/nghề",
+   "titleEn": "Greetings, names, age, nationality and jobs",
+   "outcomes": [
+    "Chào hỏi, nói tên, tuổi, quê quán, quốc tịch và nghề trong 30 giây đầu.",
+    "Nghe hiểu video A1 về chào hỏi/tên/tuổi/quốc tịch/nghề và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ be: am / is / are; Tính từ đứng trước danh từ."
+   ],
+   "videoIds": [
+    "I_tRSrPru94",
+    "QQavoMYmMVE"
+   ],
+   "grammarTitles": [
+    "Động từ be: am / is / are",
+    "Tính từ đứng trước danh từ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-02",
+   "level": "A1",
+   "order": 2,
+   "globalOrder": 2,
+   "difficultyScore": 2,
+   "titleVi": "số/giờ/ngày/lịch",
+   "titleEn": "Numbers, time, days and calendars",
+   "outcomes": [
+    "Nói số, giờ, ngày tháng và lịch hẹn đơn giản không nhầm.",
+    "Nghe hiểu video A1 về số/giờ/ngày/lịch và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đại từ và sở hữu; Trạng từ tần suất và vị trí."
+   ],
+   "videoIds": [
+    "4lupBqDJuBg",
+    "QCiDsT-aMEU"
+   ],
+   "grammarTitles": [
+    "Đại từ và sở hữu",
+    "Trạng từ tần suất và vị trí"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-03",
+   "level": "A1",
+   "order": 3,
+   "globalOrder": 3,
+   "difficultyScore": 3,
+   "titleVi": "gia đình",
+   "titleEn": "Family and relatives",
+   "outcomes": [
+    "Giới thiệu thành viên gia đình, tuổi và nghề của họ.",
+    "Nghe hiểu video A1 về gia đình và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hiện tại đơn; Câu hỏi Yes/No với do/does."
+   ],
+   "videoIds": [
+    "v9EU41cuhHY",
+    "cyRaZA9ZD08"
+   ],
+   "grammarTitles": [
+    "Hiện tại đơn",
+    "Câu hỏi Yes/No với do/does"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-04",
+   "level": "A1",
+   "order": 4,
+   "globalOrder": 4,
+   "difficultyScore": 4,
+   "titleVi": "nhà ở/đồ vật",
+   "titleEn": "Home, rooms and everyday objects",
+   "outcomes": [
+    "Mô tả nhà ở, các phòng và đồ vật quen thuộc.",
+    "Nghe hiểu video A1 về nhà ở/đồ vật và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Trạng từ tần suất; Câu hỏi Wh- với be và do."
+   ],
+   "videoIds": [
+    "Te-UyphkKRk",
+    "1Lo_ICJYxZI"
+   ],
+   "grammarTitles": [
+    "Trạng từ tần suất",
+    "Câu hỏi Wh- với be và do"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-05",
+   "level": "A1",
+   "order": 5,
+   "globalOrder": 5,
+   "difficultyScore": 5,
+   "titleVi": "sinh hoạt",
+   "titleEn": "Daily routines",
+   "outcomes": [
+    "Kể sinh hoạt hằng ngày theo thứ tự thời gian.",
+    "Nghe hiểu video A1 về sinh hoạt và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hiện tại tiếp diễn; Câu mệnh lệnh và Let's."
+   ],
+   "videoIds": [
+    "bq6GBbh3uhU",
+    "pX91MG83Etc"
+   ],
+   "grammarTitles": [
+    "Hiện tại tiếp diễn",
+    "Câu mệnh lệnh và Let's"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-06",
+   "level": "A1",
+   "order": 6,
+   "globalOrder": 6,
+   "difficultyScore": 6,
+   "titleVi": "ăn uống/gọi món",
+   "titleEn": "Food, drink and ordering",
+   "outcomes": [
+    "Gọi món, hỏi giá và nói mình thích/không thích món gì.",
+    "Nghe hiểu video A1 về ăn uống/gọi món và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Quá khứ đơn; Can/can't khả năng và xin phép."
+   ],
+   "videoIds": [
+    "6rFolPv2ntQ",
+    "QL81mKkoa4I"
+   ],
+   "grammarTitles": [
+    "Quá khứ đơn",
+    "Can/can't khả năng và xin phép"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-07",
+   "level": "A1",
+   "order": 7,
+   "globalOrder": 7,
+   "difficultyScore": 7,
+   "titleVi": "mua sắm/giá",
+   "titleEn": "Shopping and prices",
+   "outcomes": [
+    "Hỏi giá, mặc cả nhẹ và thanh toán khi mua sắm.",
+    "Nghe hiểu video A1 về mua sắm/giá và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ “là”: be / 是 / sein; Would like lịch sự."
+   ],
+   "videoIds": [
+    "UK3jgQ0gQcM",
+    "zILBxN25nJs"
+   ],
+   "grammarTitles": [
+    "Động từ “là”: be / 是 / sein",
+    "Would like lịch sự"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-08",
+   "level": "A1",
+   "order": 8,
+   "globalOrder": 8,
+   "difficultyScore": 8,
+   "titleVi": "quần áo/thời tiết",
+   "titleEn": "Clothes and weather",
+   "outcomes": [
+    "Nói về quần áo đang mặc và thời tiết hôm nay.",
+    "Nghe hiểu video A1 về quần áo/thời tiết và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Thì hiện tại đơn: thói quen và sự thật; Hiện tại tiếp diễn cho việc đang xảy ra."
+   ],
+   "videoIds": [
+    "3LoDWINL9Rw",
+    "sMg4vj6ugSs"
+   ],
+   "grammarTitles": [
+    "Thì hiện tại đơn: thói quen và sự thật",
+    "Hiện tại tiếp diễn cho việc đang xảy ra"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-09",
+   "level": "A1",
+   "order": 9,
+   "globalOrder": 9,
+   "difficultyScore": 9,
+   "titleVi": "cơ thể/sức khỏe",
+   "titleEn": "Body and basic health",
+   "outcomes": [
+    "Nói bộ phận cơ thể và tình trạng sức khỏe cơ bản.",
+    "Nghe hiểu video A1 về cơ thể/sức khỏe và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Trật tự từ trong câu cơ bản; Quá khứ đơn động từ có quy tắc."
+   ],
+   "videoIds": [
+    "LAYbOaKn8DY",
+    "4Hd2lw8rvhc"
+   ],
+   "grammarTitles": [
+    "Trật tự từ trong câu cơ bản",
+    "Quá khứ đơn động từ có quy tắc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-10",
+   "level": "A1",
+   "order": 10,
+   "globalOrder": 10,
+   "difficultyScore": 10,
+   "titleVi": "địa điểm/chỉ đường/phương tiện",
+   "titleEn": "Places, directions and transport",
+   "outcomes": [
+    "Hỏi đường, chỉ đường và nói phương tiện đi lại.",
+    "Nghe hiểu video A1 về địa điểm/chỉ đường/phương tiện và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Số đếm, giờ giấc và ngày tháng; Quá khứ đơn bất quy tắc."
+   ],
+   "videoIds": [
+    "T3AJ29_2IX8",
+    "q_IThYAFPI0"
+   ],
+   "grammarTitles": [
+    "Số đếm, giờ giấc và ngày tháng",
+    "Quá khứ đơn bất quy tắc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-11",
+   "level": "A1",
+   "order": 11,
+   "globalOrder": 11,
+   "difficultyScore": 11,
+   "titleVi": "công việc/đồ dùng",
+   "titleEn": "Work tools and workplace basics",
+   "outcomes": [
+    "Gọi tên đồ dùng nơi làm việc và hỏi mượn/trả.",
+    "Nghe hiểu video A1 về công việc/đồ dùng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mạo từ và giống danh từ: a/the, lượng từ, der/die/das; Quá khứ đơn phủ định và câu hỏi."
+   ],
+   "videoIds": [
+    "NcZMD1t_WXo",
+    "CQDJKdmpxOI"
+   ],
+   "grammarTitles": [
+    "Mạo từ và giống danh từ: a/the, lượng từ, der/die/das",
+    "Quá khứ đơn phủ định và câu hỏi"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-12",
+   "level": "A1",
+   "order": 12,
+   "globalOrder": 12,
+   "difficultyScore": 12,
+   "titleVi": "học tập/lớp học",
+   "titleEn": "Study and the classroom",
+   "outcomes": [
+    "Hỏi đáp trong lớp học và nói về việc học của mình.",
+    "Nghe hiểu video A1 về học tập/lớp học và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đặt câu hỏi: yes/no và câu hỏi có từ để hỏi; Was/were quá khứ của be."
+   ],
+   "videoIds": [
+    "s6dhASIRYZw",
+    "DGAUQIcY8FA"
+   ],
+   "grammarTitles": [
+    "Đặt câu hỏi: yes/no và câu hỏi có từ để hỏi",
+    "Was/were quá khứ của be"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-13",
+   "level": "A1",
+   "order": 13,
+   "globalOrder": 13,
+   "difficultyScore": 13,
+   "titleVi": "sở thích",
+   "titleEn": "Hobbies and free time",
+   "outcomes": [
+    "Nói sở thích, tần suất và rủ bạn cùng tham gia.",
+    "Nghe hiểu video A1 về sở thích và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Sở hữu và đại từ nhân xưng lịch sự Sie / 您; Tương lai will quyết định tức thì."
+   ],
+   "videoIds": [
+    "x2SQcTFvVzw",
+    "xfMnWypEufs"
+   ],
+   "grammarTitles": [
+    "Sở hữu và đại từ nhân xưng lịch sự Sie / 您",
+    "Tương lai will quyết định tức thì"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-14",
+   "level": "A1",
+   "order": 14,
+   "globalOrder": 14,
+   "difficultyScore": 14,
+   "titleVi": "điện thoại/tin nhắn/internet",
+   "titleEn": "Phones, messages and the internet",
+   "outcomes": [
+    "Gọi điện, nhắn tin và nói về dùng internet hằng ngày.",
+    "Nghe hiểu video A1 về điện thoại/tin nhắn/internet và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Danh từ số ít và số nhiều bất quy tắc; Be going to kế hoạch đã định."
+   ],
+   "videoIds": [
+    "H9jUV2AQphY",
+    "CKBIobXLrrc"
+   ],
+   "grammarTitles": [
+    "Danh từ số ít và số nhiều bất quy tắc",
+    "Be going to kế hoạch đã định"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-15",
+   "level": "A1",
+   "order": 15,
+   "globalOrder": 15,
+   "difficultyScore": 15,
+   "titleVi": "khách sạn/du lịch",
+   "titleEn": "Hotels and travel basics",
+   "outcomes": [
+    "Nhận phòng khách sạn, hỏi tiện ích và nói kế hoạch đi lại.",
+    "Nghe hiểu video A1 về khách sạn/du lịch và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Sở hữu cách 's; So sánh hơn và nhất tính từ ngắn."
+   ],
+   "videoIds": [
+    "2eXHcmbqFFg",
+    "y4rVYbfbhcE"
+   ],
+   "grammarTitles": [
+    "Sở hữu cách 's",
+    "So sánh hơn và nhất tính từ ngắn"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-16",
+   "level": "A1",
+   "order": 16,
+   "globalOrder": 16,
+   "difficultyScore": 16,
+   "titleVi": "cuối tuần/việc đã xảy ra",
+   "titleEn": "Last weekend: talking about the past",
+   "outcomes": [
+    "Kể việc đã xảy ra cuối tuần trước bằng quá khứ đơn.",
+    "Nghe hiểu video A1 về cuối tuần/việc đã xảy ra và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đại từ chỉ định this/that/these/those; Much/many/few/little và a lot of."
+   ],
+   "videoIds": [
+    "7BDjr0Oc6VM",
+    "kTf0V4HyFtM"
+   ],
+   "grammarTitles": [
+    "Đại từ chỉ định this/that/these/those",
+    "Much/many/few/little và a lot of"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-17",
+   "level": "A1",
+   "order": 17,
+   "globalOrder": 17,
+   "difficultyScore": 17,
+   "titleVi": "kế hoạch ngày mai",
+   "titleEn": "Tomorrow: simple plans",
+   "outcomes": [
+    "Nói kế hoạch ngày mai và tuần tới.",
+    "Nghe hiểu video A1 về kế hoạch ngày mai và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: There is / there are với số lượng; Some/any/no/every."
+   ],
+   "videoIds": [
+    "91sCUUVTDV8",
+    "8Whu9xgm3dE"
+   ],
+   "grammarTitles": [
+    "There is / there are với số lượng",
+    "Some/any/no/every"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-18",
+   "level": "A1",
+   "order": 18,
+   "globalOrder": 18,
+   "difficultyScore": 18,
+   "titleVi": "nhờ giúp/khẩn cấp",
+   "titleEn": "Asking for help and emergencies",
+   "outcomes": [
+    "Nhờ giúp đỡ, báo mất đồ và xử lý tình huống khẩn cấp cơ bản.",
+    "Nghe hiểu video A1 về nhờ giúp/khẩn cấp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ nơi chốn in/on/at; Đại từ sở hữu mine/yours/hers."
+   ],
+   "videoIds": [
+    "c5TfNZYwLgc",
+    "vlNqXVmMPNY"
+   ],
+   "grammarTitles": [
+    "Giới từ nơi chốn in/on/at",
+    "Đại từ sở hữu mine/yours/hers"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-19",
+   "level": "A1",
+   "order": 19,
+   "globalOrder": 19,
+   "difficultyScore": 19,
+   "titleVi": "thích/ghét/ý kiến đơn giản",
+   "titleEn": "Likes, dislikes and simple opinions",
+   "outcomes": [
+    "Nói thích/ghét và ý kiến đơn giản kèm lý do ngắn.",
+    "Nghe hiểu video A1 về thích/ghét/ý kiến đơn giản và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ thời gian at/on/in; Động từ be: am / is / are."
+   ],
+   "videoIds": [
+    "wUF33157hYI",
+    "Jcnf1ewZyX8"
+   ],
+   "grammarTitles": [
+    "Giới từ thời gian at/on/in",
+    "Động từ be: am / is / are"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a1-20",
+   "level": "A1",
+   "order": 20,
+   "globalOrder": 20,
+   "difficultyScore": 20,
+   "titleVi": "ngày đầu đi làm/nghe chỉ dẫn",
+   "titleEn": "First day at work: understanding instructions",
+   "outcomes": [
+    "Hiểu chỉ dẫn ngày đầu đi làm, hỏi lại và xác nhận thứ tự việc.",
+    "Nghe hiểu video A1 về ngày đầu đi làm/nghe chỉ dẫn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mạo từ a/an theo âm; Động từ be: am / is / are."
+   ],
+   "videoIds": [
+    "K5GJt-CRiFk",
+    "LLvGYEjutWo"
+   ],
+   "grammarTitles": [
+    "Mạo từ a/an theo âm",
+    "Động từ be: am / is / are"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-01",
+   "level": "A2",
+   "order": 1,
+   "globalOrder": 21,
+   "difficultyScore": 101,
+   "titleVi": "tiểu sử/trải nghiệm",
+   "titleEn": "Biography and past experience",
+   "outcomes": [
+    "Kể tiểu sử ngắn và trải nghiệm đã qua theo trình tự.",
+    "Nghe hiểu video A2 về tiểu sử/trải nghiệm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tương lai: will và be going to; Trật tự tính từ."
+   ],
+   "videoIds": [
+    "dbtj1v4KiJQ",
+    "yHNOHXFbP78"
+   ],
+   "grammarTitles": [
+    "Tương lai: will và be going to",
+    "Trật tự tính từ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-02",
+   "level": "A2",
+   "order": 2,
+   "globalOrder": 22,
+   "difficultyScore": 102,
+   "titleVi": "gia đình/quan hệ/tính cách",
+   "titleEn": "Family relationships and personality",
+   "outcomes": [
+    "Mô tả tính cách người thân, đồng nghiệp và quan hệ giữa họ.",
+    "Nghe hiểu video A2 về gia đình/quan hệ/tính cách và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hiện tại hoàn thành; Must và have to nghĩa vụ."
+   ],
+   "videoIds": [
+    "K44UVyaXGoM",
+    "osDr7To4Ml4"
+   ],
+   "grammarTitles": [
+    "Hiện tại hoàn thành",
+    "Must và have to nghĩa vụ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-03",
+   "level": "A2",
+   "order": 3,
+   "globalOrder": 23,
+   "difficultyScore": 103,
+   "titleVi": "nhà ở/thuê phòng",
+   "titleEn": "Housing and renting a room",
+   "outcomes": [
+    "Hỏi thuê phòng, giá, tiền cọc và điều kiện ở.",
+    "Nghe hiểu video A2 về nhà ở/thuê phòng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ khuyết thiếu: can, could, must, should; Should lời khuyên."
+   ],
+   "videoIds": [
+    "on_1sS6Ii8M",
+    "BRdTUrxiXKs"
+   ],
+   "grammarTitles": [
+    "Động từ khuyết thiếu: can, could, must, should",
+    "Should lời khuyên"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-04",
+   "level": "A2",
+   "order": 4,
+   "globalOrder": 24,
+   "difficultyScore": 104,
+   "titleVi": "khu phố/dịch vụ",
+   "titleEn": "Neighbourhood and local services",
+   "outcomes": [
+    "Hỏi và dùng dịch vụ quanh khu phố nơi ở.",
+    "Nghe hiểu video A2 về khu phố/dịch vụ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So sánh hơn và nhất; Hiện tại đơn vs tiếp diễn."
+   ],
+   "videoIds": [
+    "8_npDNRKGIE",
+    "fUGRyWAyAPA"
+   ],
+   "grammarTitles": [
+    "So sánh hơn và nhất",
+    "Hiện tại đơn vs tiếp diễn"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-05",
+   "level": "A2",
+   "order": 5,
+   "globalOrder": 25,
+   "difficultyScore": 105,
+   "titleVi": "sức khỏe/bác sĩ/hiệu thuốc",
+   "titleEn": "Health, doctors and pharmacies",
+   "outcomes": [
+    "Mô tả triệu chứng, đặt hẹn khám và mua thuốc.",
+    "Nghe hiểu video A2 về sức khỏe/bác sĩ/hiệu thuốc và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện loại 1; Quá khứ tiếp diễn và quá khứ đơn when/while."
+   ],
+   "videoIds": [
+    "WmyTLhLnP1M",
+    "RaB5Bydz8rE"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện loại 1",
+    "Quá khứ tiếp diễn và quá khứ đơn when/while"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-06",
+   "level": "A2",
+   "order": 6,
+   "globalOrder": 26,
+   "difficultyScore": 106,
+   "titleVi": "nấu ăn/nhà hàng/khiếu nại đơn giản",
+   "titleEn": "Cooking, restaurants and simple complaints",
+   "outcomes": [
+    "Nấu ăn, gọi món và khiếu nại đơn giản lịch sự.",
+    "Nghe hiểu video A2 về nấu ăn/nhà hàng/khiếu nại đơn giản và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề quan hệ who / which / that; Hiện tại tiếp diễn cho tương lai gần."
+   ],
+   "videoIds": [
+    "z_8BBCg9cNw",
+    "GDMgyClgt1c"
+   ],
+   "grammarTitles": [
+    "Mệnh đề quan hệ who / which / that",
+    "Hiện tại tiếp diễn cho tương lai gần"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-07",
+   "level": "A2",
+   "order": 7,
+   "globalOrder": 27,
+   "difficultyScore": 107,
+   "titleVi": "mua sắm/đổi trả",
+   "titleEn": "Shopping, returns and exchanges",
+   "outcomes": [
+    "Đổi trả hàng, hỏi hoàn tiền và chọn size/màu.",
+    "Nghe hiểu video A2 về mua sắm/đổi trả và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Danh từ đếm được và không đếm được; Hiện tại hoàn thành kinh nghiệm."
+   ],
+   "videoIds": [
+    "d8BR6hsvzoY",
+    "2mnL9jPVzsk"
+   ],
+   "grammarTitles": [
+    "Danh từ đếm được và không đếm được",
+    "Hiện tại hoàn thành kinh nghiệm"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-08",
+   "level": "A2",
+   "order": 8,
+   "globalOrder": 28,
+   "difficultyScore": 108,
+   "titleVi": "đi lại/trễ chuyến/mất đồ",
+   "titleEn": "Travel problems: delays and lost property",
+   "outcomes": [
+    "Xử lý trễ chuyến, mất đồ và hỏi thông tin đi lại.",
+    "Nghe hiểu video A2 về đi lại/trễ chuyến/mất đồ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mạo từ a / an / the; For và since với hiện tại hoàn thành."
+   ],
+   "videoIds": [
+    "N6fInWhiz3I",
+    "61Pgo-puryk"
+   ],
+   "grammarTitles": [
+    "Mạo từ a / an / the",
+    "For và since với hiện tại hoàn thành"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-09",
+   "level": "A2",
+   "order": 9,
+   "globalOrder": 29,
+   "difficultyScore": 109,
+   "titleVi": "thời tiết/môi trường gần",
+   "titleEn": "Weather and the local environment",
+   "outcomes": [
+    "Nói thời tiết theo mùa và môi trường quanh nơi sống.",
+    "Nghe hiểu video A2 về thời tiết/môi trường gần và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mạo từ zero: không dùng the; Điều kiện loại 0 và loại 1."
+   ],
+   "videoIds": [
+    "_dzHB29fEQA",
+    "HluezYEss_E"
+   ],
+   "grammarTitles": [
+    "Mạo từ zero: không dùng the",
+    "Điều kiện loại 0 và loại 1"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-10",
+   "level": "A2",
+   "order": 10,
+   "globalOrder": 30,
+   "difficultyScore": 110,
+   "titleVi": "ca làm/nhiệm vụ/đồng nghiệp",
+   "titleEn": "Shifts, tasks and colleagues",
+   "outcomes": [
+    "Nói ca làm, nhiệm vụ, đồng nghiệp và đổi ca.",
+    "Nghe hiểu video A2 về ca làm/nhiệm vụ/đồng nghiệp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: this / that / these / those; Bị động hiện tại và quá khứ."
+   ],
+   "videoIds": [
+    "_B2OYMuaXD4",
+    "O6h8qq5rBi0"
+   ],
+   "grammarTitles": [
+    "this / that / these / those",
+    "Bị động hiện tại và quá khứ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-11",
+   "level": "A2",
+   "order": 11,
+   "globalOrder": 31,
+   "difficultyScore": 111,
+   "titleVi": "tìm việc/CV/phỏng vấn đơn giản",
+   "titleEn": "Job hunting, CVs and simple interviews",
+   "outcomes": [
+    "Giới thiệu kinh nghiệm và trả lời phỏng vấn đơn giản.",
+    "Nghe hiểu video A2 về tìm việc/CV/phỏng vấn đơn giản và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: some / any / no / every; Mệnh đề quan hệ who/which/that."
+   ],
+   "videoIds": [
+    "nhTcuUvLGOE",
+    "aYIEJKIUTcQ"
+   ],
+   "grammarTitles": [
+    "some / any / no / every",
+    "Mệnh đề quan hệ who/which/that"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-12",
+   "level": "A2",
+   "order": 12,
+   "globalOrder": 32,
+   "difficultyScore": 112,
+   "titleVi": "tiền/ngân hàng/thanh toán",
+   "titleEn": "Money, banking and payments",
+   "outcomes": [
+    "Mở tài khoản, thanh toán và nói thói quen chi tiêu.",
+    "Nghe hiểu video A2 về tiền/ngân hàng/thanh toán và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: much / many / few / little / a lot of; So sánh hơn và nhất tính từ dài."
+   ],
+   "videoIds": [
+    "hqt3mRgaA5g",
+    "Un4cyxDcGMI"
+   ],
+   "grammarTitles": [
+    "much / many / few / little / a lot of",
+    "So sánh hơn và nhất tính từ dài"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-13",
+   "level": "A2",
+   "order": 13,
+   "globalOrder": 33,
+   "difficultyScore": 113,
+   "titleVi": "điện thoại/email/đặt hẹn",
+   "titleEn": "Phone calls, email and appointments",
+   "outcomes": [
+    "Gọi điện, viết email ngắn và đặt/hủy hẹn.",
+    "Nghe hiểu video A2 về điện thoại/email/đặt hẹn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Trạng từ -ly và vị trí; So sánh bất quy tắc good/bad/far."
+   ],
+   "videoIds": [
+    "drS7fmr9BkU",
+    "TeNTh1t7wVo"
+   ],
+   "grammarTitles": [
+    "Trạng từ -ly và vị trí",
+    "So sánh bất quy tắc good/bad/far"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-14",
+   "level": "A2",
+   "order": 14,
+   "globalOrder": 34,
+   "difficultyScore": 114,
+   "titleVi": "khóa học/học ngôn ngữ",
+   "titleEn": "Courses and learning languages",
+   "outcomes": [
+    "Nói khóa học, cách học ngoại ngữ và tiến bộ của mình.",
+    "Nghe hiểu video A2 về khóa học/học ngôn ngữ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ thời gian: at / on / in; As...as so sánh bằng."
+   ],
+   "videoIds": [
+    "Stfu9pWHgqY",
+    "ghMvuHtv1Iw"
+   ],
+   "grammarTitles": [
+    "Giới từ thời gian: at / on / in",
+    "As...as so sánh bằng"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-15",
+   "level": "A2",
+   "order": 15,
+   "globalOrder": 35,
+   "difficultyScore": 115,
+   "titleVi": "giải trí/phim/mạng xã hội",
+   "titleEn": "Entertainment, films and social media",
+   "outcomes": [
+    "Nói phim, giải trí và thói quen mạng xã hội.",
+    "Nghe hiểu video A2 về giải trí/phim/mạng xã hội và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ nơi chốn: at / in / on / under / between; Both/either/neither."
+   ],
+   "videoIds": [
+    "c1KFqXL0I0Q",
+    "OLwe9a5ammE"
+   ],
+   "grammarTitles": [
+    "Giới từ nơi chốn: at / in / on / under / between",
+    "Both/either/neither"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-16",
+   "level": "A2",
+   "order": 16,
+   "globalOrder": 36,
+   "difficultyScore": 116,
+   "titleVi": "kỳ nghỉ/trải nghiệm đã qua",
+   "titleEn": "Holidays and past trips",
+   "outcomes": [
+    "Kể kỳ nghỉ đã qua và điều mình thích nhất.",
+    "Nghe hiểu video A2 về kỳ nghỉ/trải nghiệm đã qua và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: There is / there are; All/every/each."
+   ],
+   "videoIds": [
+    "yJ5fpEFx6j8",
+    "x9MqYQYAGdA"
+   ],
+   "grammarTitles": [
+    "There is / there are",
+    "All/every/each"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-17",
+   "level": "A2",
+   "order": 17,
+   "globalOrder": 37,
+   "difficultyScore": 117,
+   "titleVi": "kế hoạch/dự định/lời hứa",
+   "titleEn": "Plans, intentions and promises",
+   "outcomes": [
+    "Nói dự định, lời hứa và mục tiêu gần.",
+    "Nghe hiểu video A2 về kế hoạch/dự định/lời hứa và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu hỏi Wh- và câu hỏi chủ ngữ; Tính từ -ed và -ing cảm xúc."
+   ],
+   "videoIds": [
+    "mhCAuZBPaNM",
+    "lrTRNbC3BDQ"
+   ],
+   "grammarTitles": [
+    "Câu hỏi Wh- và câu hỏi chủ ngữ",
+    "Tính từ -ed và -ing cảm xúc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-18",
+   "level": "A2",
+   "order": 18,
+   "globalOrder": 38,
+   "difficultyScore": 118,
+   "titleVi": "so sánh/lựa chọn",
+   "titleEn": "Comparing and choosing",
+   "outcomes": [
+    "So sánh hai lựa chọn và giải thích mình chọn cái nào.",
+    "Nghe hiểu video A2 về so sánh/lựa chọn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: would like / want / need lịch sự; Trạng từ -ly và tính từ bất quy tắc."
+   ],
+   "videoIds": [
+    "zAKnC2kr1_I",
+    "I4G9TjlbdtM"
+   ],
+   "grammarTitles": [
+    "would like / want / need lịch sự",
+    "Trạng từ -ly và tính từ bất quy tắc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-19",
+   "level": "A2",
+   "order": 19,
+   "globalOrder": 39,
+   "difficultyScore": 119,
+   "titleVi": "quy định/an toàn",
+   "titleEn": "Rules and safety basics",
+   "outcomes": [
+    "Hiểu quy định, biển báo và nói việc được/không được làm.",
+    "Nghe hiểu video A2 về quy định/an toàn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So sánh bất quy tắc: good-better-best; Tương lai: will và be going to."
+   ],
+   "videoIds": [
+    "3cp02yAey-4",
+    "5TGVFWckkDA"
+   ],
+   "grammarTitles": [
+    "So sánh bất quy tắc: good-better-best",
+    "Tương lai: will và be going to"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-20",
+   "level": "A2",
+   "order": 20,
+   "globalOrder": 40,
+   "difficultyScore": 120,
+   "titleVi": "khách hàng yêu cầu/phàn nàn/xin lỗi",
+   "titleEn": "Customer requests, complaints and apologies",
+   "outcomes": [
+    "Tiếp nhận yêu cầu, phàn nàn của khách và xin lỗi đúng mực.",
+    "Nghe hiểu video A2 về khách hàng yêu cầu/phàn nàn/xin lỗi và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ tình thái: can/must, 能/要, können/müssen/dürfen; Tương lai: will và be going to."
+   ],
+   "videoIds": [
+    "T-IV_B3JGgk",
+    "E3G-dsvZHGU"
+   ],
+   "grammarTitles": [
+    "Động từ tình thái: can/must, 能/要, können/müssen/dürfen",
+    "Tương lai: will và be going to"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-21",
+   "level": "A2",
+   "order": 21,
+   "globalOrder": 41,
+   "difficultyScore": 121,
+   "titleVi": "quy trình kho/khách sạn/bếp",
+   "titleEn": "Warehouse, hotel and kitchen procedures",
+   "outcomes": [
+    "Mô tả quy trình kho, buồng phòng và bếp theo từng bước.",
+    "Nghe hiểu video A2 về quy trình kho/khách sạn/bếp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Thì quá khứ: kể kinh nghiệm và việc đã xảy ra; Tương lai: will và be going to."
+   ],
+   "videoIds": [
+    "q4JyFF46528",
+    "FJrRiVjeOMc"
+   ],
+   "grammarTitles": [
+    "Thì quá khứ: kể kinh nghiệm và việc đã xảy ra",
+    "Tương lai: will và be going to"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-a2-22",
+   "level": "A2",
+   "order": 22,
+   "globalOrder": 42,
+   "difficultyScore": 122,
+   "titleVi": "xã giao/mời/từ chối lịch sự",
+   "titleEn": "Socialising: invitations and polite refusals",
+   "outcomes": [
+    "Mời, nhận lời và từ chối lịch sự trong xã giao.",
+    "Nghe hiểu video A2 về xã giao/mời/từ chối lịch sự và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Kế hoạch tương lai: will/going to, 会/打算, werden/möchten; Tương lai: will và be going to."
+   ],
+   "videoIds": [
+    "aA8sgiw-8jA",
+    "UcVNwvpQm8A"
+   ],
+   "grammarTitles": [
+    "Kế hoạch tương lai: will/going to, 会/打算, werden/möchten",
+    "Tương lai: will và be going to"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-01",
+   "level": "B1",
+   "order": 1,
+   "globalOrder": 43,
+   "difficultyScore": 201,
+   "titleVi": "câu chuyện đời/bước ngoặt",
+   "titleEn": "Life stories and turning points",
+   "outcomes": [
+    "Kể câu chuyện đời và bước ngoặt kèm cảm xúc, bài học.",
+    "Nghe hiểu video B1 về câu chuyện đời/bước ngoặt và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Bị động cơ bản; Động từ trạng thái không dùng tiếp diễn."
+   ],
+   "videoIds": [
+    "UsvNXyblKz8",
+    "SKd2rEmj41I"
+   ],
+   "grammarTitles": [
+    "Bị động cơ bản",
+    "Động từ trạng thái không dùng tiếp diễn"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-02",
+   "level": "B1",
+   "order": 2,
+   "globalOrder": 44,
+   "difficultyScore": 202,
+   "titleVi": "kinh nghiệm/kỹ năng/điểm mạnh",
+   "titleEn": "Experience, skills and strengths",
+   "outcomes": [
+    "Trình bày kinh nghiệm, kỹ năng và điểm mạnh có ví dụ.",
+    "Nghe hiểu video B1 về kinh nghiệm/kỹ năng/điểm mạnh và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện loại 2; Hiện tại hoàn thành vs quá khứ đơn."
+   ],
+   "videoIds": [
+    "3kxF1-jkz-U",
+    "Wd3NIZiQCKU"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện loại 2",
+    "Hiện tại hoàn thành vs quá khứ đơn"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-03",
+   "level": "B1",
+   "order": 3,
+   "globalOrder": 45,
+   "difficultyScore": 203,
+   "titleVi": "phỏng vấn",
+   "titleEn": "Job interviews in depth",
+   "outcomes": [
+    "Trả lời phỏng vấn đầy đủ: giới thiệu, điểm mạnh/yếu, lương, ngày bắt đầu.",
+    "Nghe hiểu video B1 về phỏng vấn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện loại 3 và câu ước; Just/already/yet vị trí."
+   ],
+   "videoIds": [
+    "YXYx7366YcQ",
+    "zjIEEKrA4XQ"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện loại 3 và câu ước",
+    "Just/already/yet vị trí"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-04",
+   "level": "B1",
+   "order": 4,
+   "globalOrder": 46,
+   "difficultyScore": 204,
+   "titleVi": "nhóm/cấp trên",
+   "titleEn": "Teams and managers",
+   "outcomes": [
+    "Làm việc nhóm, báo cáo cấp trên và nhận phản hồi.",
+    "Nghe hiểu video B1 về nhóm/cấp trên và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu phức và từ nối lập luận; Điều kiện loại 2 không thật hiện tại."
+   ],
+   "videoIds": [
+    "y4nSs263nK4",
+    "v_tRYO72AvM"
+   ],
+   "grammarTitles": [
+    "Câu phức và từ nối lập luận",
+    "Điều kiện loại 2 không thật hiện tại"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-05",
+   "level": "B1",
+   "order": 5,
+   "globalOrder": 47,
+   "difficultyScore": 205,
+   "titleVi": "khách hàng khó",
+   "titleEn": "Difficult customers",
+   "outcomes": [
+    "Xử lý khách khó: lắng nghe, giữ bình tĩnh, đề xuất giải pháp.",
+    "Nghe hiểu video B1 về khách hàng khó và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Quá khứ hoàn thành; Điều kiện loại 3 không thật quá khứ."
+   ],
+   "videoIds": [
+    "X7nDkvYSbfs",
+    "mItKBwTEenw"
+   ],
+   "grammarTitles": [
+    "Quá khứ hoàn thành",
+    "Điều kiện loại 3 không thật quá khứ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-06",
+   "level": "B1",
+   "order": 6,
+   "globalOrder": 48,
+   "difficultyScore": 206,
+   "titleVi": "bán hàng/giải thích sản phẩm",
+   "titleEn": "Selling and explaining products",
+   "outcomes": [
+    "Giải thích sản phẩm/dịch vụ và thuyết phục khách mua.",
+    "Nghe hiểu video B1 về bán hàng/giải thích sản phẩm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu tường thuật; Bị động với modal."
+   ],
+   "videoIds": [
+    "kXxY15IVpJ8",
+    "IPkc03sObU0"
+   ],
+   "grammarTitles": [
+    "Câu tường thuật",
+    "Bị động với modal"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-07",
+   "level": "B1",
+   "order": 7,
+   "globalOrder": 49,
+   "difficultyScore": 207,
+   "titleVi": "khách sạn/buồng phòng",
+   "titleEn": "Hotels and housekeeping work",
+   "outcomes": [
+    "Làm buồng phòng: nhận phòng, dọn phòng, xử lý yêu cầu của khách.",
+    "Nghe hiểu video B1 về khách sạn/buồng phòng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đại từ phản thân: myself, yourself; Câu tường thuật câu kể."
+   ],
+   "videoIds": [
+    "05sSUfr4NcY",
+    "KPQReU7sZgs"
+   ],
+   "grammarTitles": [
+    "Đại từ phản thân: myself, yourself",
+    "Câu tường thuật câu kể"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-08",
+   "level": "B1",
+   "order": 8,
+   "globalOrder": 50,
+   "difficultyScore": 208,
+   "titleVi": "kho/đóng gói/giao nhận",
+   "titleEn": "Warehouse, packing and delivery",
+   "outcomes": [
+    "Nhận, phân loại, đóng gói, dán nhãn và giao nhận hàng.",
+    "Nghe hiểu video B1 về kho/đóng gói/giao nhận và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tính từ -ed và -ing: bored / boring; Câu tường thuật câu hỏi."
+   ],
+   "videoIds": [
+    "Aj5HBYroYS4",
+    "_WHCjv1MRmM"
+   ],
+   "grammarTitles": [
+    "Tính từ -ed và -ing: bored / boring",
+    "Câu tường thuật câu hỏi"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-09",
+   "level": "B1",
+   "order": 9,
+   "globalOrder": 51,
+   "difficultyScore": 209,
+   "titleVi": "bếp/an toàn thực phẩm",
+   "titleEn": "Kitchens and food safety",
+   "outcomes": [
+    "Chuẩn bị thực phẩm và tuân thủ an toàn vệ sinh bếp.",
+    "Nghe hiểu video B1 về bếp/an toàn thực phẩm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hiện tại đơn vs tiếp diễn: động từ trạng thái; Câu tường thuật mệnh lệnh."
+   ],
+   "videoIds": [
+    "nx2BboYL2Y0",
+    "6Dubwx8_FCQ"
+   ],
+   "grammarTitles": [
+    "Hiện tại đơn vs tiếp diễn: động từ trạng thái",
+    "Câu tường thuật mệnh lệnh"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-10",
+   "level": "B1",
+   "order": 10,
+   "globalOrder": 52,
+   "difficultyScore": 210,
+   "titleVi": "máy móc/vận hành/an toàn kỹ thuật",
+   "titleEn": "Machines, operation and technical safety",
+   "outcomes": [
+    "Vận hành máy, kiểm tra an toàn và báo lỗi kỹ thuật.",
+    "Nghe hiểu video B1 về máy móc/vận hành/an toàn kỹ thuật và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Quá khứ tiếp diễn; A few/a little nghĩa tích cực."
+   ],
+   "videoIds": [
+    "zL4PI-pWfi8",
+    "MXCrPmVuXjs"
+   ],
+   "grammarTitles": [
+    "Quá khứ tiếp diễn",
+    "A few/a little nghĩa tích cực"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-11",
+   "level": "B1",
+   "order": 11,
+   "globalOrder": 53,
+   "difficultyScore": 211,
+   "titleVi": "tiền/ngân sách/ngân hàng",
+   "titleEn": "Money, budgets and banking",
+   "outcomes": [
+    "Lập ngân sách, tiết kiệm và hiểu vay/lãi cơ bản.",
+    "Nghe hiểu video B1 về tiền/ngân sách/ngân hàng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Quá khứ đơn và tiếp diễn: when / while; Mạo từ a/an/the và zero article."
+   ],
+   "videoIds": [
+    "bM9XlH_bCRQ",
+    "dgFm7A8pyzo"
+   ],
+   "grammarTitles": [
+    "Quá khứ đơn và tiếp diễn: when / while",
+    "Mạo từ a/an/the và zero article"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-12",
+   "level": "B1",
+   "order": 12,
+   "globalOrder": 54,
+   "difficultyScore": 212,
+   "titleVi": "nhà ở/hợp đồng/hàng xóm",
+   "titleEn": "Housing contracts and neighbours",
+   "outcomes": [
+    "Hiểu hợp đồng thuê nhà và xử lý mâu thuẫn hàng xóm.",
+    "Nghe hiểu video B1 về nhà ở/hợp đồng/hàng xóm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: will / be going to / hiện tại tiếp diễn cho tương lai; Đại từ phản thân myself/yourself."
+   ],
+   "videoIds": [
+    "D-O6hcq9aIA",
+    "vKTCzjgkzrQ"
+   ],
+   "grammarTitles": [
+    "will / be going to / hiện tại tiếp diễn cho tương lai",
+    "Đại từ phản thân myself/yourself"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-13",
+   "level": "B1",
+   "order": 13,
+   "globalOrder": 55,
+   "difficultyScore": 213,
+   "titleVi": "sức khỏe/lối sống",
+   "titleEn": "Health and lifestyle",
+   "outcomes": [
+    "Nói lối sống, thói quen tốt/xấu và thay đổi sức khỏe.",
+    "Nghe hiểu video B1 về sức khỏe/lối sống và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ bất quy tắc: nhóm cột 2/3; Vị trí trạng từ trong câu."
+   ],
+   "videoIds": [
+    "yz0oYPfON2g",
+    "Q-SQePXWfAU"
+   ],
+   "grammarTitles": [
+    "Động từ bất quy tắc: nhóm cột 2/3",
+    "Vị trí trạng từ trong câu"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-14",
+   "level": "B1",
+   "order": 14,
+   "globalOrder": 56,
+   "difficultyScore": 214,
+   "titleVi": "sự cố du lịch",
+   "titleEn": "Travel incidents and problem solving",
+   "outcomes": [
+    "Xử lý sự cố du lịch và tìm giải pháp thay thế.",
+    "Nghe hiểu video B1 về sự cố du lịch và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: may / might: khả năng; V-ing sau động từ enjoy/finish/avoid."
+   ],
+   "videoIds": [
+    "DUqdQjkvElo",
+    "lHcxlr21bDs"
+   ],
+   "grammarTitles": [
+    "may / might: khả năng",
+    "V-ing sau động từ enjoy/finish/avoid"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-15",
+   "level": "B1",
+   "order": 15,
+   "globalOrder": 57,
+   "difficultyScore": 215,
+   "titleVi": "học tập/chiến lược ngôn ngữ",
+   "titleEn": "Learning strategies for languages",
+   "outcomes": [
+    "Trình bày chiến lược học ngôn ngữ và tự đánh giá tiến bộ.",
+    "Nghe hiểu video B1 về học tập/chiến lược ngôn ngữ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: must / have to / need to; To V sau động từ decide/hope/plan."
+   ],
+   "videoIds": [
+    "-XcALxwXJVY",
+    "9ifQ3xRz4hM"
+   ],
+   "grammarTitles": [
+    "must / have to / need to",
+    "To V sau động từ decide/hope/plan"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-16",
+   "level": "B1",
+   "order": 16,
+   "globalOrder": 58,
+   "difficultyScore": 216,
+   "titleVi": "công nghệ/AI đời sống",
+   "titleEn": "Technology and AI in daily life",
+   "outcomes": [
+    "Nói công nghệ/AI trong đời sống: lợi ích và rủi ro.",
+    "Nghe hiểu video B1 về công nghệ/AI đời sống và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: mustn't vs don't have to; Make/let/help + động từ gốc."
+   ],
+   "videoIds": [
+    "KB4Mn5XHdMc",
+    "_zmMl7T8164"
+   ],
+   "grammarTitles": [
+    "mustn't vs don't have to",
+    "Make/let/help + động từ gốc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-17",
+   "level": "B1",
+   "order": 17,
+   "globalOrder": 59,
+   "difficultyScore": 217,
+   "titleVi": "môi trường địa phương",
+   "titleEn": "The local environment",
+   "outcomes": [
+    "Mô tả vấn đề môi trường địa phương và giải pháp khả thi.",
+    "Nghe hiểu video B1 về môi trường địa phương và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: should / ought to / had better; Too/enough + to V."
+   ],
+   "videoIds": [
+    "naB_3XYRtew",
+    "Z51Q29u4CWc"
+   ],
+   "grammarTitles": [
+    "should / ought to / had better",
+    "Too/enough + to V"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-18",
+   "level": "B1",
+   "order": 18,
+   "globalOrder": 60,
+   "difficultyScore": 218,
+   "titleVi": "tin tức",
+   "titleEn": "News: understanding and retelling",
+   "outcomes": [
+    "Đọc/nghe tin tức và kể lại ý chính bằng lời của mình.",
+    "Nghe hiểu video B1 về tin tức và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: can / could / be able to; Because/because of, although/despite."
+   ],
+   "videoIds": [
+    "L3QbkK0bB44",
+    "sFcWuQzA3DQ"
+   ],
+   "grammarTitles": [
+    "can / could / be able to",
+    "Because/because of, although/despite"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-19",
+   "level": "B1",
+   "order": 19,
+   "globalOrder": 61,
+   "difficultyScore": 219,
+   "titleVi": "văn hóa/phong tục",
+   "titleEn": "Culture and customs",
+   "outcomes": [
+    "So sánh phong tục, lễ hội giữa các nền văn hóa.",
+    "Nghe hiểu video B1 về văn hóa/phong tục và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: to V sau động từ: decide, hope, plan; Câu hỏi chủ ngữ và tân ngữ."
+   ],
+   "videoIds": [
+    "5kr5ADrMeYU",
+    "DdOburEdIPg"
+   ],
+   "grammarTitles": [
+    "to V sau động từ: decide, hope, plan",
+    "Câu hỏi chủ ngữ và tân ngữ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-20",
+   "level": "B1",
+   "order": 20,
+   "globalOrder": 62,
+   "difficultyScore": 220,
+   "titleVi": "quan hệ/mâu thuẫn/hòa giải",
+   "titleEn": "Relationships, conflict and reconciliation",
+   "outcomes": [
+    "Giải quyết mâu thuẫn và hòa giải trong quan hệ.",
+    "Nghe hiểu video B1 về quan hệ/mâu thuẫn/hòa giải và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện loại 0: sự thật chung; Can/could/be able to khả năng."
+   ],
+   "videoIds": [
+    "vvDYsMWkCog",
+    "oeoQU26Lx0A"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện loại 0: sự thật chung",
+    "Can/could/be able to khả năng"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-21",
+   "level": "B1",
+   "order": 21,
+   "globalOrder": 63,
+   "difficultyScore": 221,
+   "titleVi": "mục tiêu nghề",
+   "titleEn": "Career goals and next steps",
+   "outcomes": [
+    "Nói mục tiêu nghề nghiệp và kế hoạch từng bước.",
+    "Nghe hiểu video B1 về mục tiêu nghề và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: because / since / as và because of / due to; Should/ought to/had better."
+   ],
+   "videoIds": [
+    "D6csERMDPQY",
+    "tNCsgQLc8dM"
+   ],
+   "grammarTitles": [
+    "because / since / as và because of / due to",
+    "Should/ought to/had better"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-22",
+   "level": "B1",
+   "order": 22,
+   "globalOrder": 64,
+   "difficultyScore": 222,
+   "titleVi": "ý kiến ưu–nhược",
+   "titleEn": "Opinions: advantages and disadvantages",
+   "outcomes": [
+    "Nêu ý kiến ưu–nhược có lý do và ví dụ.",
+    "Nghe hiểu video B1 về ý kiến ưu–nhược và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề thời gian: before / after / until / as soon as; Used to thói quen quá khứ."
+   ],
+   "videoIds": [
+    "fQcga26aoL8",
+    "ZveJWidWxgY"
+   ],
+   "grammarTitles": [
+    "Mệnh đề thời gian: before / after / until / as soon as",
+    "Used to thói quen quá khứ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-23",
+   "level": "B1",
+   "order": 23,
+   "globalOrder": 65,
+   "difficultyScore": 223,
+   "titleVi": "phim/sách/câu chuyện",
+   "titleEn": "Films, books and stories",
+   "outcomes": [
+    "Kể và nhận xét phim/sách: nhân vật, cốt truyện, cảm nhận.",
+    "Nghe hiểu video B1 về phim/sách/câu chuyện và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Collocation make / do / take / have; Sở hữu và lượng từ a piece of, a pair of."
+   ],
+   "videoIds": [
+    "Xb5vKx4tT1Y",
+    "h_pvijqmolQ"
+   ],
+   "grammarTitles": [
+    "Collocation make / do / take / have",
+    "Sở hữu và lượng từ a piece of, a pair of"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-24",
+   "level": "B1",
+   "order": 24,
+   "globalOrder": 66,
+   "difficultyScore": 224,
+   "titleVi": "vấn đề/giải pháp",
+   "titleEn": "Problems and solutions",
+   "outcomes": [
+    "Phân tích vấn đề, nguyên nhân và đề xuất giải pháp.",
+    "Nghe hiểu video B1 về vấn đề/giải pháp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ đi kèm tính từ; Đại từ bất định someone/anyone/no one."
+   ],
+   "videoIds": [
+    "IUnEoJ1NdMw",
+    "ilsU45d27uQ"
+   ],
+   "grammarTitles": [
+    "Giới từ đi kèm tính từ",
+    "Đại từ bất định someone/anyone/no one"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-25",
+   "level": "B1",
+   "order": 25,
+   "globalOrder": 67,
+   "difficultyScore": 225,
+   "titleVi": "email trang trọng/thân mật",
+   "titleEn": "Formal and informal email",
+   "outcomes": [
+    "Viết email trang trọng và thân mật đúng văn phong.",
+    "Nghe hiểu video B1 về email trang trọng/thân mật và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Lượng từ, đơn vị đo và đọc số; Câu cảm thán What/How."
+   ],
+   "videoIds": [
+    "Gnnta2gkm_Q",
+    "aO3Det4ir8U"
+   ],
+   "grammarTitles": [
+    "Lượng từ, đơn vị đo và đọc số",
+    "Câu cảm thán What/How"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b1-26",
+   "level": "B1",
+   "order": 26,
+   "globalOrder": 68,
+   "difficultyScore": 226,
+   "titleVi": "thuyết trình ngắn",
+   "titleEn": "Short presentations",
+   "outcomes": [
+    "Thuyết trình ngắn có mở–thân–kết và trả lời câu hỏi.",
+    "Nghe hiểu video B1 về thuyết trình ngắn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: one / ones thay thế danh từ; Cấu trúc It + be + adjective + to V."
+   ],
+   "videoIds": [
+    "LyR43aSbcCg",
+    "TVB9r8PWAw4"
+   ],
+   "grammarTitles": [
+    "one / ones thay thế danh từ",
+    "Cấu trúc It + be + adjective + to V"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-01",
+   "level": "B2",
+   "order": 1,
+   "globalOrder": 69,
+   "difficultyScore": 301,
+   "titleVi": "phát triển nghề/lãnh đạo",
+   "titleEn": "Career development and leadership",
+   "outcomes": [
+    "Bàn phát triển nghề, dẫn dắt nhóm và ra quyết định.",
+    "Nghe hiểu video B2 về phát triển nghề/lãnh đạo và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc It takes time to do; Quá khứ hoàn thành tiếp diễn."
+   ],
+   "videoIds": [
+    "0_6B6tlpIdM",
+    "zS2bmhmGCsI"
+   ],
+   "grammarTitles": [
+    "Cấu trúc It takes time to do",
+    "Quá khứ hoàn thành tiếp diễn"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-02",
+   "level": "B2",
+   "order": 2,
+   "globalOrder": 70,
+   "difficultyScore": 302,
+   "titleVi": "họp/thương lượng/phản hồi",
+   "titleEn": "Meetings, negotiation and feedback",
+   "outcomes": [
+    "Họp, thương lượng và phản hồi xây dựng.",
+    "Nghe hiểu video B2 về họp/thương lượng/phản hồi và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc be busy doing; Tương lai tiếp diễn và hoàn thành."
+   ],
+   "videoIds": [
+    "UKz1Fsw_e8c",
+    "t0U0rGl3prE"
+   ],
+   "grammarTitles": [
+    "Cấu trúc be busy doing",
+    "Tương lai tiếp diễn và hoàn thành"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-03",
+   "level": "B2",
+   "order": 3,
+   "globalOrder": 71,
+   "difficultyScore": 303,
+   "titleVi": "dự án/tiến độ/rủi ro",
+   "titleEn": "Projects, progress and risk",
+   "outcomes": [
+    "Báo cáo tiến độ dự án, rủi ro và biện pháp ứng phó.",
+    "Nghe hiểu video B2 về dự án/tiến độ/rủi ro và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc go shopping/swimming/fishing; used to / would: thói quen quá khứ."
+   ],
+   "videoIds": [
+    "sXLIo7rOLJI",
+    "efc3fFMCvvc"
+   ],
+   "grammarTitles": [
+    "Cấu trúc go shopping/swimming/fishing",
+    "used to / would: thói quen quá khứ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-04",
+   "level": "B2",
+   "order": 4,
+   "globalOrder": 72,
+   "difficultyScore": 304,
+   "titleVi": "chất lượng/lỗi/nguyên nhân gốc",
+   "titleEn": "Quality, defects and root causes",
+   "outcomes": [
+    "Phân tích lỗi chất lượng và tìm nguyên nhân gốc.",
+    "Nghe hiểu video B2 về chất lượng/lỗi/nguyên nhân gốc và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc manage to / fail to; be used to / get used to + V-ing."
+   ],
+   "videoIds": [
+    "o295dPuPNGo",
+    "C8PXk8Vdp1s"
+   ],
+   "grammarTitles": [
+    "Cấu trúc manage to / fail to",
+    "be used to / get used to + V-ing"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-05",
+   "level": "B2",
+   "order": 5,
+   "globalOrder": 73,
+   "difficultyScore": 305,
+   "titleVi": "tài liệu kỹ thuật/quy trình",
+   "titleEn": "Technical documents and procedures",
+   "outcomes": [
+    "Đọc tài liệu kỹ thuật và mô tả quy trình chính xác.",
+    "Nghe hiểu video B2 về tài liệu kỹ thuật/quy trình và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc refuse/offer/agree to; Phối thì: when / as soon as + hiện tại."
+   ],
+   "videoIds": [
+    "9hus12iCyL8",
+    "fytK4umofPI"
+   ],
+   "grammarTitles": [
+    "Cấu trúc refuse/offer/agree to",
+    "Phối thì: when / as soon as + hiện tại"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-06",
+   "level": "B2",
+   "order": 6,
+   "globalOrder": 74,
+   "difficultyScore": 306,
+   "titleVi": "bán hàng/thuyết phục/đạo đức",
+   "titleEn": "Ethical selling and persuasion",
+   "outcomes": [
+    "Bán hàng thuyết phục mà vẫn trung thực, giữ niềm tin khách.",
+    "Nghe hiểu video B2 về bán hàng/thuyết phục/đạo đức và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc want/expect/ask somebody to; Modal + have + V3: must have, should have."
+   ],
+   "videoIds": [
+    "Bl2-u7HcheQ",
+    "-Adt7y8aTcE"
+   ],
+   "grammarTitles": [
+    "Cấu trúc want/expect/ask somebody to",
+    "Modal + have + V3: must have, should have"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-07",
+   "level": "B2",
+   "order": 7,
+   "globalOrder": 75,
+   "difficultyScore": 307,
+   "titleVi": "quản lý khách sạn/dịch vụ",
+   "titleEn": "Hotel and service management",
+   "outcomes": [
+    "Quản lý dịch vụ khách sạn và xử lý khiếu nại cấp quản lý.",
+    "Nghe hiểu video B2 về quản lý khách sạn/dịch vụ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc keep/make somebody adjective; V-ing sau động từ: enjoy, finish, avoid."
+   ],
+   "videoIds": [
+    "87typT3y5ys",
+    "b_LkRYYefv0"
+   ],
+   "grammarTitles": [
+    "Cấu trúc keep/make somebody adjective",
+    "V-ing sau động từ: enjoy, finish, avoid"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-08",
+   "level": "B2",
+   "order": 8,
+   "globalOrder": 76,
+   "difficultyScore": 308,
+   "titleVi": "logistics/chuỗi cung ứng",
+   "titleEn": "Logistics and supply chains",
+   "outcomes": [
+    "Mô tả chuỗi cung ứng, tồn kho và giao hàng.",
+    "Nghe hiểu video B2 về logistics/chuỗi cung ứng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc turn/go/become + adjective; remember / stop / try: V-ing vs to V."
+   ],
+   "videoIds": [
+    "R63DdEe_8aM",
+    "Ef7hQ35bfIU"
+   ],
+   "grammarTitles": [
+    "Cấu trúc turn/go/become + adjective",
+    "remember / stop / try: V-ing vs to V"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-09",
+   "level": "B2",
+   "order": 9,
+   "globalOrder": 77,
+   "difficultyScore": 309,
+   "titleVi": "tài chính/thuế/bảo hiểm",
+   "titleEn": "Finance, tax and insurance",
+   "outcomes": [
+    "Hiểu tài chính cá nhân, thuế và bảo hiểm cơ bản.",
+    "Nghe hiểu video B2 về tài chính/thuế/bảo hiểm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ chỉ hướng to/into/onto/out of; make / let / help + động từ gốc."
+   ],
+   "videoIds": [
+    "3szEZmEd908",
+    "ezk9bPIFN5k"
+   ],
+   "grammarTitles": [
+    "Giới từ chỉ hướng to/into/onto/out of",
+    "make / let / help + động từ gốc"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-10",
+   "level": "B2",
+   "order": 10,
+   "globalOrder": 78,
+   "difficultyScore": 310,
+   "titleVi": "quyền lao động/hợp đồng/pháp lý cơ bản",
+   "titleEn": "Labour rights, contracts and basic law",
+   "outcomes": [
+    "Hiểu quyền lao động, hợp đồng và pháp lý cơ bản.",
+    "Nghe hiểu video B2 về quyền lao động/hợp đồng/pháp lý cơ bản và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ by phương tiện và cách thức; Giới từ + V-ing."
+   ],
+   "videoIds": [
+    "NJcUnXTaCgU",
+    "ScU2oWfWReg"
+   ],
+   "grammarTitles": [
+    "Giới từ by phương tiện và cách thức",
+    "Giới từ + V-ing"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-11",
+   "level": "B2",
+   "order": 11,
+   "globalOrder": 79,
+   "difficultyScore": 311,
+   "titleVi": "y tế/sức khỏe tinh thần",
+   "titleEn": "Medicine and mental health",
+   "outcomes": [
+    "Bàn sức khỏe tinh thần, điều trị và phòng ngừa.",
+    "Nghe hiểu video B2 về y tế/sức khỏe tinh thần và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ with/without công cụ và kèm theo; too / enough + to V; so / such...that."
+   ],
+   "videoIds": [
+    "p-wFe5M2jzY",
+    "2kgoyo0iSrg"
+   ],
+   "grammarTitles": [
+    "Giới từ with/without công cụ và kèm theo",
+    "too / enough + to V; so / such...that"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-12",
+   "level": "B2",
+   "order": 12,
+   "globalOrder": 80,
+   "difficultyScore": 312,
+   "titleVi": "giáo dục/đại học",
+   "titleEn": "Education and universities",
+   "outcomes": [
+    "Bàn giáo dục, đại học và lựa chọn ngành học.",
+    "Nghe hiểu video B2 về giáo dục/đại học và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện lịch sự với would/could; Mệnh đề quan hệ rút gọn: V-ing / V3."
+   ],
+   "videoIds": [
+    "WunqZ9SF4hU",
+    "Xbv4IIqwW-4"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện lịch sự với would/could",
+    "Mệnh đề quan hệ rút gọn: V-ing / V3"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 86,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-13",
+   "level": "B2",
+   "order": 13,
+   "globalOrder": 81,
+   "difficultyScore": 313,
+   "titleVi": "khoa học/công nghệ/AI/dữ liệu",
+   "titleEn": "Science, technology, AI and data",
+   "outcomes": [
+    "Thảo luận khoa học, AI và dữ liệu với lập luận có căn cứ.",
+    "Nghe hiểu video B2 về khoa học/công nghệ/AI/dữ liệu và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu đề nghị Let's/Shall we/Why don't we; whose / whom / where / when trong mệnh đề quan hệ."
+   ],
+   "videoIds": [
+    "_zfN9wnPvU0",
+    "0sC1t5Enq78"
+   ],
+   "grammarTitles": [
+    "Câu đề nghị Let's/Shall we/Why don't we",
+    "whose / whom / where / when trong mệnh đề quan hệ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-14",
+   "level": "B2",
+   "order": 14,
+   "globalOrder": 82,
+   "difficultyScore": 314,
+   "titleVi": "môi trường/khí hậu/năng lượng",
+   "titleEn": "Environment, climate and energy",
+   "outcomes": [
+    "Bàn biến đổi khí hậu, năng lượng và giải pháp.",
+    "Nghe hiểu video B2 về môi trường/khí hậu/năng lượng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Số đếm, số thứ tự và phân số; Điều kiện hỗn hợp."
+   ],
+   "videoIds": [
+    "aVivNsfifjE",
+    "GlDatp51hMw"
+   ],
+   "grammarTitles": [
+    "Số đếm, số thứ tự và phân số",
+    "Điều kiện hỗn hợp"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-15",
+   "level": "B2",
+   "order": 15,
+   "globalOrder": 83,
+   "difficultyScore": 315,
+   "titleVi": "đô thị/nhà ở/giao thông",
+   "titleEn": "Cities, housing and transport",
+   "outcomes": [
+    "Bàn đô thị, nhà ở và giao thông công cộng.",
+    "Nghe hiểu video B2 về đô thị/nhà ở/giao thông và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ đi với tân ngữ gián tiếp give/send/show; unless / as long as / provided that."
+   ],
+   "videoIds": [
+    "ZQ6fSHr5TJg",
+    "5WGDTOm3xRk"
+   ],
+   "grammarTitles": [
+    "Động từ đi với tân ngữ gián tiếp give/send/show",
+    "unless / as long as / provided that"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-16",
+   "level": "B2",
+   "order": 16,
+   "globalOrder": 84,
+   "difficultyScore": 316,
+   "titleVi": "truyền thông/mạng xã hội/tin sai",
+   "titleEn": "Media, social networks and misinformation",
+   "outcomes": [
+    "Nhận diện tin sai và đánh giá nguồn thông tin.",
+    "Nghe hiểu video B2 về truyền thông/mạng xã hội/tin sai và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ buy/make/cook for somebody; wish / if only."
+   ],
+   "videoIds": [
+    "GFKmhLY66Kc",
+    "qRsLwL9lJQg"
+   ],
+   "grammarTitles": [
+    "Động từ buy/make/cook for somebody",
+    "wish / if only"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-17",
+   "level": "B2",
+   "order": 17,
+   "globalOrder": 85,
+   "difficultyScore": 317,
+   "titleVi": "văn hóa/bản sắc/di cư",
+   "titleEn": "Culture, identity and migration",
+   "outcomes": [
+    "Bàn bản sắc, di cư và hòa nhập văn hóa.",
+    "Nghe hiểu video B2 về văn hóa/bản sắc/di cư và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tính từ + enough + noun / too much/many; Bị động với modal và tương lai."
+   ],
+   "videoIds": [
+    "Dfc3ZqVwrNc",
+    "kJHgmQc-Fog"
+   ],
+   "grammarTitles": [
+    "Tính từ + enough + noun / too much/many",
+    "Bị động với modal và tương lai"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-18",
+   "level": "B2",
+   "order": 18,
+   "globalOrder": 86,
+   "difficultyScore": 318,
+   "titleVi": "xã hội/chính sách công",
+   "titleEn": "Society and public policy",
+   "outcomes": [
+    "Thảo luận chính sách công và tác động xã hội.",
+    "Nghe hiểu video B2 về xã hội/chính sách công và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tính từ + to V / V-ing glad, afraid, tired; It is said that / be said to."
+   ],
+   "videoIds": [
+    "sxOeBndCA4c",
+    "2FZEznNC-Fs"
+   ],
+   "grammarTitles": [
+    "Tính từ + to V / V-ing glad, afraid, tired",
+    "It is said that / be said to"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-19",
+   "level": "B2",
+   "order": 19,
+   "globalOrder": 87,
+   "difficultyScore": 319,
+   "titleVi": "kinh doanh/marketing/thương mại điện tử",
+   "titleEn": "Business, marketing and e-commerce",
+   "outcomes": [
+    "Bàn kinh doanh, marketing và thương mại điện tử.",
+    "Nghe hiểu video B2 về kinh doanh/marketing/thương mại điện tử và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc be keen on / fond of / interested in; have / get something done."
+   ],
+   "videoIds": [
+    "yb0nsX2GHQ0",
+    "7N0ZtL9W37M"
+   ],
+   "grammarTitles": [
+    "Cấu trúc be keen on / fond of / interested in",
+    "have / get something done"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-20",
+   "level": "B2",
+   "order": 20,
+   "globalOrder": 88,
+   "difficultyScore": 320,
+   "titleVi": "kinh tế/tự động hóa việc làm",
+   "titleEn": "Economy and the automation of jobs",
+   "outcomes": [
+    "Phân tích tự động hóa tác động việc làm và kỹ năng cần học.",
+    "Nghe hiểu video B2 về kinh tế/tự động hóa việc làm và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc look forward to + V-ing; Tường thuật câu hỏi và mệnh lệnh."
+   ],
+   "videoIds": [
+    "_vDZmVXtA7k",
+    "pFRXY8bV_ug"
+   ],
+   "grammarTitles": [
+    "Cấu trúc look forward to + V-ing",
+    "Tường thuật câu hỏi và mệnh lệnh"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-21",
+   "level": "B2",
+   "order": 21,
+   "globalOrder": 89,
+   "difficultyScore": 321,
+   "titleVi": "an ninh/tội phạm/an toàn",
+   "titleEn": "Security, crime and public safety",
+   "outcomes": [
+    "Bàn an ninh, tội phạm và biện pháp an toàn.",
+    "Nghe hiểu video B2 về an ninh/tội phạm/an toàn và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Viết đoạn văn có cấu trúc; Động từ tường thuật: suggest, advise, promise."
+   ],
+   "videoIds": [
+    "zl0dwwKhmuM",
+    "hOC_sAulFv0"
+   ],
+   "grammarTitles": [
+    "Viết đoạn văn có cấu trúc",
+    "Động từ tường thuật: suggest, advise, promise"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-22",
+   "level": "B2",
+   "order": 22,
+   "globalOrder": 90,
+   "difficultyScore": 322,
+   "titleVi": "nghệ thuật/phim/văn học",
+   "titleEn": "Art, film and literature",
+   "outcomes": [
+    "Nhận xét nghệ thuật, phim và văn học có chiều sâu.",
+    "Nghe hiểu video B2 về nghệ thuật/phim/văn học và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Email công việc lịch sự; although / in spite of / despite."
+   ],
+   "videoIds": [
+    "N5XU87zxTyk",
+    "rT6QV0dWJG4"
+   ],
+   "grammarTitles": [
+    "Email công việc lịch sự",
+    "although / in spite of / despite"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-23",
+   "level": "B2",
+   "order": 23,
+   "globalOrder": 91,
+   "difficultyScore": 323,
+   "titleVi": "thể thao/lối sống",
+   "titleEn": "Sport and lifestyle choices",
+   "outcomes": [
+    "Bàn thể thao, lối sống và động lực tập luyện.",
+    "Nghe hiểu video B2 về thể thao/lối sống và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu cứu hộ khi bí và nói trôi chảy; however / nevertheless / on the other hand."
+   ],
+   "videoIds": [
+    "cFWx_6GT2rU",
+    "QHOmj2TO4mM"
+   ],
+   "grammarTitles": [
+    "Câu cứu hộ khi bí và nói trôi chảy",
+    "however / nevertheless / on the other hand"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-24",
+   "level": "B2",
+   "order": 24,
+   "globalOrder": 92,
+   "difficultyScore": 324,
+   "titleVi": "tâm lý quan hệ",
+   "titleEn": "Relationship psychology",
+   "outcomes": [
+    "Phân tích tâm lý quan hệ và giao tiếp lành mạnh.",
+    "Nghe hiểu video B2 về tâm lý quan hệ và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Chiến thuật IELTS Listening; in addition / moreover / furthermore."
+   ],
+   "videoIds": [
+    "udWXxCOGgs8",
+    "q_97OvHN0jQ"
+   ],
+   "grammarTitles": [
+    "Chiến thuật IELTS Listening",
+    "in addition / moreover / furthermore"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-25",
+   "level": "B2",
+   "order": 25,
+   "globalOrder": 93,
+   "difficultyScore": 325,
+   "titleVi": "sống/làm việc nước ngoài",
+   "titleEn": "Living and working abroad",
+   "outcomes": [
+    "Chuẩn bị sống/làm việc nước ngoài: giấy tờ, văn hóa, thích nghi.",
+    "Nghe hiểu video B2 về sống/làm việc nước ngoài và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Chiến thuật IELTS Reading; as a result / therefore / consequently."
+   ],
+   "videoIds": [
+    "WhMCIFyI2g8",
+    "jfJZD0EcOyM"
+   ],
+   "grammarTitles": [
+    "Chiến thuật IELTS Reading",
+    "as a result / therefore / consequently"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-26",
+   "level": "B2",
+   "order": 26,
+   "globalOrder": 94,
+   "difficultyScore": 326,
+   "titleVi": "nghiên cứu/học thuật cơ bản",
+   "titleEn": "Research and academic basics",
+   "outcomes": [
+    "Đọc nghiên cứu cơ bản và trình bày kết quả, bằng chứng.",
+    "Nghe hiểu video B2 về nghiên cứu/học thuật cơ bản và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Bấm giờ và kiểm tra đáp án; so that / in order to / to: mục đích."
+   ],
+   "videoIds": [
+    "gYc6XaVQu1M",
+    "m54Vfvt_QD4"
+   ],
+   "grammarTitles": [
+    "Bấm giờ và kiểm tra đáp án",
+    "so that / in order to / to: mục đích"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-27",
+   "level": "B2",
+   "order": 27,
+   "globalOrder": 95,
+   "difficultyScore": 327,
+   "titleVi": "tranh luận/lập luận",
+   "titleEn": "Debate and argumentation",
+   "outcomes": [
+    "Tranh luận có cấu trúc: luận điểm, bằng chứng, phản biện.",
+    "Nghe hiểu video B2 về tranh luận/lập luận và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu hỏi đuôi (tag questions); Câu chẻ: It is...that / What...is."
+   ],
+   "videoIds": [
+    "FqI6CAnpqEw",
+    "CwSFn71El2U"
+   ],
+   "grammarTitles": [
+    "Câu hỏi đuôi (tag questions)",
+    "Câu chẻ: It is...that / What...is"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-b2-28",
+   "level": "B2",
+   "order": 28,
+   "globalOrder": 96,
+   "difficultyScore": 328,
+   "titleVi": "IELTS Academic/General tích hợp",
+   "titleEn": "IELTS Academic and General integrated",
+   "outcomes": [
+    "Luyện tích hợp IELTS: đọc, viết biểu đồ/luận, nghe, nói theo tiêu chí.",
+    "Nghe hiểu video B2 về IELTS Academic/General tích hợp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hiện tại hoàn thành tiếp diễn; Đảo ngữ: Never / Rarely / Hardly."
+   ],
+   "videoIds": [
+    "TIhXXiw_Unk",
+    "bdjkEU-ySEQ"
+   ],
+   "grammarTitles": [
+    "Hiện tại hoàn thành tiếp diễn",
+    "Đảo ngữ: Never / Rarely / Hardly"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-01",
+   "level": "C1",
+   "order": 1,
+   "globalOrder": 97,
+   "difficultyScore": 401,
+   "titleVi": "giao tiếp chuyên nghiệp",
+   "titleEn": "Professional communication",
+   "outcomes": [
+    "Giao tiếp chuyên nghiệp sắc bén trong họp, email và thuyết trình.",
+    "Nghe hiểu video C1 về giao tiếp chuyên nghiệp và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hòa hợp chủ ngữ - động từ; Hòa hợp chủ ngữ động từ."
+   ],
+   "videoIds": [
+    "H8rDS6Wto5g",
+    "wtl5UrrgU8c"
+   ],
+   "grammarTitles": [
+    "Hòa hợp chủ ngữ - động từ",
+    "Hòa hợp chủ ngữ động từ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-02",
+   "level": "C1",
+   "order": 2,
+   "globalOrder": 98,
+   "difficultyScore": 402,
+   "titleVi": "lãnh đạo/xung đột/hòa giải",
+   "titleEn": "Leadership, conflict and mediation",
+   "outcomes": [
+    "Dẫn dắt, xử lý xung đột và hòa giải ở cấp quản lý.",
+    "Nghe hiểu video C1 về lãnh đạo/xung đột/hòa giải và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Song song trong liệt kê (parallelism); Câu hỏi gián tiếp lịch sự."
+   ],
+   "videoIds": [
+    "qp0HIF3SfI4",
+    "NMVgg6zuiB0"
+   ],
+   "grammarTitles": [
+    "Song song trong liệt kê (parallelism)",
+    "Câu hỏi gián tiếp lịch sự"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-03",
+   "level": "C1",
+   "order": 3,
+   "globalOrder": 99,
+   "difficultyScore": 403,
+   "titleVi": "thương lượng/hợp đồng",
+   "titleEn": "Negotiation and contracts",
+   "outcomes": [
+    "Thương lượng điều khoản hợp đồng và đạt thỏa hiệp.",
+    "Nghe hiểu video C1 về thương lượng/hợp đồng và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phrasal verb tách được: put off, turn down; Modal suy đoán hiện tại must/might/can't."
+   ],
+   "videoIds": [
+    "Z3HJCQJ2Lmo",
+    "15smhPZfVU0"
+   ],
+   "grammarTitles": [
+    "Phrasal verb tách được: put off, turn down",
+    "Modal suy đoán hiện tại must/might/can't"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-04",
+   "level": "C1",
+   "order": 4,
+   "globalOrder": 100,
+   "difficultyScore": 404,
+   "titleVi": "quản trị dự án/rủi ro",
+   "titleEn": "Project governance and risk",
+   "outcomes": [
+    "Quản trị dự án, bên liên quan và giảm thiểu rủi ro.",
+    "Nghe hiểu video C1 về quản trị dự án/rủi ro và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phrasal verb không tách: look after, run into; Modal + have + V3 suy đoán quá khứ."
+   ],
+   "videoIds": [
+    "cTIUiN6inIQ",
+    "X7j8F16eSqs"
+   ],
+   "grammarTitles": [
+    "Phrasal verb không tách: look after, run into",
+    "Modal + have + V3 suy đoán quá khứ"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-05",
+   "level": "C1",
+   "order": 5,
+   "globalOrder": 101,
+   "difficultyScore": 405,
+   "titleVi": "tự động hóa/đổi mới kỹ thuật",
+   "titleEn": "Automation and technical innovation",
+   "outcomes": [
+    "Bàn tự động hóa, đổi mới kỹ thuật và năng suất.",
+    "Nghe hiểu video C1 về tự động hóa/đổi mới kỹ thuật và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Giới từ đi kèm động từ; Be used to/get used to + V-ing."
+   ],
+   "videoIds": [
+    "K-p1z2uKJBg",
+    "EWX0KbLMc58"
+   ],
+   "grammarTitles": [
+    "Giới từ đi kèm động từ",
+    "Be used to/get used to + V-ing"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-06",
+   "level": "C1",
+   "order": 6,
+   "globalOrder": 102,
+   "difficultyScore": 406,
+   "titleVi": "dữ liệu/thống kê/phương pháp nghiên cứu",
+   "titleEn": "Data, statistics and research methods",
+   "outcomes": [
+    "Phân tích dữ liệu, thống kê và phương pháp nghiên cứu.",
+    "Nghe hiểu video C1 về dữ liệu/thống kê/phương pháp nghiên cứu và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Paraphrase và từ đồng nghĩa IELTS; Would thói quen quá khứ và lịch sự."
+   ],
+   "videoIds": [
+    "e4kYvMEQU3w",
+    "pLqjQ55tz-U"
+   ],
+   "grammarTitles": [
+    "Paraphrase và từ đồng nghĩa IELTS",
+    "Would thói quen quá khứ và lịch sự"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-07",
+   "level": "C1",
+   "order": 7,
+   "globalOrder": 103,
+   "difficultyScore": 407,
+   "titleVi": "viết học thuật/lập luận",
+   "titleEn": "Academic writing and argumentation",
+   "outcomes": [
+    "Viết học thuật: luận đề, bằng chứng, trích dẫn, phản biện.",
+    "Nghe hiểu video C1 về viết học thuật/lập luận và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Dấu câu, viết hoa và cấu trúc đoạn/email; Liên từ tương quan both...and, either...or, neither...nor."
+   ],
+   "videoIds": [
+    "HR7YE7oDWCE",
+    "OsWmxQfyG8k"
+   ],
+   "grammarTitles": [
+    "Dấu câu, viết hoa và cấu trúc đoạn/email",
+    "Liên từ tương quan both...and, either...or, neither...nor"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-08",
+   "level": "C1",
+   "order": 8,
+   "globalOrder": 104,
+   "difficultyScore": 408,
+   "titleVi": "khoa học/y học",
+   "titleEn": "Science and medicine",
+   "outcomes": [
+    "Đọc và thảo luận khoa học/y học chuyên sâu.",
+    "Nghe hiểu video C1 về khoa học/y học và ghi được từ khóa chính.",
+    "Dùng được 73 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So sánh kép và gấp bội: the more...the more, twice as; Danh từ ghép và tính từ ghép."
+   ],
+   "videoIds": [
+    "SzsifG0UvTM",
+    "6G3UIrqiFLw"
+   ],
+   "grammarTitles": [
+    "So sánh kép và gấp bội: the more...the more, twice as",
+    "Danh từ ghép và tính từ ghép"
+   ],
+   "counts": {
+    "vocab": 73,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-09",
+   "level": "C1",
+   "order": 9,
+   "globalOrder": 105,
+   "difficultyScore": 409,
+   "titleVi": "chính sách khí hậu",
+   "titleEn": "Climate policy",
+   "outcomes": [
+    "Phân tích chính sách khí hậu và cam kết giảm phát thải.",
+    "Nghe hiểu video C1 về chính sách khí hậu và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu hỏi lịch sự gián tiếp: Could you tell me...?; One/ones thay thế danh từ."
+   ],
+   "videoIds": [
+    "BxKfpt70rLI",
+    "m5ych9oDtk0"
+   ],
+   "grammarTitles": [
+    "Câu hỏi lịch sự gián tiếp: Could you tell me...?",
+    "One/ones thay thế danh từ"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-10",
+   "level": "C1",
+   "order": 10,
+   "globalOrder": 106,
+   "difficultyScore": 410,
+   "titleVi": "kinh tế/thị trường",
+   "titleEn": "Economics and markets",
+   "outcomes": [
+    "Phân tích kinh tế, thị trường và chính sách tiền tệ.",
+    "Nghe hiểu video C1 về kinh tế/thị trường và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tương lai tiếp diễn; Mệnh đề danh từ that/what/whether."
+   ],
+   "videoIds": [
+    "cgEw5HPOokk",
+    "tAReayFqUEY"
+   ],
+   "grammarTitles": [
+    "Tương lai tiếp diễn",
+    "Mệnh đề danh từ that/what/whether"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-11",
+   "level": "C1",
+   "order": 11,
+   "globalOrder": 107,
+   "difficultyScore": 411,
+   "titleVi": "pháp luật/quản lý nhà nước",
+   "titleEn": "Law and public administration",
+   "outcomes": [
+    "Bàn pháp luật, quản lý nhà nước và quy định.",
+    "Nghe hiểu video C1 về pháp luật/quản lý nhà nước và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Tương lai hoàn thành; Cấu trúc spend time doing / waste time doing."
+   ],
+   "videoIds": [
+    "BC4RZE8a7vM",
+    "aMCDikASE4o"
+   ],
+   "grammarTitles": [
+    "Tương lai hoàn thành",
+    "Cấu trúc spend time doing / waste time doing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-12",
+   "level": "C1",
+   "order": 12,
+   "globalOrder": 108,
+   "difficultyScore": 412,
+   "titleVi": "chính trị/quản trị",
+   "titleEn": "Politics and governance",
+   "outcomes": [
+    "Thảo luận chính trị, bầu cử và quản trị.",
+    "Nghe hiểu video C1 về chính trị/quản trị và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Unless, as long as, provided that; Cấu trúc be worth doing."
+   ],
+   "videoIds": [
+    "Bzuk13Ftxgo",
+    "A0z7Vs1tnZs"
+   ],
+   "grammarTitles": [
+    "Unless, as long as, provided that",
+    "Cấu trúc be worth doing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-13",
+   "level": "C1",
+   "order": 13,
+   "globalOrder": 109,
+   "difficultyScore": 413,
+   "titleVi": "truyền thông/thiên kiến/diễn ngôn",
+   "titleEn": "Media bias and discourse",
+   "outcomes": [
+    "Phân tích thiên kiến truyền thông và diễn ngôn.",
+    "Nghe hiểu video C1 về truyền thông/thiên kiến/diễn ngôn và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Wish hiện tại và quá khứ; Cấu trúc have difficulty doing."
+   ],
+   "videoIds": [
+    "6SjRmacj9SU",
+    "EXF-9GtHsek"
+   ],
+   "grammarTitles": [
+    "Wish hiện tại và quá khứ",
+    "Cấu trúc have difficulty doing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-14",
+   "level": "C1",
+   "order": 14,
+   "globalOrder": 110,
+   "difficultyScore": 414,
+   "titleVi": "chính sách giáo dục",
+   "titleEn": "Education policy",
+   "outcomes": [
+    "Đánh giá chính sách giáo dục và công bằng cơ hội.",
+    "Nghe hiểu video C1 về chính sách giáo dục và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: If only nhấn mạnh điều ước; Cấu trúc be about to / be due to."
+   ],
+   "videoIds": [
+    "KVYNwthBcgM",
+    "bZOSyaScnhM"
+   ],
+   "grammarTitles": [
+    "If only nhấn mạnh điều ước",
+    "Cấu trúc be about to / be due to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-15",
+   "level": "C1",
+   "order": 15,
+   "globalOrder": 111,
+   "difficultyScore": 415,
+   "titleVi": "tâm lý/hành vi",
+   "titleEn": "Psychology and behaviour",
+   "outcomes": [
+    "Phân tích tâm lý, hành vi và thiên kiến nhận thức.",
+    "Nghe hiểu video C1 về tâm lý/hành vi và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Bị động tương lai và hoàn thành; Cấu trúc be likely to / be bound to."
+   ],
+   "videoIds": [
+    "qYvXk_bqlBk",
+    "wr6fQ4KpbRM"
+   ],
+   "grammarTitles": [
+    "Bị động tương lai và hoàn thành",
+    "Cấu trúc be likely to / be bound to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-16",
+   "level": "C1",
+   "order": 16,
+   "globalOrder": 112,
+   "difficultyScore": 416,
+   "titleVi": "bất bình đẳng/di cư/xã hội",
+   "titleEn": "Inequality, migration and society",
+   "outcomes": [
+    "Bàn bất bình đẳng, di cư và gắn kết xã hội.",
+    "Nghe hiểu video C1 về bất bình đẳng/di cư/xã hội và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Have/get something done; Cấu trúc seem/appear/happen to."
+   ],
+   "videoIds": [
+    "1O_YHxd_HWQ",
+    "_gTgloPR0Aw"
+   ],
+   "grammarTitles": [
+    "Have/get something done",
+    "Cấu trúc seem/appear/happen to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-17",
+   "level": "C1",
+   "order": 17,
+   "globalOrder": 113,
+   "difficultyScore": 417,
+   "titleVi": "lịch sử/di sản",
+   "titleEn": "History and heritage",
+   "outcomes": [
+    "Thảo luận lịch sử, di sản và ký ức tập thể.",
+    "Nghe hiểu video C1 về lịch sử/di sản và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ tường thuật suggest/advise/promise; Cấu trúc tend to thói quen xu hướng."
+   ],
+   "videoIds": [
+    "D98UJl6Ea6o",
+    "nBVuemyrMgE"
+   ],
+   "grammarTitles": [
+    "Động từ tường thuật suggest/advise/promise",
+    "Cấu trúc tend to thói quen xu hướng"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-18",
+   "level": "C1",
+   "order": 18,
+   "globalOrder": 114,
+   "difficultyScore": 418,
+   "titleVi": "triết học/đạo đức",
+   "titleEn": "Philosophy and ethics",
+   "outcomes": [
+    "Tranh luận triết học, đạo đức và công lý.",
+    "Nghe hiểu video C1 về triết học/đạo đức và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề quan hệ không xác định; Cấu trúc warn/advise/remind somebody to."
+   ],
+   "videoIds": [
+    "0sn8CUyvG2k",
+    "Utzym1I_BiY"
+   ],
+   "grammarTitles": [
+    "Mệnh đề quan hệ không xác định",
+    "Cấu trúc warn/advise/remind somebody to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-19",
+   "level": "C1",
+   "order": 19,
+   "globalOrder": 115,
+   "difficultyScore": 419,
+   "titleVi": "nghệ thuật/phê bình",
+   "titleEn": "Art and criticism",
+   "outcomes": [
+    "Phê bình nghệ thuật và diễn giải tác phẩm.",
+    "Nghe hiểu video C1 về nghệ thuật/phê bình và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Whose, whom, where, when trong mệnh đề quan hệ; Cấu trúc see/hear/watch somebody do/doing."
+   ],
+   "videoIds": [
+    "JX02QQXfb_o",
+    "KGYy7UBf3mQ"
+   ],
+   "grammarTitles": [
+    "Whose, whom, where, when trong mệnh đề quan hệ",
+    "Cấu trúc see/hear/watch somebody do/doing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-20",
+   "level": "C1",
+   "order": 20,
+   "globalOrder": 116,
+   "difficultyScore": 420,
+   "titleVi": "văn học/kể chuyện",
+   "titleEn": "Literature and storytelling",
+   "outcomes": [
+    "Phân tích văn học, nhân vật và kỹ thuật kể chuyện.",
+    "Nghe hiểu video C1 về văn học/kể chuyện và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề quan hệ rút gọn; Cấu trúc find it + adjective + to V."
+   ],
+   "videoIds": [
+    "AA63Dd58fFc",
+    "Oo2upU6ny-I"
+   ],
+   "grammarTitles": [
+    "Mệnh đề quan hệ rút gọn",
+    "Cấu trúc find it + adjective + to V"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-21",
+   "level": "C1",
+   "order": 21,
+   "globalOrder": 117,
+   "difficultyScore": 421,
+   "titleVi": "chiến lược kinh doanh/khởi nghiệp",
+   "titleEn": "Business strategy and start-ups",
+   "outcomes": [
+    "Bàn chiến lược kinh doanh và khởi nghiệp.",
+    "Nghe hiểu video C1 về chiến lược kinh doanh/khởi nghiệp và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So sánh kép the more...the more; Câu đồng ý So do I / Neither do I."
+   ],
+   "videoIds": [
+    "HB3l1BPi7zo",
+    "Abl6b71H2Mc"
+   ],
+   "grammarTitles": [
+    "So sánh kép the more...the more",
+    "Câu đồng ý So do I / Neither do I"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-22",
+   "level": "C1",
+   "order": 22,
+   "globalOrder": 118,
+   "difficultyScore": 422,
+   "titleVi": "marketing/hành vi tiêu dùng",
+   "titleEn": "Marketing and consumer behaviour",
+   "outcomes": [
+    "Phân tích marketing và hành vi người tiêu dùng.",
+    "Nghe hiểu video C1 về marketing/hành vi tiêu dùng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phrasal verb tách được; Câu nhấn mạnh do/does/did."
+   ],
+   "videoIds": [
+    "EnbmNjzk30M",
+    "a27-S1UMdY0"
+   ],
+   "grammarTitles": [
+    "Phrasal verb tách được",
+    "Câu nhấn mạnh do/does/did"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-23",
+   "level": "C1",
+   "order": 23,
+   "globalOrder": 119,
+   "difficultyScore": 423,
+   "titleVi": "tài chính/đầu tư/rủi ro",
+   "titleEn": "Finance, investment and risk",
+   "outcomes": [
+    "Đánh giá đầu tư, danh mục và quản trị rủi ro tài chính.",
+    "Nghe hiểu video C1 về tài chính/đầu tư/rủi ro và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phrasal verb không tách được; Tên riêng và mạo từ địa danh."
+   ],
+   "videoIds": [
+    "a9vPm615xnY",
+    "AaS3ywvuuTQ"
+   ],
+   "grammarTitles": [
+    "Phrasal verb không tách được",
+    "Tên riêng và mạo từ địa danh"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-24",
+   "level": "C1",
+   "order": 24,
+   "globalOrder": 120,
+   "difficultyScore": 424,
+   "titleVi": "sức khỏe nơi làm việc/hòa nhập",
+   "titleEn": "Workplace health and inclusion",
+   "outcomes": [
+    "Bàn sức khỏe nơi làm việc, hòa nhập và đa dạng.",
+    "Nghe hiểu video C1 về sức khỏe nơi làm việc/hòa nhập và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Remember/stop/try V-ing vs to V; Đọc số tiền, phần trăm, tỷ lệ."
+   ],
+   "videoIds": [
+    "lGkh7-xOb3I",
+    "wnM-6D2LGdg"
+   ],
+   "grammarTitles": [
+    "Remember/stop/try V-ing vs to V",
+    "Đọc số tiền, phần trăm, tỷ lệ"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-25",
+   "level": "C1",
+   "order": 25,
+   "globalOrder": 121,
+   "difficultyScore": 425,
+   "titleVi": "thiết kế dịch vụ/trải nghiệm khách hàng",
+   "titleEn": "Service design and customer experience",
+   "outcomes": [
+    "Thiết kế dịch vụ và tối ưu trải nghiệm khách hàng.",
+    "Nghe hiểu video C1 về thiết kế dịch vụ/trải nghiệm khách hàng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So/such...that kết quả; Comparative với much/far/a bit."
+   ],
+   "videoIds": [
+    "_WI3B54m6SU",
+    "3FN_pC7Sy4I"
+   ],
+   "grammarTitles": [
+    "So/such...that kết quả",
+    "Comparative với much/far/a bit"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-26",
+   "level": "C1",
+   "order": 26,
+   "globalOrder": 122,
+   "difficultyScore": 426,
+   "titleVi": "quản trị khách sạn/du lịch",
+   "titleEn": "Hotel management and tourism",
+   "outcomes": [
+    "Quản trị khách sạn, doanh thu và du lịch bền vững.",
+    "Nghe hiểu video C1 về quản trị khách sạn/du lịch và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: However/nevertheless/on the other hand; Superlative với ever và present perfect."
+   ],
+   "videoIds": [
+    "6E1938BrJp8",
+    "M1KFg6edqro"
+   ],
+   "grammarTitles": [
+    "However/nevertheless/on the other hand",
+    "Superlative với ever và present perfect"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-27",
+   "level": "C1",
+   "order": 27,
+   "globalOrder": 123,
+   "difficultyScore": 427,
+   "titleVi": "chuỗi cung ứng toàn cầu",
+   "titleEn": "Global supply chains",
+   "outcomes": [
+    "Phân tích chuỗi cung ứng toàn cầu và rủi ro địa chính trị.",
+    "Nghe hiểu video C1 về chuỗi cung ứng toàn cầu và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: In addition/moreover/furthermore; Câu bị động với by và with."
+   ],
+   "videoIds": [
+    "utegmMHMFKE",
+    "tpODDVzQmEY"
+   ],
+   "grammarTitles": [
+    "In addition/moreover/furthermore",
+    "Câu bị động với by và with"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-28",
+   "level": "C1",
+   "order": 28,
+   "globalOrder": 124,
+   "difficultyScore": 428,
+   "titleVi": "an ninh mạng/quyền riêng tư",
+   "titleEn": "Cybersecurity and privacy",
+   "outcomes": [
+    "Bàn an ninh mạng, quyền riêng tư và bảo vệ dữ liệu.",
+    "Nghe hiểu video C1 về an ninh mạng/quyền riêng tư và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: As a result/therefore/consequently; Mệnh đề nhượng bộ though/even though."
+   ],
+   "videoIds": [
+    "w_11LXTr4UA",
+    "XgFrNPVzItU"
+   ],
+   "grammarTitles": [
+    "As a result/therefore/consequently",
+    "Mệnh đề nhượng bộ though/even though"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-29",
+   "level": "C1",
+   "order": 29,
+   "globalOrder": 125,
+   "difficultyScore": 429,
+   "titleVi": "diễn thuyết",
+   "titleEn": "Public speaking and rhetoric",
+   "outcomes": [
+    "Diễn thuyết thuyết phục trước công chúng.",
+    "Nghe hiểu video C1 về diễn thuyết và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề thời gian before/after/until/as soon as; Cấu trúc as long as / so long as điều kiện."
+   ],
+   "videoIds": [
+    "-FOCpMAww28",
+    "bsxJVgb6Kls"
+   ],
+   "grammarTitles": [
+    "Mệnh đề thời gian before/after/until/as soon as",
+    "Cấu trúc as long as / so long as điều kiện"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c1-30",
+   "level": "C1",
+   "order": 30,
+   "globalOrder": 126,
+   "difficultyScore": 430,
+   "titleVi": "IELTS 7.0–8.0 tích hợp",
+   "titleEn": "IELTS 7.0-8.0 integrated",
+   "outcomes": [
+    "Luyện IELTS band 7-8: mạch lạc, từ vựng học thuật, phát triển ý.",
+    "Nghe hiểu video C1 về IELTS 7.0–8.0 tích hợp và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: So that/in order to mục đích; Cấu trúc in case phòng khi."
+   ],
+   "videoIds": [
+    "X2Q6HEg6pJY",
+    "ERXl4S-LGKE"
+   ],
+   "grammarTitles": [
+    "So that/in order to mục đích",
+    "Cấu trúc in case phòng khi"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-01",
+   "level": "C2",
+   "order": 1,
+   "globalOrder": 127,
+   "difficultyScore": 501,
+   "titleVi": "sắc thái/register/hài hước/mỉa mai",
+   "titleEn": "Nuance, register, humour and irony",
+   "outcomes": [
+    "Nhận diện và dùng sắc thái, register, hài hước, mỉa mai tinh tế.",
+    "Nghe hiểu video C2 về sắc thái/register/hài hước/mỉa mai và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc All I need is / The thing is; Subjunctive sau suggest/demand/insist."
+   ],
+   "videoIds": [
+    "4e9pSFN795U",
+    "w6oH1e_Z1PA"
+   ],
+   "grammarTitles": [
+    "Cấu trúc All I need is / The thing is",
+    "Subjunctive sau suggest/demand/insist"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-02",
+   "level": "C2",
+   "order": 2,
+   "globalOrder": 128,
+   "difficultyScore": 502,
+   "titleVi": "tu từ/thuyết phục",
+   "titleEn": "Rhetoric and persuasion",
+   "outcomes": [
+    "Phân tích và vận dụng tu từ thuyết phục cấp cao.",
+    "Nghe hiểu video C2 về tu từ/thuyết phục và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Danh từ không đếm được với lượng từ; Cấu trúc It is essential/vital that."
+   ],
+   "videoIds": [
+    "3klMM9BkW5o",
+    "cotZdapfbIc"
+   ],
+   "grammarTitles": [
+    "Danh từ không đếm được với lượng từ",
+    "Cấu trúc It is essential/vital that"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-03",
+   "level": "C2",
+   "order": 3,
+   "globalOrder": 129,
+   "difficultyScore": 503,
+   "titleVi": "tổng hợp/phê bình học thuật",
+   "titleEn": "Academic synthesis and critique",
+   "outcomes": [
+    "Tổng hợp và phê bình học thuật đa nguồn.",
+    "Nghe hiểu video C2 về tổng hợp/phê bình học thuật và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: A number of / the number of; Đảo ngữ với only when/only after."
+   ],
+   "videoIds": [
+    "SEQpTtfAhFA",
+    "aAiSS3NGGbs"
+   ],
+   "grammarTitles": [
+    "A number of / the number of",
+    "Đảo ngữ với only when/only after"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-04",
+   "level": "C2",
+   "order": 4,
+   "globalOrder": 130,
+   "difficultyScore": 504,
+   "titleVi": "nghiên cứu/xuất bản/phản biện",
+   "titleEn": "Research, publishing and peer review",
+   "outcomes": [
+    "Bàn nghiên cứu, xuất bản và phản biện khoa học.",
+    "Nghe hiểu video C2 về nghiên cứu/xuất bản/phản biện và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Động từ + tân ngữ + giới từ accuse/blame/thank; Đảo ngữ với so/such."
+   ],
+   "videoIds": [
+    "jEYVyaNAh_Y",
+    "dch0fZnpjkE"
+   ],
+   "grammarTitles": [
+    "Động từ + tân ngữ + giới từ accuse/blame/thank",
+    "Đảo ngữ với so/such"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-05",
+   "level": "C2",
+   "order": 5,
+   "globalOrder": 131,
+   "difficultyScore": 505,
+   "titleVi": "thương lượng cấp cao/ngoại giao",
+   "titleEn": "High-level negotiation and diplomacy",
+   "outcomes": [
+    "Thương lượng cấp cao và ngoại giao.",
+    "Nghe hiểu video C2 về thương lượng cấp cao/ngoại giao và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc be responsible for / in charge of; Câu chẻ giả What happened was...."
+   ],
+   "videoIds": [
+    "NbPwOQUB4m4",
+    "hUcgneY6EWg"
+   ],
+   "grammarTitles": [
+    "Cấu trúc be responsible for / in charge of",
+    "Câu chẻ giả What happened was..."
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-06",
+   "level": "C2",
+   "order": 6,
+   "globalOrder": 132,
+   "difficultyScore": 506,
+   "titleVi": "lãnh đạo khủng hoảng",
+   "titleEn": "Crisis leadership",
+   "outcomes": [
+    "Dẫn dắt tổ chức qua khủng hoảng.",
+    "Nghe hiểu video C2 về lãnh đạo khủng hoảng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc be aware of / conscious of; Majority/minority hòa hợp động từ."
+   ],
+   "videoIds": [
+    "Cxf_SRCcaGo",
+    "RRmGlDZIdCY"
+   ],
+   "grammarTitles": [
+    "Cấu trúc be aware of / conscious of",
+    "Majority/minority hòa hợp động từ"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-07",
+   "level": "C2",
+   "order": 7,
+   "globalOrder": 133,
+   "difficultyScore": 507,
+   "titleVi": "luật/hợp đồng",
+   "titleEn": "Law and complex contracts",
+   "outcomes": [
+    "Đọc và đàm phán hợp đồng pháp lý phức tạp.",
+    "Nghe hiểu video C2 về luật/hợp đồng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc be capable of / incapable of; None/either/neither hòa hợp."
+   ],
+   "videoIds": [
+    "0QIbyjF5FRw",
+    "FwREAW4SlVY"
+   ],
+   "grammarTitles": [
+    "Cấu trúc be capable of / incapable of",
+    "None/either/neither hòa hợp"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-08",
+   "level": "C2",
+   "order": 8,
+   "globalOrder": 134,
+   "difficultyScore": 508,
+   "titleVi": "kinh tế–tài chính phức tạp",
+   "titleEn": "Complex economics and finance",
+   "outcomes": [
+    "Phân tích kinh tế-tài chính phức tạp.",
+    "Nghe hiểu video C2 về kinh tế–tài chính phức tạp và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc in the process of + V-ing; Cấu trúc be/get accustomed to + V-ing."
+   ],
+   "videoIds": [
+    "gpWWFLayO9Q",
+    "i30jbbk7yoQ"
+   ],
+   "grammarTitles": [
+    "Cấu trúc in the process of + V-ing",
+    "Cấu trúc be/get accustomed to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-09",
+   "level": "C2",
+   "order": 9,
+   "globalOrder": 135,
+   "difficultyScore": 509,
+   "titleVi": "khoa học tuyến đầu",
+   "titleEn": "Frontier science",
+   "outcomes": [
+    "Thảo luận khoa học tuyến đầu và hệ quả của nó.",
+    "Nghe hiểu video C2 về khoa học tuyến đầu và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đảo ngữ Never/Rarely/Hardly; Cấu trúc object to / be opposed to + V-ing."
+   ],
+   "videoIds": [
+    "ijFm6DxNVyI",
+    "4_aOIA-vyBo"
+   ],
+   "grammarTitles": [
+    "Đảo ngữ Never/Rarely/Hardly",
+    "Cấu trúc object to / be opposed to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-10",
+   "level": "C2",
+   "order": 10,
+   "globalOrder": 136,
+   "difficultyScore": 510,
+   "titleVi": "y tế công cộng",
+   "titleEn": "Public health",
+   "outcomes": [
+    "Bàn y tế công cộng, dịch tễ và phòng ngừa.",
+    "Nghe hiểu video C2 về y tế công cộng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đảo ngữ điều kiện Had/Were/Should; Cấu trúc devote/dedicate time to + V-ing."
+   ],
+   "videoIds": [
+    "sv0dQfRRrEQ",
+    "BtN-goy9VOY"
+   ],
+   "grammarTitles": [
+    "Đảo ngữ điều kiện Had/Were/Should",
+    "Cấu trúc devote/dedicate time to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-11",
+   "level": "C2",
+   "order": 11,
+   "globalOrder": 137,
+   "difficultyScore": 511,
+   "titleVi": "hệ thống khí hậu",
+   "titleEn": "Climate systems",
+   "outcomes": [
+    "Phân tích hệ thống khí hậu và vòng phản hồi.",
+    "Nghe hiểu video C2 về hệ thống khí hậu và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Not only...but also đảo ngữ; Cấu trúc be committed to + V-ing."
+   ],
+   "videoIds": [
+    "yhlg9txl7yM",
+    "gLZJlf5rHVs"
+   ],
+   "grammarTitles": [
+    "Not only...but also đảo ngữ",
+    "Cấu trúc be committed to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-12",
+   "level": "C2",
+   "order": 12,
+   "globalOrder": 138,
+   "difficultyScore": 512,
+   "titleVi": "AI/công nghệ/đạo đức",
+   "titleEn": "AI, technology and ethics",
+   "outcomes": [
+    "Tranh luận AI, đạo đức và quản trị công nghệ.",
+    "Nghe hiểu video C2 về AI/công nghệ/đạo đức và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hardly...when, No sooner...than; Cấu trúc resort to + V-ing."
+   ],
+   "videoIds": [
+    "ifgkYPogEgU",
+    "KtF9KlgPGLQ"
+   ],
+   "grammarTitles": [
+    "Hardly...when, No sooner...than",
+    "Cấu trúc resort to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 13,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-13",
+   "level": "C2",
+   "order": 13,
+   "globalOrder": 139,
+   "difficultyScore": 513,
+   "titleVi": "ý thức hệ/chính trị",
+   "titleEn": "Ideology and politics",
+   "outcomes": [
+    "Phân tích ý thức hệ và quyền lực chính trị.",
+    "Nghe hiểu video C2 về ý thức hệ/chính trị và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Danh từ trừu tượng và mạo từ; Cấu trúc come close to + V-ing."
+   ],
+   "videoIds": [
+    "2bfW71RgJ90",
+    "0V_OepMPbYo"
+   ],
+   "grammarTitles": [
+    "Danh từ trừu tượng và mạo từ",
+    "Cấu trúc come close to + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-14",
+   "level": "C2",
+   "order": 14,
+   "globalOrder": 140,
+   "difficultyScore": 514,
+   "titleVi": "truyền thông/tuyên truyền/narrative",
+   "titleEn": "Media, propaganda and narrative",
+   "outcomes": [
+    "Giải mã tuyên truyền và narrative truyền thông.",
+    "Nghe hiểu video C2 về truyền thông/tuyên truyền/narrative và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề kết quả so...that và such that; Cấu trúc be on the verge of + V-ing."
+   ],
+   "videoIds": [
+    "VEP7_BeXH64",
+    "4L77Qg53Rjw"
+   ],
+   "grammarTitles": [
+    "Mệnh đề kết quả so...that và such that",
+    "Cấu trúc be on the verge of + V-ing"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-15",
+   "level": "C2",
+   "order": 15,
+   "globalOrder": 141,
+   "difficultyScore": 515,
+   "titleVi": "lịch sử/sử học",
+   "titleEn": "History and historiography",
+   "outcomes": [
+    "Bàn sử học, nguồn tư liệu và diễn giải lịch sử.",
+    "Nghe hiểu video C2 về lịch sử/sử học và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Mệnh đề so sánh as if/as though; Cấu trúc by means of / by way of."
+   ],
+   "videoIds": [
+    "r9OTaABkevs",
+    "KgJI4Wxqqik"
+   ],
+   "grammarTitles": [
+    "Mệnh đề so sánh as if/as though",
+    "Cấu trúc by means of / by way of"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-16",
+   "level": "C2",
+   "order": 16,
+   "globalOrder": 142,
+   "difficultyScore": 516,
+   "titleVi": "triết học/logic/lập luận",
+   "titleEn": "Philosophy, logic and argument",
+   "outcomes": [
+    "Phân tích logic, ngụy biện và cấu trúc lập luận.",
+    "Nghe hiểu video C2 về triết học/logic/lập luận và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc the fact that; Cấu trúc in terms of / with respect to."
+   ],
+   "videoIds": [
+    "Ws2Y2cWme8c",
+    "R9OCA6UFE-0"
+   ],
+   "grammarTitles": [
+    "Cấu trúc the fact that",
+    "Cấu trúc in terms of / with respect to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-17",
+   "level": "C2",
+   "order": 17,
+   "globalOrder": 143,
+   "difficultyScore": 517,
+   "titleVi": "văn học/phong cách/thơ",
+   "titleEn": "Literature, style and poetry",
+   "outcomes": [
+    "Thưởng thức và phân tích văn học, thơ ca chuyên sâu.",
+    "Nghe hiểu video C2 về văn học/phong cách/thơ và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Danh hóa nominalisation trong văn học thuật; Cấu trúc as opposed to / rather than."
+   ],
+   "videoIds": [
+    "BU4j7JZzo-A",
+    "mFvqn00AkxA"
+   ],
+   "grammarTitles": [
+    "Danh hóa nominalisation trong văn học thuật",
+    "Cấu trúc as opposed to / rather than"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-18",
+   "level": "C2",
+   "order": 18,
+   "globalOrder": 144,
+   "difficultyScore": 518,
+   "titleVi": "nghệ thuật/mỹ học",
+   "titleEn": "Art and aesthetics",
+   "outcomes": [
+    "Bàn mỹ học và phê bình nghệ thuật.",
+    "Nghe hiểu video C2 về nghệ thuật/mỹ học và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Hedging ngôn ngữ giảm chắc chắn; Cấu trúc for fear that / lest."
+   ],
+   "videoIds": [
+    "U9d0p96N1iw",
+    "Dvhu2OK7ffg"
+   ],
+   "grammarTitles": [
+    "Hedging ngôn ngữ giảm chắc chắn",
+    "Cấu trúc for fear that / lest"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-19",
+   "level": "C2",
+   "order": 19,
+   "globalOrder": 145,
+   "difficultyScore": 519,
+   "titleVi": "văn hóa/bản sắc/quyền lực",
+   "titleEn": "Culture, identity and power",
+   "outcomes": [
+    "Phân tích văn hóa, bản sắc và quan hệ quyền lực.",
+    "Nghe hiểu video C2 về văn hóa/bản sắc/quyền lực và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Signposting trong bài viết; Cấu trúc let alone / much less."
+   ],
+   "videoIds": [
+    "JLNCMOZPUAM",
+    "EogeI7sRtwU"
+   ],
+   "grammarTitles": [
+    "Signposting trong bài viết",
+    "Cấu trúc let alone / much less"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-20",
+   "level": "C2",
+   "order": 20,
+   "globalOrder": 146,
+   "difficultyScore": 520,
+   "titleVi": "nhận thức/tâm lý",
+   "titleEn": "Cognition and psychology",
+   "outcomes": [
+    "Bàn nhận thức, ý thức và tâm lý học.",
+    "Nghe hiểu video C2 về nhận thức/tâm lý và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Paraphrase và tránh lặp từ; Cấu trúc if anything / if at all."
+   ],
+   "videoIds": [
+    "ILDy6kYU-xQ",
+    "0gks6ceq4eQ"
+   ],
+   "grammarTitles": [
+    "Paraphrase và tránh lặp từ",
+    "Cấu trúc if anything / if at all"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-21",
+   "level": "C2",
+   "order": 21,
+   "globalOrder": 147,
+   "difficultyScore": 521,
+   "titleVi": "thể chế xã hội",
+   "titleEn": "Social institutions",
+   "outcomes": [
+    "Phân tích thể chế xã hội và chuẩn mực.",
+    "Nghe hiểu video C2 về thể chế xã hội và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Collocation học thuật verb + noun; Cấu trúc to say nothing of / not to mention."
+   ],
+   "videoIds": [
+    "P-Ibq-9wulQ",
+    "qz2-X1LrOPg"
+   ],
+   "grammarTitles": [
+    "Collocation học thuật verb + noun",
+    "Cấu trúc to say nothing of / not to mention"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-22",
+   "level": "C2",
+   "order": 22,
+   "globalOrder": 148,
+   "difficultyScore": 522,
+   "titleVi": "lý thuyết giáo dục",
+   "titleEn": "Education theory",
+   "outcomes": [
+    "Bàn lý thuyết giáo dục và sư phạm.",
+    "Nghe hiểu video C2 về lý thuyết giáo dục và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Register trang trọng và thân mật; Cấu trúc be that as it may."
+   ],
+   "videoIds": [
+    "YBH8rQv4aTQ",
+    "g7qnMgWmLfs"
+   ],
+   "grammarTitles": [
+    "Register trang trọng và thân mật",
+    "Cấu trúc be that as it may"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-23",
+   "level": "C2",
+   "order": 23,
+   "globalOrder": 149,
+   "difficultyScore": 523,
+   "titleVi": "chiến lược doanh nghiệp",
+   "titleEn": "Corporate strategy",
+   "outcomes": [
+    "Phân tích chiến lược doanh nghiệp và lợi thế cạnh tranh.",
+    "Nghe hiểu video C2 về chiến lược doanh nghiệp và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu phức nhiều mệnh đề và dấu phẩy; Cấu trúc suffice it to say."
+   ],
+   "videoIds": [
+    "Hk0hDK3f2n8",
+    "pugDuZuGQ0I"
+   ],
+   "grammarTitles": [
+    "Câu phức nhiều mệnh đề và dấu phẩy",
+    "Cấu trúc suffice it to say"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-24",
+   "level": "C2",
+   "order": 24,
+   "globalOrder": 150,
+   "difficultyScore": 524,
+   "titleVi": "thương hiệu/ký hiệu học",
+   "titleEn": "Branding and semiotics",
+   "outcomes": [
+    "Phân tích thương hiệu và ký hiệu học.",
+    "Nghe hiểu video C2 về thương hiệu/ký hiệu học và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Đại từ quan hệ trong văn trang trọng whom; Cấu trúc far be it from me to."
+   ],
+   "videoIds": [
+    "ozMCb0wOnMU",
+    "S14oSjtxk4A"
+   ],
+   "grammarTitles": [
+    "Đại từ quan hệ trong văn trang trọng whom",
+    "Cấu trúc far be it from me to"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-25",
+   "level": "C2",
+   "order": 25,
+   "globalOrder": 151,
+   "difficultyScore": 525,
+   "titleVi": "viết/biên tập/dịch/mediation chuyên nghiệp",
+   "titleEn": "Professional writing, editing and mediation",
+   "outcomes": [
+    "Viết, biên tập, dịch và mediation chuyên nghiệp.",
+    "Nghe hiểu video C2 về viết/biên tập/dịch/mediation chuyên nghiệp và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phân từ hoàn thành Having + V3; Cấu trúc come what may."
+   ],
+   "videoIds": [
+    "prUqCd2R3Zw",
+    "-tX34V_XGeQ"
+   ],
+   "grammarTitles": [
+    "Phân từ hoàn thành Having + V3",
+    "Cấu trúc come what may"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-26",
+   "level": "C2",
+   "order": 26,
+   "globalOrder": 152,
+   "difficultyScore": 526,
+   "titleVi": "phiên dịch ý/tóm tắt đa nguồn",
+   "titleEn": "Interpreting and multi-source summarising",
+   "outcomes": [
+    "Phiên dịch ý và tóm tắt đa nguồn chính xác.",
+    "Nghe hiểu video C2 về phiên dịch ý/tóm tắt đa nguồn và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Phân từ hiện tại mở đầu câu; Cấu trúc be it ever so humble."
+   ],
+   "videoIds": [
+    "iWDKsHm6gTA",
+    "HGZ79FOkg34"
+   ],
+   "grammarTitles": [
+    "Phân từ hiện tại mở đầu câu",
+    "Cấu trúc be it ever so humble"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-27",
+   "level": "C2",
+   "order": 27,
+   "globalOrder": 153,
+   "difficultyScore": 527,
+   "titleVi": "tranh luận đối kháng",
+   "titleEn": "Adversarial debate",
+   "outcomes": [
+    "Tranh luận đối kháng và phản biện sắc bén.",
+    "Nghe hiểu video C2 về tranh luận đối kháng và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc With + noun + V-ing/V3; Cấu trúc for fear that / lest."
+   ],
+   "videoIds": [
+    "v8MTp_Y147k",
+    "zHrozO7nG7I"
+   ],
+   "grammarTitles": [
+    "Cấu trúc With + noun + V-ing/V3",
+    "Cấu trúc for fear that / lest"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-28",
+   "level": "C2",
+   "order": 28,
+   "globalOrder": 154,
+   "difficultyScore": 528,
+   "titleVi": "hồi ký/kể chuyện dài",
+   "titleEn": "Memoir and long-form storytelling",
+   "outcomes": [
+    "Kể chuyện dài, hồi ký và giọng kể cá nhân.",
+    "Nghe hiểu video C2 về hồi ký/kể chuyện dài và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Câu điều kiện với but for / without; Cấu trúc for fear that / lest."
+   ],
+   "videoIds": [
+    "ofNJk_r3I8A",
+    "O_MQr4lHm0c"
+   ],
+   "grammarTitles": [
+    "Câu điều kiện với but for / without",
+    "Cấu trúc for fear that / lest"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-29",
+   "level": "C2",
+   "order": 29,
+   "globalOrder": 155,
+   "difficultyScore": 529,
+   "titleVi": "chuyên sâu nghề của Elio",
+   "titleEn": "Elio professional specialisms",
+   "outcomes": [
+    "Chuyên sâu nghề của Elio: laser, kho, buồng phòng, bán hàng, bếp, an toàn, hợp đồng.",
+    "Nghe hiểu video C2 về chuyên sâu nghề của Elio và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc It's high time + past simple; Cấu trúc for fear that / lest."
+   ],
+   "videoIds": [
+    "rIg-Zt7bFHY",
+    "GJyp5SJNjyo"
+   ],
+   "grammarTitles": [
+    "Cấu trúc It's high time + past simple",
+    "Cấu trúc for fear that / lest"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  },
+  {
+   "id": "en-c2-30",
+   "level": "C2",
+   "order": 30,
+   "globalOrder": 156,
+   "difficultyScore": 530,
+   "titleVi": "IELTS 8.5–9.0 và duy trì mastery",
+   "titleEn": "IELTS 8.5-9.0 and maintaining mastery",
+   "outcomes": [
+    "Duy trì trình độ mastery và IELTS 8.5-9.0.",
+    "Nghe hiểu video C2 về IELTS 8.5–9.0 và duy trì mastery và ghi được từ khóa chính.",
+    "Dùng được 74 từ/cụm của chủ đề trong nói và viết.",
+    "Áp dụng ngữ pháp: Cấu trúc I'd rather + past simple; Cấu trúc for fear that / lest."
+   ],
+   "videoIds": [
+    "yrOOlKhOwOE",
+    "fsLf-0FH_as"
+   ],
+   "grammarTitles": [
+    "Cấu trúc I'd rather + past simple",
+    "Cấu trúc for fear that / lest"
+   ],
+   "counts": {
+    "vocab": 74,
+    "coreSentences": 12,
+    "dialogues": 2,
+    "readings": 2,
+    "listening": 2,
+    "roleplays": 2,
+    "exercises": 85,
+    "srs": 24
+   }
+  }
+ ]
+}

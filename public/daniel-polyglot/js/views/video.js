@@ -1,5 +1,6 @@
-import { S, esc, addMinutes, toast, srsAdd, saveVideoProgress, videoProgress } from '../store.js';
-import { LANGS, VIDEO_LEVELS, CURRENT_VIDEO_LEVEL, loadVideoManifest, loadVideos, loadVideoById, fmtTime } from '../lessons.js';
+import { S, esc, save, addMinutes, toast, srsAdd, saveVideoProgress, videoProgress } from '../store.js';
+import { LANGS, LESSONS, VIDEO_LEVELS, CURRENT_VIDEO_LEVEL, loadVideoManifest, loadVideos, loadVideoById, fmtTime, speak } from '../lessons.js';
+import { skillsState, saveSkills, recorderHtml, bindRecorder, transcriptScore } from './skills.js';
 import { videoCard } from './home.js';
 import { clickable } from './lesson.js';
 
@@ -7,12 +8,13 @@ const levelLabel = level => String(level || '').replace(/^HSK(\d)$/, 'HSK $1');
 const durationBucket = v => !v.durationSec ? 'unknown' : v.durationSec < 300 ? 'short' : v.durationSec < 900 ? 'medium' : 'long';
 const hasCaptions = v => Array.isArray(v.captionLanguages) && v.captionLanguages.length > 0;
 
-export function videoLibraryView() {
+// Trang Nghe: nghe bằng video nhúng phân cấp (không có mục Video riêng).
+export function listenLibraryView() {
   const initialLang = S().lang || 'de';
   return {
-    html: `<section class="hero"><div class="eyebrow">Thư viện video nhúng · phân cấp theo giáo trình</div>
-      <h1>Video theo cấp độ</h1>
-      <p id="video-summary">Đang tải mục lục thư viện…</p>
+    html: `<section class="hero"><div class="eyebrow">Nghe · Video nhúng phân cấp theo giáo trình</div>
+      <h1>Nghe bằng video theo cấp độ</h1>
+      <p id="video-summary">Đang tải mục lục thư viện nghe…</p>
       <div class="chiprow" role="group" aria-label="Ngôn ngữ">
         ${Object.values(LANGS).map(l => `<button class="chip" type="button" data-lang="${l.code}" aria-pressed="${l.code === initialLang}">${esc(l.native)}</button>`).join('')}
       </div>
@@ -27,7 +29,17 @@ export function videoLibraryView() {
       </div>
     </section>
     <div id="continue-watching"></div>
-    <div id="lib"><p class="muted">Đang tải video…</p></div>`,
+    <div id="lib"><p class="muted">Đang tải video nghe…</p></div>
+    <section class="card"><h2>Podcast / audio bài học (TTS)</h2>
+      <p class="muted small">Nghe hội thoại + câu lõi của bài starter bằng giọng TTS trên máy — dùng khi không xem được video. TTS không phải giọng người thật.</p>
+      <div id="podcast-area"></div></section>
+    <section class="card"><h2>Nhập video nghe của anh</h2>
+      <p class="muted small">Dán link YouTube; video lưu trên máy này và mở trong trình phát Nghe như video thư viện (nhúng có thể bị chủ video chặn).</p>
+      <label>Link YouTube<input id="imp-video-url" type="url" placeholder="https://www.youtube.com/watch?v=… hoặc youtu.be/…"></label>
+      <label>Tiêu đề (tuỳ chọn)<input id="imp-video-title" placeholder="Tên bài nghe"></label>
+      <button class="btn small" type="button" id="imp-video-btn">Thêm vào thư viện Nghe</button>
+      <span class="muted small" id="imp-video-status" role="status"></span>
+      <div id="imported-videos"></div></section>`,
     bind(el) {
       let lang = initialLang;
       let level = CURRENT_VIDEO_LEVEL[lang];
@@ -43,9 +55,9 @@ export function videoLibraryView() {
           .filter(([, p]) => p.seconds > 10 && !p.completed)
           .sort((a, b) => String(b[1].lastAt).localeCompare(String(a[1].lastAt))).slice(0, 8);
         const box = el.querySelector('#continue-watching');
-        box.innerHTML = entries.length ? `<h2>Tiếp tục xem</h2><div class="row">${entries.map(([id, p]) =>
-          `<a class="vcard" href="#/video/${esc(id)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg">
-           <div class="pad"><span class="badge">Đã xem tới ${fmtTime(p.seconds)}</span><h3>${esc(p.title || id)}</h3>
+        box.innerHTML = entries.length ? `<h2>Tiếp tục nghe</h2><div class="row">${entries.map(([id, p]) =>
+          `<a class="vcard" href="#/listen/${esc(id)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg">
+           <div class="pad"><span class="badge">Đã nghe tới ${fmtTime(p.seconds)}</span><h3>${esc(p.title || id)}</h3>
            <p class="muted small">${esc(LANGS[p.lang]?.name || '')} · ${esc(levelLabel(p.level))}</p></div></a>`).join('')}</div>` : '';
       };
 
@@ -78,20 +90,20 @@ export function videoLibraryView() {
           byTopic.get(key).push(v);
         }
         lib.innerHTML = out.length ? [...byTopic.entries()].map(([topic, vs]) =>
-          `<section><h2>${esc(levelLabel(level))} · ${esc(topic)} <span class="muted small">(${vs.length} video)</span></h2>
+          `<section><h2>${esc(levelLabel(level))} · ${esc(topic)} <span class="muted small">(${vs.length} video nghe)</span></h2>
            <div class="row">${vs.map(videoCard).join('')}</div></section>`).join('')
-          : '<div class="notice">Không có video khớp bộ lọc này. Thử bỏ bớt điều kiện hoặc chọn cấp khác.</div>';
+          : '<div class="notice">Không có video nghe khớp bộ lọc này. Thử bỏ bớt điều kiện hoặc chọn cấp khác.</div>';
       };
 
       const loadLevel = async () => {
-        lib.innerHTML = '<p class="muted">Đang tải video…</p>';
+        lib.innerHTML = '<p class="muted">Đang tải video nghe…</p>';
         videos = await loadVideos(lang, level);
         const topics = [...new Set(videos.map(v => v.topic).filter(Boolean))];
         topicSel.innerHTML = '<option value="">Tất cả chủ đề</option>' + topics.map(t => `<option>${esc(t)}</option>`).join('');
         const total = manifest?.total || 0;
         const langTotal = manifest?.counts?.[lang] || videos.length;
-        summary.textContent = `Thư viện hiện có ${total} video đã kiểm tra metadata/embed; ${LANGS[lang].name} có ${langTotal}. ` +
-          `Đang xem ${levelLabel(level)}: ${videos.length} video. Bấm video để phát nhúng trực tiếp trong Daniel PolyGlot.`;
+        summary.textContent = `Thư viện Nghe hiện có ${total} video đã kiểm tra metadata/embed; ${LANGS[lang].name} có ${langTotal}. ` +
+          `Đang nghe ${levelLabel(level)}: ${videos.length} video. Bấm để phát nhúng trực tiếp trong Daniel PolyGlot — đây là phần Nghe, không có mục Video riêng.`;
         drawContinue();
         draw();
       };
@@ -110,7 +122,7 @@ export function videoLibraryView() {
 
       el.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => {
         lang = b.dataset.lang;
-        S().lang = lang;
+        S().lang = lang; save();
         document.body.dataset.lang = lang;
         level = CURRENT_VIDEO_LEVEL[lang];
         el.querySelectorAll('[data-lang]').forEach(x => x.setAttribute('aria-pressed', x === b));
@@ -120,7 +132,47 @@ export function videoLibraryView() {
       ['#video-search', '#video-topic', '#video-duration', '#video-caption', '#video-speech', '#video-sort']
         .forEach(sel => el.querySelector(sel).addEventListener('input', draw));
 
-      loadVideoManifest().then(m => { manifest = m; drawLevels(); loadLevel(); });
+      const drawPodcast = () => {
+        const L = LESSONS[lang];
+        const lines = [...L.conversation.map(t => t.text), ...L.core.map(c => lang === 'zh' ? c.zh : c[lang]).filter(Boolean)];
+        el.querySelector('#podcast-area').innerHTML = `
+          <p><strong>${esc(L.titleVi)}</strong> · ${lines.length} câu</p>
+          <p><button class="btn small" type="button" id="pod-play">▶ Nghe toàn bộ</button>
+          <button class="btn small ghost" type="button" id="pod-stop">Dừng</button>
+          <label style="display:inline-grid">Tốc độ<select id="pod-rate"><option>0.75</option><option selected>0.92</option><option>1.1</option></select></label></p>
+          ${lines.slice(0, 12).map(t => `<p class="small ${lang === 'zh' ? 'zh' : ''}">${clickable(t, lang)}
+            <button class="btn small ghost" type="button" data-speak="${esc(t)}" data-speak-lang="${lang}">▶</button></p>`).join('')}`;
+        el.querySelector('#pod-play').onclick = () => {
+          if (!('speechSynthesis' in window)) { toast('Trình duyệt không hỗ trợ TTS.'); return; }
+          speechSynthesis.cancel();
+          const rate = Number(el.querySelector('#pod-rate').value);
+          lines.forEach(t => { const u = new SpeechSynthesisUtterance(t);
+            u.lang = LANGS[lang].speech; u.rate = rate; speechSynthesis.speak(u); });
+          addMinutes(lang, 8, 'listening');
+        };
+        el.querySelector('#pod-stop').onclick = () => speechSynthesis?.cancel();
+      };
+      const drawImported = () => {
+        const mine = skillsState().importedVideos;
+        el.querySelector('#imported-videos').innerHTML = mine.length
+          ? `<h3>Video anh đã nhập (${mine.length})</h3><div class="row">${mine.map(v =>
+            `<a class="vcard" href="#/listen/${esc(v.id)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg">
+             <div class="pad"><span class="badge">${esc(LANGS[v.lang]?.name || '')} · Bài nhập</span><h3>${esc(v.title)}</h3></div></a>`).join('')}</div>`
+          : '';
+      };
+      el.querySelector('#imp-video-btn').onclick = () => {
+        const url = el.querySelector('#imp-video-url').value.trim();
+        const m = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/) || url.match(/^([\w-]{11})$/);
+        const status = el.querySelector('#imp-video-status');
+        if (!m) { status.textContent = 'Link chưa đúng dạng YouTube — kiểm tra lại giúp em.'; return; }
+        const id = m[1];
+        if (skillsState().importedVideos.some(v => v.id === id)) { status.textContent = 'Video này đã có trong danh sách nhập.'; return; }
+        skillsState().importedVideos.unshift({ id, lang, title: el.querySelector('#imp-video-title').value.trim() || `Bài nghe nhập ${id}`, at: new Date().toISOString() });
+        saveSkills(); drawImported();
+        status.innerHTML = `Đã thêm. <a href="#/listen/${esc(id)}">Nghe ngay</a>`;
+      };
+      loadVideoManifest().then(m => { manifest = m; drawLevels(); loadLevel(); drawPodcast(); drawImported(); });
+      el.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { drawPodcast(); }));
     }
   };
 }
@@ -139,13 +191,17 @@ function loadYtApi() {
   return ytApiPromise;
 }
 
-export function videoPlayerView(id) {
+export function listenPlayerView(id) {
   return {
-    html: `<div id="player-root"><p class="muted">Đang tải video…</p></div>`,
+    html: `<div id="player-root"><p class="muted">Đang tải bài nghe…</p></div>`,
     bind(el, ctx) {
-      loadVideoById(id).then(async v => {
+      loadVideoById(id).then(async found => {
+        const imported = skillsState().importedVideos.find(x => x.id === id);
+        const v = found || (imported ? { id, title: imported.title, lang: imported.lang, level: 'Bài nhập',
+          topic: 'Video anh nhập', channel: 'YouTube (bài nhập)', durationSec: null, captionLanguages: [],
+          embedStatus: 'chưa kiểm chứng (bài nhập)', companion: [], cues: [] } : null);
         const root = el.querySelector('#player-root');
-        if (!v) { root.innerHTML = '<div class="notice err">Không tìm thấy video này trong thư viện. <a href="#/video">Về thư viện</a></div>'; return; }
+        if (!v) { root.innerHTML = '<div class="notice err">Không tìm thấy video nghe này trong thư viện. <a href="#/listen">Về thư viện Nghe</a></div>'; return; }
         document.body.dataset.lang = v.lang;
         const saved = videoProgress(v.id);
         root.innerHTML = `
@@ -187,11 +243,25 @@ export function videoPlayerView(id) {
               <button class="btn small ghost" type="button" data-speak="${esc(s)}" data-speak-lang="${v.lang}">▶</button>
               <button class="btn small ghost" type="button" data-save-sentence="${esc(s)}">+ SRS</button></p>`).join('')
               : '<p class="muted">Video này chưa có câu luyện biên soạn riêng; dùng đào câu thủ công ở cột bên.</p>'}
-            <button class="btn small" type="button" id="mark-watched">Đánh dấu đã xem</button>
-            <button class="btn small ghost" type="button" id="ask-winner">Hỏi Winner về video này</button>
+            <button class="btn small" type="button" id="mark-watched">Đánh dấu đã nghe xong</button>
+            <button class="btn small ghost" type="button" id="ask-winner">Hỏi Winner về bài nghe này</button>
           </section>
         </div>
-        <p><a href="#/video">← Thư viện video</a> · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Mở trên YouTube nếu nhúng bị chặn</a></p>`;
+        <section class="card"><h2>Nghe chép · Đục lỗ · Shadowing</h2>
+          <p class="muted small">Câu luyện lấy từ câu biên soạn kèm bài${(v.companion || []).length ? "" : " — video này chưa có, anh gõ câu mục tiêu ở ô dưới"}.
+          Nghe chép: phát video/câu mẫu rồi gõ lại. Đục lỗ: điền từ bị ẩn.</p>
+          <label>Câu mục tiêu<input id="dict-target" value="${esc((v.companion || [])[0] || "")}"></label>
+          <p><button class="btn small ghost" type="button" id="dict-play">▶ Nghe câu mẫu (TTS)</button>
+          <button class="btn small ghost" type="button" id="cloze-make">Tạo bài đục lỗ</button></p>
+          <div id="cloze-area"></div>
+          <label>Nghe chép — gõ lại câu anh nghe được<textarea id="dict-input"></textarea></label>
+          <button class="btn small" type="button" id="dict-check">Kiểm tra nghe chép</button>
+          <p class="small" id="dict-fb" role="status"></p>
+          <h3>Shadowing câu mục tiêu</h3>
+          <div id="shadow-rec">${recorderHtml("shadow-rec", (v.companion || [])[0] || "")}</div>
+          <p><button class="btn small ghost" type="button" id="podcast-mode" aria-pressed="false">Chế độ podcast (ẩn hình, chỉ nghe)</button></p>
+        </section>
+        <p><a href="#/listen">← Thư viện Nghe</a> · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Mở trên YouTube nếu nhúng bị chặn</a></p>`;
 
         const status = root.querySelector('#player-status');
         let player = null, A = null, B = null, looping = false, timer = null, progressTimer = null;
@@ -292,6 +362,40 @@ export function videoPlayerView(id) {
         });
         root.querySelector('#ask-winner').onclick = () => ctx.openWinner(
           `Em là Winner. Anh đang xem video ${LANGS[v.lang].name} cấp ${levelLabel(v.level)} chủ đề “${v.topic || ''}”, tiêu đề “${v.title}”. Hãy đặt 5 câu hỏi hiểu, gợi ý shadowing và roleplay ngắn theo chủ đề này. Không bịa transcript của video.`);
+        const dictTarget = () => root.querySelector('#dict-target').value.trim();
+        root.querySelector('#dict-play').onclick = () => dictTarget() ? speak(dictTarget(), v.lang) : toast('Gõ câu mục tiêu trước đã anh.');
+        root.querySelector('#dict-check').onclick = () => {
+          const target = dictTarget(), mine = root.querySelector('#dict-input').value.trim();
+          if (!target || !mine) { root.querySelector('#dict-fb').textContent = 'Cần cả câu mục tiêu và bài nghe chép.'; return; }
+          const score = transcriptScore(target, mine);
+          root.querySelector('#dict-fb').innerHTML = `Trùng từ <strong>${score}%</strong>. Câu gốc: <span class="${v.lang === "zh" ? "zh" : ""}">${esc(target)}</span>`;
+          addMinutes(v.lang, 3, 'listening');
+        };
+        root.querySelector('#cloze-make').onclick = () => {
+          const target = dictTarget();
+          if (!target) { toast('Gõ câu mục tiêu trước đã anh.'); return; }
+          const words = target.split(/\s+/);
+          const blanks = words.map((w, i) => i % 3 === 2 && w.replace(/[^\p{L}\p{N}]/gu, '').length > 2 ? i : -1).filter(i => i >= 0);
+          root.querySelector('#cloze-area').innerHTML = `<p class="${v.lang === "zh" ? "zh" : ""}">${words.map((w, i) => blanks.includes(i) ? `<input data-cloze="${i}" style="width:7em;display:inline-block" autocomplete="off" aria-label="Điền từ ${i + 1}">` : esc(w)).join(" ")}</p>
+            <button class="btn small" type="button" id="cloze-check">Kiểm tra đục lỗ</button> <span class="small" id="cloze-fb"></span>`;
+          root.querySelector('#cloze-check').onclick = () => {
+            let right = 0;
+            blanks.forEach(i => { const inp = root.querySelector(`[data-cloze="${i}"]`);
+              const ok = inp.value.trim().toLowerCase() === words[i].replace(/[^\p{L}\p{N}'-]/gu, '').toLowerCase();
+              inp.style.borderColor = ok ? '#7fc97f' : '#e08a84'; if (ok) right++; });
+            root.querySelector('#cloze-fb').textContent = `Đúng ${right}/${blanks.length} chỗ trống.`;
+            addMinutes(v.lang, 3, 'listening');
+          };
+        };
+        bindRecorder(root, 'shadow-rec', { lang: v.lang, target: () => dictTarget(),
+          onResult: r => { skillsState().pronunciation.push({ lang: v.lang, ...r, at: new Date().toISOString() }); saveSkills(); addMinutes(v.lang, 3, 'speaking'); } });
+        root.querySelector('#podcast-mode').onclick = e => {
+          const wrap = root.querySelector('.player-wrap');
+          const on = wrap.style.display !== 'none';
+          wrap.style.display = on ? 'none' : '';
+          e.currentTarget.setAttribute('aria-pressed', on);
+          e.currentTarget.textContent = on ? 'Hiện hình lại' : 'Chế độ podcast (ẩn hình, chỉ nghe)';
+        };
         root.querySelector('#mark-watched').onclick = () => {
           const mins = v.durationSec ? Math.max(1, Math.round(v.durationSec / 60)) : 10;
           addMinutes(v.lang, mins, 'listening');
@@ -303,3 +407,7 @@ export function videoPlayerView(id) {
     }
   };
 }
+
+// Back-compat aliases (old imports / deep links).
+export const videoLibraryView = listenLibraryView;
+export const videoPlayerView = listenPlayerView;
