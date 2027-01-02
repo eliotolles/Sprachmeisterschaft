@@ -85,14 +85,30 @@ export default {
     // duyệt luôn nhận HTML mới trỏ tới bundle mới.
     let response = await env.ASSETS.fetch(request);
     let isSpaFallback = false;
+    const isDanielPolyGlot = url.pathname === '/daniel-polyglot/' || url.pathname.startsWith('/daniel-polyglot/');
     if (response.status === 404 && !url.pathname.startsWith('/api/')) {
-      response = await env.ASSETS.fetch(new URL('/index.html', request.url));
-      isSpaFallback = true;
+      if (isDanielPolyGlot) {
+        // Extensionless Daniel routes get its own shell; missing files stay 404
+        // instead of silently serving the Sprachmeisterschaft SPA.
+        if (!/\.[a-z0-9]+$/i.test(url.pathname)) {
+          response = await env.ASSETS.fetch(new URL('/daniel-polyglot/index.html', request.url));
+          isSpaFallback = true;
+        }
+      } else {
+        response = await env.ASSETS.fetch(new URL('/index.html', request.url));
+        isSpaFallback = true;
+      }
     }
     if (request.method === 'GET' && !url.pathname.startsWith('/api/')) {
       const headers = new Headers(response.headers);
       if (url.pathname.startsWith('/assets/')) {
         headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+      } else if (isDanielPolyGlot && /\/(?:index\.html|sw\.js)$/.test(url.pathname)) {
+        headers.set('Cache-Control', 'no-store');
+      } else if (isDanielPolyGlot && /\.(?:html|js|css|json|webmanifest)$/.test(url.pathname)) {
+        headers.set('Cache-Control', 'no-cache, must-revalidate');
+      } else if (isDanielPolyGlot && url.pathname.endsWith('/')) {
+        headers.set('Cache-Control', 'no-store');
       } else if (isSpaFallback || url.pathname === '/' || url.pathname === '/index.html') {
         headers.set('Cache-Control', 'no-cache');
       }

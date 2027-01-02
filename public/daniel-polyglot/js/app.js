@@ -218,6 +218,16 @@ api.me().then(async user => {
   if(user && (!location.hash || location.hash==='#/' || location.hash==='#/auth')) location.hash='#/choose';
 });
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW chưa đăng ký được:', err.message));
+  let swReloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    const key = 'daniel-polyglot-sw-reloaded-20270103-ui2';
+    if (swReloading || sessionStorage.getItem(key)) return;
+    swReloading = true;
+    sessionStorage.setItem(key, '1');
+    location.reload();
+  });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+    .then(reg => reg.update())
+    .catch(err => console.warn('SW chưa đăng ký được:', err.message));
 }
 render();
