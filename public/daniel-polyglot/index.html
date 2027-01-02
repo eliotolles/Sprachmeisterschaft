@@ -17,33 +17,36 @@
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
 <div class="shell">
   <aside class="rail" aria-label="Điều hướng chính">
-    <a class="logo" href="#/"><span class="d" aria-hidden="true">D</span>
-      <span><b>Daniel PolyGlot</b><small>Language Academy</small></span></a>
-    <a class="nav" data-nav="home" href="#/">⌂ Hôm nay</a>
-    <a class="nav" data-nav="learn" href="#/learn">✦ Học</a>
-    <a class="nav" data-nav="listen" href="#/listen">▶ Nghe</a>
-    <a class="nav" data-nav="read" href="#/read">▤ Đọc</a>
-    <a class="nav" data-nav="skills" href="#/skills">◔ Luyện tập</a>
-    <a class="nav" data-nav="progress" href="#/progress">◔ Tiến độ</a>
-    <a class="nav" data-nav="data" href="#/data">⛁ Trung tâm dữ liệu</a>
-    <a class="nav" data-nav="admin" href="#/admin">⚙ Quản trị</a>
-    <a class="nav" data-nav="auth" href="#/auth">◉ Tài khoản</a>
-    <button class="nav" type="button" data-open-winner>✧ Winner AI</button>
+    <button class="rail-lang" type="button" data-open-language-picker aria-label="Mở trang chọn ngôn ngữ"><span aria-hidden="true">文A</span></button>
+    <div class="rail-langs" aria-label="Ngôn ngữ hiện tại">
+      <button type="button" data-rail-lang="en">EN</button>
+      <button type="button" data-rail-lang="zh">中</button>
+      <button type="button" data-rail-lang="de">DE</button>
+    </div>
+    <a class="nav" data-nav="home" href="#/"><span class="ic">⌂</span>Hôm nay</a>
+    <a class="nav" data-nav="learn" href="#/learn"><span class="ic">▦</span>Lộ trình</a>
+    <a class="nav" data-nav="vocab" href="#/vocab"><span class="ic">≋</span>Từ vựng</a>
+    <a class="nav" data-nav="listen" href="#/listen"><span class="ic">▶</span>Nghe</a>
+    <a class="nav" data-nav="read" href="#/read"><span class="ic">▤</span>Đọc</a>
+    <a class="nav" data-nav="review" href="#/review"><span class="ic">↻</span>Ôn tập</a>
+    <a class="nav" data-nav="speak" href="#/speak"><span class="ic">◉</span>Nói</a>
+    <a class="nav" data-nav="write" href="#/write"><span class="ic">✎</span>Viết</a>
+    <a class="nav" data-nav="exam" href="#/exam"><span class="ic">▣</span>Thi thử</a>
+    <button class="nav" type="button" data-open-winner><span class="ic">✧</span>Winner</button>
+    <div class="rail-sep"></div>
+    <a class="nav" data-nav="progress" href="#/progress"><span class="ic">⌁</span>Tiến độ</a>
+    <a class="nav" data-nav="data" href="#/data"><span class="ic">▥</span>Thư viện</a>
+    <a class="nav" data-nav="admin" href="#/admin"><span class="ic">♜</span>Quản trị</a>
+    <a class="nav" data-nav="auth" href="#/settings"><span class="ic">⚙</span>Cài đặt</a>
+    <a class="nav" data-nav="trash" href="#/trash"><span class="ic">⌫</span>Thùng rác</a>
     <div class="sp"></div>
-    <p class="small muted" id="auth-chip" role="status">Đang kiểm tra đăng nhập…</p>
-    <button class="nav" type="button" id="theme-btn">◐ Sáng / Tối</button>
-    <button class="nav" type="button" id="font-btn">A+ Cỡ chữ</button>
+    <p class="small muted sr-status" id="auth-chip" role="status">Đang kiểm tra đăng nhập…</p>
+    <button class="nav" type="button" id="theme-btn"><span class="ic">◐</span>Sáng/Tối</button>
+    <button class="nav" type="button" id="font-btn"><span class="ic">A+</span>Cỡ chữ</button>
+    <button class="nav" type="button" id="logout-btn" hidden><span class="ic">↪</span>Đăng xuất</button>
   </aside>
   <main id="main" tabindex="-1"></main>
-  <div class="lang-switch">
-    <button class="lang-btn" type="button" id="lang-btn" aria-haspopup="menu" aria-expanded="false"
-      aria-label="Chọn ngôn ngữ học"><span id="lang-btn-label">Deutsch</span><span aria-hidden="true">▾</span></button>
-    <div class="lang-menu" id="lang-menu" role="menu" aria-label="Ngôn ngữ" hidden>
-      <button type="button" role="menuitemradio" data-lang-pick="en">English</button>
-      <button type="button" role="menuitemradio" data-lang-pick="zh"><span class="zh">中文</span></button>
-      <button type="button" role="menuitemradio" data-lang-pick="de">Deutsch</button>
-    </div>
-  </div>
+  <button class="lang-btn" type="button" id="lang-btn" aria-label="Mở trang chọn ngôn ngữ"><span id="lang-btn-label">Deutsch</span><span aria-hidden="true">▾</span></button>
 </div>
 <nav class="bottomnav" aria-label="Điều hướng di động">
   <a data-nav="home" href="#/"><span class="ic" aria-hidden="true">⌂</span>Hôm nay</a>

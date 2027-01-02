@@ -1,7 +1,7 @@
 import { S, esc, save, srsAdd, toast } from './store.js';
 import { LANGS, LESSONS, buildDictionary, lookup, speak } from './lessons.js';
 import { api, currentUser } from './api.js';
-import { homeView, programView, progressView } from './views/home.js';
+import { homeView, languagePickerView, programView, progressView } from './views/home.js';
 import { lessonView } from './views/lesson.js';
 import { listenLibraryView, listenPlayerView } from './views/video.js';
 import { learnView, topicView } from './views/learn.js';
@@ -25,42 +25,28 @@ function applyPrefs() {
   document.querySelectorAll('[data-nav="read"]').forEach(a => a.href = '#/read/' + S().lang);
   updateLangBtn();
 }
-// Compact language switcher (top corner): shows current language, menu picks
-// English/中文/Deutsch, jumps straight to that language's learning page and
-// remembers the choice (store.lang, persisted + synced as settings).
+// Language button always opens the full language-picker page (Base44 image 1),
+// never a small menu. Rail EN/中/DE jumps straight to that dashboard.
 function updateLangBtn() {
   const label = document.getElementById('lang-btn-label');
   if (label) label.textContent = LANGS[S().lang]?.native || S().lang;
-  document.querySelectorAll('[data-lang-pick]').forEach(b =>
-    b.setAttribute('aria-checked', b.dataset.langPick === S().lang));
+  document.querySelectorAll('[data-rail-lang]').forEach(b =>
+    b.setAttribute('aria-current', b.dataset.railLang === S().lang ? 'true' : 'false'));
 }
-function closeLangMenu() {
-  const menu = document.getElementById('lang-menu');
-  if (menu) menu.hidden = true;
-  document.getElementById('lang-btn')?.setAttribute('aria-expanded', 'false');
-}
-document.getElementById('lang-btn')?.addEventListener('click', e => {
-  e.stopPropagation();
-  const menu = document.getElementById('lang-menu');
-  const open = menu.hidden;
-  menu.hidden = !open;
-  e.currentTarget.setAttribute('aria-expanded', open);
-  if (open) menu.querySelector(`[data-lang-pick="${S().lang}"]`)?.focus();
-});
-document.querySelectorAll('[data-lang-pick]').forEach(b => b.addEventListener('click', () => {
-  S().lang = b.dataset.langPick;
-  save();
-  closeLangMenu();
-  const target = '#/learn/' + S().lang;
-  if (location.hash === target) render(); else location.hash = target;
+function openLanguagePicker(){ if(location.hash==='#/choose') render(); else location.hash='#/choose'; }
+document.getElementById('lang-btn')?.addEventListener('click', openLanguagePicker);
+document.querySelectorAll('[data-open-language-picker]').forEach(b=>b.addEventListener('click',openLanguagePicker));
+document.querySelectorAll('[data-rail-lang]').forEach(b=>b.addEventListener('click',()=>{
+  S().lang=b.dataset.railLang; save(); location.hash='#/dashboard/'+S().lang;
 }));
-document.addEventListener('click', e => { if (!e.target.closest('.lang-switch')) closeLangMenu(); });
 window.addEventListener('daniel-polyglot-state', updateLangBtn);
 function route() {
   const h = location.hash.replace(/^#\/?/, '');
   const parts = h.split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
   const [a, b, c] = parts;
-  if (!a) return { view: homeView(), nav: 'home' };
+  if (!a || a==='choose' || a==='languages') return { view: languagePickerView(), nav: 'choose' };
+  if (a==='dashboard') { if(LANGS[b]){S().lang=b;save();} return {view:homeView(),nav:'home'}; }
+  if (a==='home' || a==='today') return {view:homeView(),nav:'home'};
   // Học / lộ trình (curriculum). #/learn, #/hoc, #/learn/{lang}; legacy #/{lang} = program page.
   if (a === 'learn' || a === 'hoc') {
     if (LANGS[b]) { S().lang = b; save(); }
@@ -85,14 +71,18 @@ function route() {
   if (a === 'listen' || a === 'nghe') {
     return b ? { view: listenPlayerView(b), nav: 'listen' } : { view: listenLibraryView(), nav: 'listen' };
   }
+  const skillAliases={vocab:'overview',review:'srs','on-tap':'srs',speak:'pronunciation',noi:'pronunciation',write:'writing',viet:'writing',exam:'mock','thi-thu':'mock'};
+  if (skillAliases[a]) return {view:skillsView(skillAliases[a]),nav:a};
   if (a === 'skills' || a === 'luyen-tap') return { view: skillsView(b || 'overview'), nav: 'skills' };
   if (a === 'progress') return { view: progressView(), nav: 'progress' };
-  if (a === 'data') return { view: dataView(), nav: 'data' };
+  if (a === 'data' || a==='library' || a==='trash') return { view: dataView(), nav: a==='trash'?'trash':'data' };
   if (a === 'admin') return { view: adminView(), nav: 'admin' };
-  if (a === 'auth') return { view: authView(), nav: 'auth' };
-  return { view: homeView(), nav: 'home' };
+  if (a === 'auth' || a==='settings') return { view: authView(), nav: 'auth' };
+  return { view: languagePickerView(), nav: 'choose' };
 }
+const scrollByHash=new Map(); let lastHash=location.hash;
 function render() {
+  scrollByHash.set(lastHash, window.scrollY);
   leaveFns.forEach(f => { try { f(); } catch {} }); leaveFns = [];
   speechSynthesis?.cancel();
   const { view, nav } = route();
@@ -101,8 +91,10 @@ function render() {
   view.bind?.(main, ctx);
   document.querySelectorAll('[data-nav]').forEach(a =>
     a.getAttribute('data-nav') === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  main.classList.remove('route-enter'); void main.offsetWidth; main.classList.add('route-enter');
+  document.body.dataset.route=nav;
   main.focus({ preventScroll: true });
-  window.scrollTo(0, 0);
+  window.scrollTo(0, scrollByHash.get(location.hash)||0); lastHash=location.hash;
 }
 window.addEventListener('hashchange', render);
 
@@ -130,7 +122,7 @@ function openWinner(prefill) {
 function closeWinner() { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); }
 document.querySelectorAll('[data-open-winner]').forEach(b => b.onclick = () => openWinner());
 document.getElementById('winner-close').onclick = closeWinner;
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeWinner(); hidePopup(); closeLangMenu(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeWinner(); hidePopup();  } });
 document.getElementById('winner-form').onsubmit = async e => {
   e.preventDefault();
   const input = document.getElementById('winner-input');
@@ -213,12 +205,17 @@ document.addEventListener('mouseup', e => {
   }
 });
 
-// auth status (non-blocking) + service worker (scope = this directory, i.e. /daniel-polyglot/)
+// Auth status: no name/email in learning chrome. After login, show picker.
 initSync(document.getElementById('auth-chip'));
+document.getElementById('logout-btn')?.addEventListener('click', async()=>{
+  try{await api.logout(); toast('Đã đăng xuất.'); location.hash='#/auth'; render();}catch(err){toast(err.message);}
+});
 api.me().then(async user => {
-  const el = document.getElementById('auth-chip');
-  if (el) el.textContent = user ? `${user.name} · ${user.role}` : 'Chưa đăng nhập';
-  if (user && await syncPull()) render();
+  const el=document.getElementById('auth-chip');
+  if(el) el.textContent=user?'Đã đăng nhập':'Chưa đăng nhập';
+  const logout=document.getElementById('logout-btn'); if(logout) logout.hidden=!user;
+  if(user && await syncPull()) render();
+  if(user && (!location.hash || location.hash==='#/' || location.hash==='#/auth')) location.hash='#/choose';
 });
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW chưa đăng ký được:', err.message));
