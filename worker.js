@@ -3,6 +3,7 @@ import { handleParticipleLookup } from './src/lib/participle-dictionary.js';
 import { listStagedElioVocabulary } from './src/lib/turso-content-api.js';
 import { handleElioCore } from './src/core/elio/gateway.js';
 import { runAIHealthCheck } from './src/core/elio/ai.js';
+import { danielPolyglotRedirect, handleDanielPolyglotApi } from './src/core/elio/daniel-polyglot.js';
 // ====================================================================
 // SPRACHMEISTERSCHAFT — CLOUDFLARE WORKER EDGE RUNTIME
 // Edge API Gateway for Secure Dynamic AI Model Discovery & Assets Serving
@@ -17,6 +18,10 @@ export default {
 
     // Isolated migration API; disabled until explicit preview configuration.
     // It never serves or modifies the presentation assets.
+    const danielApi = handleDanielPolyglotApi(request, env);
+    if (danielApi) return danielApi;
+    const danielRedirect = danielPolyglotRedirect(request);
+    if (danielRedirect) return danielRedirect;
     if (url.pathname.startsWith('/api/core/')) return handleElioCore(request, env);
 
     // 0. CORS Preflight

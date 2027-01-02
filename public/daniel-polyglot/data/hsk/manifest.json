@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "source": "Elio supplied New HSK PDFs 2027-01-02",
+  "total_unique": 10898,
+  "levels": {
+    "1": {
+      "count": 300,
+      "file": "hsk-1.json",
+      "bytes": 46413
+    },
+    "2": {
+      "count": 197,
+      "file": "hsk-2.json",
+      "bytes": 30925
+    },
+    "3": {
+      "count": 493,
+      "file": "hsk-3.json",
+      "bytes": 81900
+    },
+    "4": {
+      "count": 990,
+      "file": "hsk-4.json",
+      "bytes": 167250
+    },
+    "5": {
+      "count": 1579,
+      "file": "hsk-5.json",
+      "bytes": 271045
+    },
+    "6": {
+      "count": 1777,
+      "file": "hsk-6.json",
+      "bytes": 308471
+    },
+    "7-9": {
+      "count": 5562,
+      "file": "hsk-7_9.json",
+      "bytes": 1007850
+    }
+  }
+}
