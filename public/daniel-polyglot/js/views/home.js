@@ -1,6 +1,7 @@
 import { S, esc, srsDue } from '../store.js';
 import { LANGS, LESSONS, VIDEO_LEVELS, CURRENT_VIDEO_LEVEL, levelLabel, loadVideoManifest, loadVideos, loadCurriculumManifest, loadCurriculumLevel, loadReadingLibrary, fmtTime } from '../lessons.js';
 import { placementSuggestion, skillsState, streakDays } from './skills.js';
+import { currentUser } from '../api.js';
 
 const ROADMAP = {
   en: ['A1 Foundation', 'A2 Everyday', 'B1 Work & Travel', 'B2 IELTS 6.5', 'C1 IELTS 7.0+', 'C2 Mastery'],
@@ -15,100 +16,96 @@ export function videoCard(v) {
     ${v.durationSec ? `<span class="badge">${fmtTime(v.durationSec)}</span>` : ''}
     <h3>${esc(v.title)}</h3><p class="muted small">${esc(v.topic || '')}${v.channel ? ` · ${esc(v.channel)}` : ''}</p></div></a>`;
 }
-// Dashboard: ONLY the selected language (switch via the compact top-corner
-// language button). No three-language cards; the 3-language progress centre
-// lives on its own Tiến độ page.
+const LANG_META = {
+  en:{vi:'TIẾNG ANH',native:'English',desc:'Giao tiếp công việc và đời sống',goal:'C2'},
+  zh:{vi:'TIẾNG TRUNG',native:'中文',desc:'Từ vựng HSK 3.0 · 10.898 từ',goal:'HSK7'},
+  de:{vi:'TIẾNG ĐỨC',native:'Deutsch',desc:'Học từ nền giao tiếp tới C2',goal:'C2'},
+};
+export function languagePickerView() {
+  const st=S();
+  const cards=Object.entries(LANG_META).map(([code,m])=>{
+    const level=levelLabel(placementSuggestion(code));
+    return `<a class="picker-card" data-l="${code}" href="#/dashboard/${code}" aria-label="Học ${esc(m.native)}">
+      <div class="picker-card-top"><span class="eyebrow">${m.vi}</span><span class="level-pill">${esc(level)}</span></div>
+      <div class="picker-native ${code==='zh'?'zh':''}">${m.native}</div>
+      <p>${m.desc}</p>
+      <div class="picker-stats"><div><span>◎ MỤC TIÊU</span><strong>${m.goal}</strong></div>
+      <div><span>♨ CHUỖI NGÀY</span><strong>${streakDays()} ngày</strong></div></div>
+      <span class="picker-continue">Học tiếp →</span></a>`;
+  }).join('');
+  return {html:`<section class="picker-page">
+    <div class="picker-pill">✦ BA NGÔN NGỮ · MỘT LỘ TRÌNH</div>
+    <h1>Daniel PolyGlot</h1>
+    <p class="picker-sub">Thụ đắc ngôn ngữ theo lộ trình tích hợp: 70% input hiểu<br>được, 20% kể lại và nói viết, 10% ngữ pháp tường minh.</p>
+    <div class="picker-grid">${cards}</div>
+    <nav class="picker-links" aria-label="Liên kết nhanh">
+      <a href="#/progress">Trung tâm tiến độ</a><a href="#/data">Thư viện &amp; nhập liệu</a>
+      <a href="#/admin">Quản trị</a><a href="#/settings">Cài đặt</a>
+      ${currentUser?'':'<a href="#/auth">Đăng nhập</a>'}
+    </nav></section>`};
+}
+// Dashboard: ONLY selected language, modelled on Base44 screenshot 2.
 export function homeView() {
-  const lang = LANGS[S().lang] ? S().lang : 'de';
-  const l = LANGS[lang], L = LESSONS[lang], st = S(), p = st.progress[lang];
-  const due = srsDue(lang).length;
-  const errors = st.errors.filter(e => e.lang === lang).length;
-  const level = placementSuggestion(lang);
-  const skillNames = { listening: 'Nghe', speaking: 'Nói', reading: 'Đọc', writing: 'Viết', vocab: 'Từ vựng', grammar: 'Ngữ pháp' };
-  const skills = Object.entries(skillNames).map(([k, name]) => `
-    <div><div style="display:flex;justify-content:space-between"><span>${name}</span><span class="muted">${p.skills[k]}%</span></div>
-    <div class="progressbar" role="progressbar" aria-valuenow="${p.skills[k]}" aria-valuemin="0" aria-valuemax="100" aria-label="${name} ${esc(l.name)}"><i style="width:${p.skills[k]}%"></i></div></div>`).join('');
-  const continueWatching = Object.entries(st.videoProgress || {})
-    .filter(([, v]) => v.lang === lang && v.seconds > 10 && !v.completed)
-    .sort((a, b) => String(b[1].lastAt).localeCompare(String(a[1].lastAt)))[0];
-  return { html: `
-    <section class="hero dash-hero"><div class="eyebrow">Hôm nay · ${esc(l.native)} · cấp ${esc(levelLabel(level))}</div>
-      <h1 class="${lang === 'zh' ? 'zh' : ''}">Học ${esc(l.native)} hôm nay</h1>
-      <p>${esc(l.tag)}. Mục tiêu: ${esc(st.goals[lang] || '')} · ${skillsState().split[lang]} phút/ngày theo chia phút hiện tại.
-      Đổi ngôn ngữ bằng nút <strong>${esc(l.native)} ▾</strong> ở góc trên.</p>
-      <div class="chiprow">
-        <a class="chip" href="#/learn/${lang}" style="text-decoration:none">✦ Học / lộ trình</a>
-        <a class="chip" href="#/listen" style="text-decoration:none">▶ Nghe bằng video</a>
-        <a class="chip" href="#/read/${lang}" style="text-decoration:none">▤ Đọc</a>
-        <a class="chip" href="#/skills/srs" style="text-decoration:none">Ôn tập (${due} thẻ)</a>
-        <a class="chip" href="#/progress" style="text-decoration:none">Tiến độ 3 tiếng</a>
-      </div></section>
-
-    <h2>Nhiệm vụ hôm nay</h2>
-    <div class="grid2">
-      <section class="card" style="margin:0"><span class="badge">Bài tích hợp · ${esc(L.level)}</span>
-        <h3 class="${lang === 'zh' ? 'zh' : ''}">${esc(L.title)}</h3>
-        <p class="muted small">${esc(L.titleVi)} · ~${L.minutes} phút · từ vựng, câu lõi song song, nghe, đọc, nói, viết</p>
-        <a class="btn small" href="#/lesson/${lang}">Học bài hôm nay</a></section>
-      <section class="card" style="margin:0"><span class="badge">Học tiếp · ${esc(levelLabel(level))}</span>
-        <div id="dash-continue"><p class="muted small">Đang tìm chủ đề tiếp theo trong lộ trình…</p></div></section>
-      <section class="card" style="margin:0"><span class="badge">Ôn tập</span>
-        <h3>${due} thẻ SRS đến hạn</h3>
-        <p class="muted small">${errors} lỗi ${esc(l.name)} trong sổ lỗi · chuỗi ${streakDays()} ngày</p>
-        <a class="btn small" href="#/skills/srs">Ôn ngay</a>
-        <a class="btn small ghost" href="#/skills/challenges">Thử thách hôm nay</a></section>
-      <section class="card" style="margin:0"><span class="badge">Đọc</span>
-        <div id="dash-reading"><p class="muted small">Đang tải bài đọc ${esc(l.name)}…</p></div></section>
-    </div>
-
-    <h2>Nghe bằng video <span class="muted small">(${esc(l.name)} · ${esc(levelLabel(level))} — phát nhúng trong app)</span></h2>
-    ${continueWatching ? `<p class="small">Nghe tiếp: <a href="#/listen/${esc(continueWatching[0])}">${esc(continueWatching[1].title || continueWatching[0])}</a>
-      · đã nghe tới ${fmtTime(continueWatching[1].seconds)}</p>` : ''}
-    <div class="row" id="home-videos"><p class="muted">Đang tải thư viện nghe…</p></div>
-    <div class="notice" id="library-note">Đang kiểm tra thư viện nghe ${esc(l.name)}…</div>
-
-    <section class="card"><h2>Tiến độ ${esc(l.native)}</h2>
-      <p class="muted small">${p.minutes} phút đã học · ${p.exp} EXP · ${p.days.length} ngày có học · bài đã xong: ${p.lessonsDone.length}
-      · SRS đến hạn ${due}/${Object.values(st.srs).filter(c => c.lang === lang).length} thẻ.
-      Trung tâm tiến độ cả ba tiếng ở <a href="#/progress">trang Tiến độ</a>.</p>
-      <div class="grid2">${skills}</div></section>`,
-    bind(el) {
-      // Continue: first unfinished curriculum topic at the suggested level.
-      loadCurriculumManifest(lang).then(async manifest => {
-        const box = el.querySelector('#dash-continue'); if (!box) return;
-        if (!manifest.ok) {
-          box.innerHTML = `<h3>Lộ trình ${esc(l.native)}</h3>
-            <p class="muted small">Curriculum chưa có trên máy chủ — học bài starter và nghe/đọc theo cấp trong lúc chờ dataset.</p>
-            <a class="btn small" href="#/learn/${lang}">Mở trang Học</a>`;
-          return;
-        }
-        const topics = await loadCurriculumLevel(lang, level, manifest);
-        const next = topics.find(t => !p.lessonsDone.includes(t.id)) || topics[0];
-        box.innerHTML = next ? `<h3 class="${lang === 'zh' ? 'zh' : ''}">${esc(next.title)}</h3>
-          <p class="muted small">${esc(next.titleVi || '')} · ${next.vocab.length} từ/cụm · ${next.core.length} câu lõi · ~${next.minutes} phút</p>
-          <a class="btn small" href="#/topic/${lang}/${encodeURIComponent(next.id)}">Học tiếp chủ đề này</a>
-          <a class="btn small ghost" href="#/learn/${lang}">Toàn bộ lộ trình</a>`
-          : `<p class="muted small">Cấp ${esc(levelLabel(level))} chưa có chủ đề trong dataset.</p>
-             <a class="btn small" href="#/learn/${lang}">Mở trang Học</a>`;
-      });
-      loadReadingLibrary(lang).then(({ items }) => {
-        const box = el.querySelector('#dash-reading'); if (!box) return;
-        const item = items.find(i => i.level === level) || items[0];
-        box.innerHTML = item ? `<h3 class="${lang === 'zh' ? 'zh' : ''}">${esc(item.title)}</h3>
-          <p class="muted small">${esc(levelLabel(item.level))} · ${item.paragraphs.length} đoạn · bấm từ để tra, nghe TTS từng câu</p>
-          <a class="btn small" href="#/read/${lang}/${encodeURIComponent(item.id)}">Đọc bài này</a>
-          <a class="btn small ghost" href="#/read/${lang}">Thư viện đọc</a>`
-          : `<p class="muted small">Chưa có bài đọc ${esc(l.name)} trong dataset.</p>
-             <a class="btn small" href="#/read/${lang}">Mở trang Đọc</a>`;
-      });
-      Promise.all([loadVideoManifest(), loadVideos(lang, level)]).then(([manifest, vs]) => {
-        const n = el.querySelector('#home-videos');
-        if (n) n.innerHTML = vs.slice(0, 8).map(videoCard).join('') || '<p class="muted">Chưa có video nghe ở cấp này.</p>';
-        const note = el.querySelector('#library-note');
-        if (note) note.innerHTML = `<strong>Thư viện Nghe ${esc(l.name)}:</strong> ${manifest.counts?.[lang] ?? vs.length} video phân cấp đã kiểm tra metadata/embed
-          (toàn thư viện ${manifest.total || 0} video ba tiếng). <a href="#/listen">Mở thư viện Nghe</a>.`;
-      });
-    } };
+  const lang=LANGS[S().lang]?S().lang:'de', l=LANGS[lang], L=LESSONS[lang], st=S(), p=st.progress[lang];
+  const due=srsDue(lang).length, totalCards=Object.values(st.srs).filter(c=>c.lang===lang).length;
+  const level=placementSuggestion(lang), meta=LANG_META[lang];
+  const dayNo=Math.max(1,p.lessonsDone.length+1);
+  return {html:`<section class="dash-head">
+      <div><div class="eyebrow">${meta.vi}</div>
+      <h1 class="${lang==='zh'?'zh':''}">${meta.native} <span class="dash-level">· ${esc(levelLabel(level))}</span></h1>
+      <p>${meta.desc}</p></div>
+      <div class="dash-pills"><span class="pill">♨ ${streakDays()} ngày</span><span class="pill">◎ ${meta.goal}</span></div>
+    </section>
+    <section class="mission-card">
+      <div class="mission-main"><div class="eyebrow">NHIỆM VỤ HÔM NAY</div>
+        <h2 id="dash-mission-title">Ngày ${dayNo} · ${esc(L.titleVi)}</h2>
+        <p id="dash-mission-desc">${L.vocab.length} từ mới, câu lõi, hội thoại và luyện tập cùng chủ đề.</p>
+        <div class="mission-actions">
+          <a class="btn" id="dash-continue-link" href="#/lesson/${lang}">Học tiếp →</a>
+          <a class="btn ghost" href="#/review">◈ Ôn SRS (${due})</a>
+          <button class="btn ghost" type="button" data-open-winner>✧ Hỏi Winner</button>
+        </div></div>
+      <aside class="mission-progress">
+        <div class="mission-progress-top"><span>Tiến độ ${esc(levelLabel(level))}</span><span>${p.lessonsDone.length} bài đã xong</span></div>
+        <div class="progressbar thin"><i style="width:${Math.min(100,p.lessonsDone.length*5)}%"></i></div>
+        <p>Cấp hiện tại ${esc(levelLabel(level))} · hôm nay đã học ${p.minutes} phút</p>
+        <div class="mission-stats"><div><span>SRS ĐẾN HẠN</span><strong>${due}</strong></div>
+        <div><span>TỔNG THẺ</span><strong>${totalCards}</strong></div></div>
+      </aside>
+    </section>
+    <section class="dash-section"><div class="section-head"><h2>Nghe gợi ý</h2><a href="#/listen">Xem tất cả</a></div>
+      <div class="row listen-row" id="home-videos"><p class="muted loading-line">Đang tải…</p></div></section>
+    <section class="dash-section"><div class="section-head"><h2>Bài đọc gợi ý</h2><a href="#/read/${lang}">Thư viện đọc</a></div>
+      <div class="reading-grid" id="dash-reading"><p class="muted loading-line">Đang tải…</p></div></section>
+    <section class="shortcut-grid" aria-label="Lối tắt">
+      <a href="#/vocab"><span>＋</span>Từ vựng</a><a href="#/speak"><span>✧</span>Luyện nói</a>
+      <a href="#/write"><span>▤</span>Luyện viết</a><a href="#/exam"><span>▣</span>Thi thử</a>
+    </section>`,
+    bind(el){
+      el.querySelector('[data-open-winner]')?.addEventListener('click',()=>document.querySelector('[data-open-winner]')?.click());
+      loadCurriculumManifest(lang).then(async manifest=>{
+        if(!manifest.ok)return;
+        const topics=await loadCurriculumLevel(lang,level,manifest);
+        const next=topics.find(t=>!p.lessonsDone.includes(t.id))||topics[0]; if(!next)return;
+        const title=el.querySelector('#dash-mission-title'),desc=el.querySelector('#dash-mission-desc'),link=el.querySelector('#dash-continue-link');
+        if(title)title.textContent=`Ngày ${dayNo} · ${next.titleVi||next.title}`;
+        if(desc)desc.textContent=`${next.vocab.length} từ mới, câu lõi, hội thoại và luyện tập cùng chủ đề.`;
+        if(link)link.href=`#/topic/${lang}/${encodeURIComponent(next.id)}`;
+      }).catch(()=>{});
+      loadReadingLibrary(lang).then(({items})=>{
+        const box=el.querySelector('#dash-reading'); if(!box)return;
+        const list=items.filter(i=>i.level===level).slice(0,2); const show=list.length?list:items.slice(0,2);
+        box.innerHTML=show.length?show.map(item=>`<a class="reading-card" href="#/read/${lang}/${encodeURIComponent(item.id)}">
+          <span class="reading-meta">▤ ${esc(levelLabel(item.level))} · ${esc(item.topicTitle||'Bài đọc')}</span>
+          <h3 class="${lang==='zh'?'zh':''}">${esc(item.title)}</h3>
+          <p>${esc((item.paragraphs?.[0]||'').slice(0,150))}${(item.paragraphs?.[0]||'').length>150?'…':''}</p></a>`).join('')
+          :'<p class="muted">Chưa có bài đọc ở cấp này.</p>';
+      }).catch(()=>{});
+      loadVideos(lang,level).then(vs=>{
+        const box=el.querySelector('#home-videos'); if(!box)return;
+        box.innerHTML=vs.slice(0,8).map(videoCard).join('')||'<p class="muted">Chưa có video Nghe ở cấp này.</p>';
+      }).catch(()=>{});
+    }};
 }
 export function programView(lang) {
   const l = LANGS[lang], L = LESSONS[lang], st = S(), p = st.progress[lang];

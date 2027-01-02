@@ -53,9 +53,9 @@ export function lessonView(lang, lessonOverride) {
   const dialogue = L.conversation.map(t => `<div class="turn"><div class="who">${esc(t.who)}</div>
     <div><div class="${lang === 'zh' ? 'zh' : ''}">${clickable(t.text, lang)} ${speakBtn(t.text, lang, '')}</div>
     ${hideVi ? '' : `<div class="muted small">${esc(t.vi)}</div>`}</div></div>`).join('');
-  const grammar = L.grammar.map(g => `<article class="card"><h3>${esc(g.title)}</h3><p>${esc(g.rule)}</p>
+  const grammar = L.grammar.map((g,gi) => `<article class="card grammar-item"><span class="badge">Chờ duyệt</span><h3>${esc(g.title)}</h3><p>${esc(g.rule)}</p><button class="btn small" type="button" data-grammar-open="${gi}">Học tại một nút</button><dialog class="grammar-dialog" data-grammar-dialog="${gi}"><form method="dialog"><button class="btn small ghost dialog-close" aria-label="Đóng">✕</button></form><h3>${esc(g.title)}</h3><p><strong>Chức năng:</strong> ${esc(g.rule)}</p>
     <div style="overflow-x:auto"><table><tbody>${g.table.map(r => `<tr><td class="${lang === 'zh' ? 'zh' : ''}">${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div>
-    <p class="notice"><strong>Lỗi thường gặp:</strong> ${esc(g.pitfall)}</p></article>`).join('');
+    <p><strong>Điều kiện dùng:</strong> Dùng trong ngữ cảnh của bài; đối chiếu tiếng Việt và tránh dịch từng chữ.</p><p class="notice"><strong>Lỗi người Việt thường gặp:</strong> ${esc(g.pitfall)}</p><p><strong>Biến đổi câu:</strong> Thay chủ ngữ/thời gian/địa điểm rồi nói lại.</p><p><strong>Reverse grammar:</strong> Nhìn câu mẫu, tự rút quy tắc trước khi mở giải thích.</p><p><strong>Nhiệm vụ tự do:</strong> Đặt 3 câu thật về công việc của anh bằng cấu trúc này.</p></dialog></article>`).join('');
   const exerciseItems = L.exercises.length ? L.exercises : L.vocab.slice(0, 6).map((v, i, arr) => {
     const others = arr.filter(x => x !== v).slice(0, 3).map(x => x.vi);
     const options = [v.vi, ...others].sort((a, b) => (a.length + i) % 3 - (b.length + i) % 3);
@@ -91,10 +91,10 @@ export function lessonView(lang, lessonOverride) {
       <span class="muted small">${esc(s.vi)} — ${esc(s.task)}</span></p>`).join('')}</div>
   </section>
   <section data-panel="vocab" hidden><p class="muted">Bấm bất kỳ từ nào trong câu ví dụ để tra. ${L.vocab.length} từ/cụm cốt lõi của bài.</p>${L.vocab.length ? `<div class="vocab-grid">${vocab}</div>` : '<div class="notice">Dataset của chủ đề này chưa có từ vựng.</div>'}</section>
-  <section data-panel="core" hidden><p class="muted">${L.core.length} câu lõi song song English – 中文 (+pinyin) – Deutsch – Tiếng Việt.</p>${core || '<div class="notice">Dataset của chủ đề này chưa có câu lõi.</div>'}</section>
-  <section data-panel="talk" hidden><div class="card dialogue">${dialogue || '<p class="muted">Dataset của chủ đề này chưa có hội thoại đầy đủ — dùng roleplay ở tab Nói với Winner.</p>'}</div>
+  <section data-panel="core" hidden><div class="listen-first"><button class="btn small" type="button" data-reveal-text>Mở chữ lượt 2</button><span>Lượt 1 chỉ nghe, đoán nghĩa từ ngữ cảnh.</span></div><div class="blur-text" data-blur-text><p class="muted">${L.core.length} câu lõi song song English – 中文 (+pinyin) – Deutsch – Tiếng Việt.</p>${core || '<div class="notice">Dataset của chủ đề này chưa có câu lõi.</div>'}</div></section>
+  <section data-panel="talk" hidden><div class="listen-first"><button class="btn small" type="button" data-reveal-text>Mở chữ lượt 2</button><span>Lượt 1 chỉ nghe hội thoại.</span></div><div class="blur-text" data-blur-text><div class="card dialogue">${dialogue || '<p class="muted">Dataset của chủ đề này chưa có hội thoại đầy đủ — dùng roleplay ở tab Nói với Winner.</p>'}</div>
     <button class="btn" type="button" id="play-dialogue">▶ Nghe toàn bộ hội thoại</button>
-    <button class="btn ghost" type="button" id="stop-speech">Dừng đọc</button></section>
+    <button class="btn ghost" type="button" id="stop-speech">Dừng đọc</button></div></section>
   <section data-panel="grammar" hidden>${grammar || '<div class="notice">Dataset của chủ đề này chưa có điểm ngữ pháp riêng.</div>'}</section>
   <section data-panel="listen" hidden><div class="card"><h2>Nghe bằng video của chủ đề</h2><p>${esc(L.listening.intro)}</p>
     <div id="lesson-videos"><p class="muted">Đang tải video chủ đề…</p></div>
@@ -133,6 +133,8 @@ export function lessonView(lang, lessonOverride) {
       if (id === 'srs') renderSrs();
     };
     el.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+    el.querySelectorAll('[data-reveal-text]').forEach(b=>b.onclick=()=>{const box=b.closest('section')?.querySelector('[data-blur-text]'); box?.classList.add('revealed'); b.textContent='Đã mở chữ lượt 2';});
+    el.querySelectorAll('[data-grammar-open]').forEach(b=>b.onclick=()=>el.querySelector(`[data-grammar-dialog="${b.dataset.grammarOpen}"]`)?.showModal());
     el.querySelectorAll('[data-goto-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.gotoTab));
     // Nghe tab: topic videos embedded in the lesson (no separate Video area).
     loadTopicVideos(L, 6).then(vs => {

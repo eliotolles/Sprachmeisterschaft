@@ -498,7 +498,7 @@ export function authView() {
   const params = new URLSearchParams(((typeof location !== 'undefined' ? location.hash : '').split('?')[1] || ''));
   const magicToken = params.get('magic'), resetToken = params.get('reset'), verifyToken = params.get('verify');
   const coreError = params.get('coreAuthError');
-  return { html: `<section class="hero"><div class="eyebrow">Tài khoản Daniel PolyGlot</div><h1>Tài khoản &amp; bảo mật</h1>
+  return { html: `<section class="auth-shell"><div class="auth-icon" aria-hidden="true">✦</div><div class="eyebrow">Tài khoản Daniel PolyGlot</div><h1>Daniel PolyGlot</h1><p class="auth-sub">Đăng nhập để tiếp tục lộ trình</p>
     <p id="auth-status" role="status">Đang kiểm tra phiên đăng nhập…</p>
     ${coreError ? `<p class="notice bad">Đăng nhập Google chưa xong (mã ${esc(coreError)}). Nếu Google chưa liên kết, hãy đăng nhập bằng mật khẩu trước rồi bấm “Liên kết Google”.</p>` : ''}
     <p class="small muted">Một tài khoản hợp nhất dùng chung với Elio Einfach/Sprachmeisterschaft (chống trùng).
@@ -517,7 +517,7 @@ export function authView() {
       <p><button class="btn" type="button" id="verify-consume">Xác minh email này</button></p>
       <div id="verify-result" role="status"></div></section>` : ''}
 
-    <section class="card" id="auth-card" hidden>
+    <section class="card auth-card" id="auth-card" hidden><h2>Đăng nhập</h2>
       <form id="auth-form"><div class="grid2">
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
       <label>Mật khẩu<input name="password" type="password" required autocomplete="current-password"></label>
@@ -564,7 +564,7 @@ export function authView() {
         try {
           const user = await api.magicConsume(magicToken, el.querySelector('#magic-totp').value.trim() || undefined);
           toast(`Xin chào ${user.name}.`);
-          location.hash = '#/auth'; ctx.rerender();
+          location.hash = '#/choose';
         } catch (err) { showError(box, err); }
       });
       el.querySelector('#reset-submit')?.addEventListener('click', async () => {
@@ -746,7 +746,7 @@ export function authView() {
             ? await api.login(f.email.value.trim(), f.password.value, f.totp.value.trim() || undefined)
             : await api.register(f.email.value.trim(), f.password.value, f.name.value.trim());
           toast(`Xin chào ${user.name}.`);
-          ctx.rerender();
+          location.hash = '#/choose';
         } catch (err) {
           if (err.code === 'TOTP_REQUIRED' || err.code === 'TOTP_INVALID') el.querySelector('#totp-field').hidden = false;
           status.innerHTML = `<span class="bad">${esc(err.message)}</span>`;
@@ -760,7 +760,7 @@ export function authView() {
           const email = el.querySelector('#auth-form [name=email]')?.value.trim();
           const user = await api.passkeyLogin(email || undefined);
           toast(`Xin chào ${user.name}.`);
-          ctx.rerender();
+          location.hash = '#/choose';
         } catch (err) { status.innerHTML = `<span class="bad">${esc(err.message)}</span>`; }
       });
       let emailMode = 'magic';
