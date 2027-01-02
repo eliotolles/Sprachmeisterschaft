@@ -5,6 +5,7 @@ import { homeView, programView, progressView } from './views/home.js';
 import { lessonView, readerView } from './views/lesson.js';
 import { videoLibraryView, videoPlayerView } from './views/video.js';
 import { dataView, authView, adminView } from './views/data.js';
+import { initSync, syncPull } from './sync.js';
 
 const main = document.getElementById('main');
 let leaveFns = [];
@@ -122,7 +123,7 @@ function showLookup(raw, lang, x, y) {
        <button class="btn small ghost" type="button" data-pop-srs>+ SRS</button>
        <button class="btn small ghost" type="button" data-pop-winner>Hỏi Winner</button>
        <button class="btn small ghost" type="button" data-pop-close aria-label="Đóng">✕</button>`
-    : `<strong>${esc(raw)}</strong><p class="muted small">Chưa có trong từ điển bài học giai đoạn 1.
+    : `<strong>${esc(raw)}</strong><p class="muted small">Chưa có trong từ điển bài học hiện tại.
        Anh có thể thêm vào Trung tâm dữ liệu hoặc hỏi Winner (cần đăng nhập).</p>
        <button class="btn small" type="button" data-pop-speak>▶ Nghe phát âm</button>
        <button class="btn small ghost" type="button" data-pop-winner>Hỏi Winner</button>
@@ -156,9 +157,11 @@ document.addEventListener('mouseup', e => {
 });
 
 // auth status (non-blocking) + service worker (scope = this directory, i.e. /daniel-polyglot/)
-api.me().then(user => {
+initSync(document.getElementById('auth-chip'));
+api.me().then(async user => {
   const el = document.getElementById('auth-chip');
   if (el) el.textContent = user ? `${user.name} · ${user.role}` : 'Chưa đăng nhập';
+  if (user && await syncPull()) render();
 });
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW chưa đăng ký được:', err.message));

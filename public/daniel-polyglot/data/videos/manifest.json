@@ -1,0 +1,3075 @@
+{
+  "version": 2,
+  "generatedAt": "2027-01-03",
+  "total": 742,
+  "mainTotal": 738,
+  "shortTotal": 4,
+  "counts": {
+    "en": 312,
+    "de": 232,
+    "zh": 198
+  },
+  "levels": {
+    "de": {
+      "A1": {
+        "count": 32,
+        "file": "de-a1.json"
+      },
+      "A2": {
+        "count": 36,
+        "file": "de-a2.json"
+      },
+      "B1": {
+        "count": 40,
+        "file": "de-b1.json"
+      },
+      "B2": {
+        "count": 44,
+        "file": "de-b2.json"
+      },
+      "C1": {
+        "count": 44,
+        "file": "de-c1.json"
+      },
+      "C2": {
+        "count": 36,
+        "file": "de-c2.json"
+      }
+    },
+    "en": {
+      "A1": {
+        "count": 40,
+        "file": "en-a1.json"
+      },
+      "A2": {
+        "count": 44,
+        "file": "en-a2.json"
+      },
+      "B1": {
+        "count": 52,
+        "file": "en-b1.json"
+      },
+      "B2": {
+        "count": 56,
+        "file": "en-b2.json"
+      },
+      "C1": {
+        "count": 60,
+        "file": "en-c1.json"
+      },
+      "C2": {
+        "count": 60,
+        "file": "en-c2.json"
+      }
+    },
+    "zh": {
+      "HSK1": {
+        "count": 10,
+        "file": "zh-hsk1.json"
+      },
+      "HSK2": {
+        "count": 10,
+        "file": "zh-hsk2.json"
+      },
+      "HSK3": {
+        "count": 14,
+        "file": "zh-hsk3.json"
+      },
+      "HSK4": {
+        "count": 20,
+        "file": "zh-hsk4.json"
+      },
+      "HSK5": {
+        "count": 28,
+        "file": "zh-hsk5.json"
+      },
+      "HSK6": {
+        "count": 28,
+        "file": "zh-hsk6.json"
+      },
+      "HSK7": {
+        "count": 28,
+        "file": "zh-hsk7.json"
+      },
+      "HSK8": {
+        "count": 28,
+        "file": "zh-hsk8.json"
+      },
+      "HSK9": {
+        "count": 32,
+        "file": "zh-hsk9.json"
+      }
+    }
+  },
+  "index": {
+    "dC6ZGLzdaTs": [
+      "de",
+      "A1"
+    ],
+    "FoYSUfsLcjA": [
+      "de",
+      "A1"
+    ],
+    "QCGdeH4hYdo": [
+      "de",
+      "A1"
+    ],
+    "AI9EmNzxXGE": [
+      "de",
+      "A1"
+    ],
+    "6CQ32OWDyq4": [
+      "de",
+      "A1"
+    ],
+    "tKEY6HDmzAo": [
+      "de",
+      "A1"
+    ],
+    "mwQlRhHczso": [
+      "de",
+      "A1"
+    ],
+    "eKLtI48rvtw": [
+      "de",
+      "A1"
+    ],
+    "wX_cdHHIwr8": [
+      "de",
+      "A1"
+    ],
+    "LQiHX6OY_BI": [
+      "de",
+      "A1"
+    ],
+    "bPVmTzL7D7I": [
+      "de",
+      "A1"
+    ],
+    "pmeifdxGOB0": [
+      "de",
+      "A1"
+    ],
+    "SPRclzr1Boo": [
+      "de",
+      "A1"
+    ],
+    "D91icSuPYQ4": [
+      "de",
+      "A1"
+    ],
+    "IhLqeX8QjSg": [
+      "de",
+      "A1"
+    ],
+    "-UA047oDiog": [
+      "de",
+      "A1"
+    ],
+    "dR3yF6t-E6g": [
+      "de",
+      "A1"
+    ],
+    "BeHbtwH3bok": [
+      "de",
+      "A1"
+    ],
+    "qnLj-KV9WaQ": [
+      "de",
+      "A1"
+    ],
+    "nBnKtycWhCg": [
+      "de",
+      "A1"
+    ],
+    "hAkxKMlYUI4": [
+      "de",
+      "A1"
+    ],
+    "ql7J-srh6iA": [
+      "de",
+      "A1"
+    ],
+    "XTrsVMe6_mI": [
+      "de",
+      "A1"
+    ],
+    "RyqRbeNS3-o": [
+      "de",
+      "A1"
+    ],
+    "kqFl_RA-NAc": [
+      "de",
+      "A1"
+    ],
+    "MtoRYSQGlx0": [
+      "de",
+      "A1"
+    ],
+    "0p2-crfRm2Q": [
+      "de",
+      "A1"
+    ],
+    "IoVL9Qs_gqY": [
+      "de",
+      "A1"
+    ],
+    "nTjYC91cV4A": [
+      "de",
+      "A1"
+    ],
+    "gll1m3Kp2tk": [
+      "de",
+      "A1"
+    ],
+    "VWDtpIIAgAI": [
+      "de",
+      "A1"
+    ],
+    "xNQFX-wAuuc": [
+      "de",
+      "A1"
+    ],
+    "ZPQepR4B8eo": [
+      "de",
+      "A2"
+    ],
+    "6YN1PZB-6qE": [
+      "de",
+      "A2"
+    ],
+    "Tor-mPRS3j4": [
+      "de",
+      "A2"
+    ],
+    "uOcZq9rS13Y": [
+      "de",
+      "A2"
+    ],
+    "751uXlP58yE": [
+      "de",
+      "A2"
+    ],
+    "3KZnAVWL5IQ": [
+      "de",
+      "A2"
+    ],
+    "P3oeLOQVvyc": [
+      "de",
+      "A2"
+    ],
+    "tvQaJgsllGk": [
+      "de",
+      "A2"
+    ],
+    "Vaka_JBSwVA": [
+      "de",
+      "A2"
+    ],
+    "dIw__YleGcQ": [
+      "de",
+      "A2"
+    ],
+    "l_wuiaW2nys": [
+      "de",
+      "A2"
+    ],
+    "W9coIzRQGh4": [
+      "de",
+      "A2"
+    ],
+    "Tu3IHEb3bko": [
+      "de",
+      "A2"
+    ],
+    "xwR7OV-obJ8": [
+      "de",
+      "A2"
+    ],
+    "AkH7qPiAJdg": [
+      "de",
+      "A2"
+    ],
+    "xU0Mo3WJVo4": [
+      "de",
+      "A2"
+    ],
+    "pF0moIFZdBo": [
+      "de",
+      "A2"
+    ],
+    "IChcogLkMrs": [
+      "de",
+      "A2"
+    ],
+    "paIiikWpnok": [
+      "de",
+      "A2"
+    ],
+    "WB4YmgiRULw": [
+      "de",
+      "A2"
+    ],
+    "MvkeZF5rCRg": [
+      "de",
+      "A2"
+    ],
+    "3lYFdK7jrb0": [
+      "de",
+      "A2"
+    ],
+    "dRga5jIMjBo": [
+      "de",
+      "A2"
+    ],
+    "geYuMJBnDSs": [
+      "de",
+      "A2"
+    ],
+    "X6XPc5qqcTM": [
+      "de",
+      "A2"
+    ],
+    "9qX8H_-hwnI": [
+      "de",
+      "A2"
+    ],
+    "N6nCMvY7br0": [
+      "de",
+      "A2"
+    ],
+    "ShgscMVhR8E": [
+      "de",
+      "A2"
+    ],
+    "BWP923dUjO0": [
+      "de",
+      "A2"
+    ],
+    "ScseAJrBnH4": [
+      "de",
+      "A2"
+    ],
+    "M4YQDoq5vOg": [
+      "de",
+      "A2"
+    ],
+    "cD5zYvYrUVs": [
+      "de",
+      "A2"
+    ],
+    "A6KAHVpy0Us": [
+      "de",
+      "A2"
+    ],
+    "HbsrmzjEc-c": [
+      "de",
+      "A2"
+    ],
+    "ElqpN_BVN4Q": [
+      "de",
+      "A2"
+    ],
+    "92Mcmx5gVus": [
+      "de",
+      "A2"
+    ],
+    "o1zJ-BNQrU0": [
+      "de",
+      "B1"
+    ],
+    "GwhGWqlGUUY": [
+      "de",
+      "B1"
+    ],
+    "IjKi1XjBzI8": [
+      "de",
+      "B1"
+    ],
+    "wL8DZBQZgmY": [
+      "de",
+      "B1"
+    ],
+    "12GSdHcSWYQ": [
+      "de",
+      "B1"
+    ],
+    "qDUSrKq6_vg": [
+      "de",
+      "B1"
+    ],
+    "o_XXYrHjDVg": [
+      "de",
+      "B1"
+    ],
+    "LLWGoeZ-px4": [
+      "de",
+      "B1"
+    ],
+    "uJoATESbsvc": [
+      "de",
+      "B1"
+    ],
+    "zBtRqfuDkA4": [
+      "de",
+      "B1"
+    ],
+    "GpwenP9Xeuk": [
+      "de",
+      "B1"
+    ],
+    "QcZZCs_jWro": [
+      "de",
+      "B1"
+    ],
+    "nOGZvu6tJFE": [
+      "de",
+      "B1"
+    ],
+    "baNVSiai05w": [
+      "de",
+      "B1"
+    ],
+    "v57bBTKmqOE": [
+      "de",
+      "B1"
+    ],
+    "L7Z4fW408-Y": [
+      "de",
+      "B1"
+    ],
+    "USjO6sCWiWc": [
+      "de",
+      "B1"
+    ],
+    "KZC4D-HlwyU": [
+      "de",
+      "B1"
+    ],
+    "lsqVOxesibY": [
+      "de",
+      "B1"
+    ],
+    "K2aAM2TzIN8": [
+      "de",
+      "B1"
+    ],
+    "CtxKpeYfKvw": [
+      "de",
+      "B1"
+    ],
+    "lG1LIJQfAJ0": [
+      "de",
+      "B1"
+    ],
+    "n_l-rfcG5Uo": [
+      "de",
+      "B1"
+    ],
+    "Y_z4U5ZZh0s": [
+      "de",
+      "B1"
+    ],
+    "_tw5EeO-Tv4": [
+      "de",
+      "B1"
+    ],
+    "-4o4S6M6QcE": [
+      "de",
+      "B1"
+    ],
+    "rvBAXIr7QaI": [
+      "de",
+      "B1"
+    ],
+    "Cn0MaMjiRE8": [
+      "de",
+      "B1"
+    ],
+    "Itqyug5aoBQ": [
+      "de",
+      "B1"
+    ],
+    "jvESl1J1a3s": [
+      "de",
+      "B1"
+    ],
+    "NOxKHlnw9jM": [
+      "de",
+      "B1"
+    ],
+    "-YTHC5KQG7g": [
+      "de",
+      "B1"
+    ],
+    "zWR5jjTl_4s": [
+      "de",
+      "B1"
+    ],
+    "mPrA1NJ42nw": [
+      "de",
+      "B1"
+    ],
+    "2YrvT07tixI": [
+      "de",
+      "B1"
+    ],
+    "s38Ss4uZCuA": [
+      "de",
+      "B1"
+    ],
+    "nWpBUwcDwQo": [
+      "de",
+      "B1"
+    ],
+    "K8AJmYfMi7Q": [
+      "de",
+      "B1"
+    ],
+    "du_3kNU5Fkc": [
+      "de",
+      "B1"
+    ],
+    "4vriPwOPpSg": [
+      "de",
+      "B1"
+    ],
+    "BlIFNuEoOME": [
+      "de",
+      "B2"
+    ],
+    "eEpnEJ7yi_o": [
+      "de",
+      "B2"
+    ],
+    "4_aGhvUerkY": [
+      "de",
+      "B2"
+    ],
+    "eC4j_v8TBIU": [
+      "de",
+      "B2"
+    ],
+    "oWgOJ7tc-p0": [
+      "de",
+      "B2"
+    ],
+    "4MvDvvVC4ro": [
+      "de",
+      "B2"
+    ],
+    "N0UE-_VKd6s": [
+      "de",
+      "B2"
+    ],
+    "ycyrp6mRvGM": [
+      "de",
+      "B2"
+    ],
+    "u_JuhqiBqE8": [
+      "de",
+      "B2"
+    ],
+    "5SHPtr7ICKA": [
+      "de",
+      "B2"
+    ],
+    "Rz8JsIy5SoQ": [
+      "de",
+      "B2"
+    ],
+    "qF8_mWuFWFk": [
+      "de",
+      "B2"
+    ],
+    "qmI8IR5L3KU": [
+      "de",
+      "B2"
+    ],
+    "QvApz023svw": [
+      "de",
+      "B2"
+    ],
+    "K9ZwaXgpQUM": [
+      "de",
+      "B2"
+    ],
+    "2QhLZeKbECY": [
+      "de",
+      "B2"
+    ],
+    "jUhxhXacyRs": [
+      "de",
+      "B2"
+    ],
+    "FJSNf3dKskA": [
+      "de",
+      "B2"
+    ],
+    "nCNEJoqm8Dk": [
+      "de",
+      "B2"
+    ],
+    "7-TIN7LtfUM": [
+      "de",
+      "B2"
+    ],
+    "tbWd3nIpXOw": [
+      "de",
+      "B2"
+    ],
+    "VV3ESqiZV74": [
+      "de",
+      "B2"
+    ],
+    "7-u6qORYdBk": [
+      "de",
+      "B2"
+    ],
+    "b6bBZonMidc": [
+      "de",
+      "B2"
+    ],
+    "hVH0waLVCyY": [
+      "de",
+      "B2"
+    ],
+    "JHHPxH6jHq8": [
+      "de",
+      "B2"
+    ],
+    "r3aDiP3gZSk": [
+      "de",
+      "B2"
+    ],
+    "fsnFFEMle0Q": [
+      "de",
+      "B2"
+    ],
+    "psRHbSnkyDE": [
+      "de",
+      "B2"
+    ],
+    "oZTcG0ik7Gg": [
+      "de",
+      "B2"
+    ],
+    "PfuK1-SQL0Y": [
+      "de",
+      "B2"
+    ],
+    "SikQAWClXSI": [
+      "de",
+      "B2"
+    ],
+    "jC-ZZZE4dX0": [
+      "de",
+      "B2"
+    ],
+    "cwfzysBHT3s": [
+      "de",
+      "B2"
+    ],
+    "fGNJ0Eo6Enw": [
+      "de",
+      "B2"
+    ],
+    "koU6EDBGSQQ": [
+      "de",
+      "B2"
+    ],
+    "8uRWSrPP3jA": [
+      "de",
+      "B2"
+    ],
+    "uy_3J99ELp4": [
+      "de",
+      "B2"
+    ],
+    "WrdkcGZ2I1o": [
+      "de",
+      "B2"
+    ],
+    "t_3AvnL10w4": [
+      "de",
+      "B2"
+    ],
+    "FzI2Dfjtc-k": [
+      "de",
+      "B2"
+    ],
+    "epIOwt_KxE4": [
+      "de",
+      "B2"
+    ],
+    "M2pWqBezGhg": [
+      "de",
+      "B2"
+    ],
+    "xc_Ij_eAmus": [
+      "de",
+      "B2"
+    ],
+    "fLo7tkaaDwQ": [
+      "de",
+      "C1"
+    ],
+    "EnBNfUImksI": [
+      "de",
+      "C1"
+    ],
+    "nOAg4xyScmI": [
+      "de",
+      "C1"
+    ],
+    "Y_8VbBOjJJw": [
+      "de",
+      "C1"
+    ],
+    "BG6br-tfKac": [
+      "de",
+      "C1"
+    ],
+    "4U1dVM3RUWg": [
+      "de",
+      "C1"
+    ],
+    "jotbRiEwxzc": [
+      "de",
+      "C1"
+    ],
+    "QDPLUs4Kmjg": [
+      "de",
+      "C1"
+    ],
+    "NBeeRVkTeJg": [
+      "de",
+      "C1"
+    ],
+    "hcmSh9cerv8": [
+      "de",
+      "C1"
+    ],
+    "zJg_AeRR7-A": [
+      "de",
+      "C1"
+    ],
+    "y6f3dwxexZM": [
+      "de",
+      "C1"
+    ],
+    "5Ylrgr-AeHE": [
+      "de",
+      "C1"
+    ],
+    "jFv-YsDi-7A": [
+      "de",
+      "C1"
+    ],
+    "sTbqHypqM2M": [
+      "de",
+      "C1"
+    ],
+    "rBW65Jbesjw": [
+      "de",
+      "C1"
+    ],
+    "PD4tXpsABxQ": [
+      "de",
+      "C1"
+    ],
+    "w7daiJHfjoY": [
+      "de",
+      "C1"
+    ],
+    "v-Wf1UoV-wU": [
+      "de",
+      "C1"
+    ],
+    "c5aLYMBnFZc": [
+      "de",
+      "C1"
+    ],
+    "A-ijk9z1L5M": [
+      "de",
+      "C1"
+    ],
+    "coo2cmeRku8": [
+      "de",
+      "C1"
+    ],
+    "oHQTvWu4shQ": [
+      "de",
+      "C1"
+    ],
+    "a2OsUsnHeJM": [
+      "de",
+      "C1"
+    ],
+    "j_Nzlb33Y4o": [
+      "de",
+      "C1"
+    ],
+    "YkBX8KyBAcs": [
+      "de",
+      "C1"
+    ],
+    "JDLTp9fuHmg": [
+      "de",
+      "C1"
+    ],
+    "mhmpeIyG0uM": [
+      "de",
+      "C1"
+    ],
+    "qlZ6CzKNafI": [
+      "de",
+      "C1"
+    ],
+    "8rLrQFRkrgE": [
+      "de",
+      "C1"
+    ],
+    "_hcvUfc2Lww": [
+      "de",
+      "C1"
+    ],
+    "ptJ-42ME3f8": [
+      "de",
+      "C1"
+    ],
+    "CgGITxbcA1o": [
+      "de",
+      "C1"
+    ],
+    "DwqwRYe6fKA": [
+      "de",
+      "C1"
+    ],
+    "8iCXOd4TzQU": [
+      "de",
+      "C1"
+    ],
+    "T-wqW9bMVAM": [
+      "de",
+      "C1"
+    ],
+    "qkOycsTIXzI": [
+      "de",
+      "C1"
+    ],
+    "kLudOaXBqXc": [
+      "de",
+      "C1"
+    ],
+    "2aUt0QjU5ZI": [
+      "de",
+      "C1"
+    ],
+    "ZAz1GutJGbg": [
+      "de",
+      "C1"
+    ],
+    "XcxmbnrTCA0": [
+      "de",
+      "C1"
+    ],
+    "rywdaezQ_hQ": [
+      "de",
+      "C1"
+    ],
+    "-skgHhGUY-o": [
+      "de",
+      "C1"
+    ],
+    "r-OC3Dbnv9s": [
+      "de",
+      "C1"
+    ],
+    "W18sTNhZ0io": [
+      "de",
+      "C2"
+    ],
+    "O5th937DtAo": [
+      "de",
+      "C2"
+    ],
+    "yU1fbcMotQI": [
+      "de",
+      "C2"
+    ],
+    "IGYa8tTMbE0": [
+      "de",
+      "C2"
+    ],
+    "T8fgOmSrigo": [
+      "de",
+      "C2"
+    ],
+    "KPn2vCZ9hWg": [
+      "de",
+      "C2"
+    ],
+    "8TaZYY9t8IE": [
+      "de",
+      "C2"
+    ],
+    "nBDi8WjfAMA": [
+      "de",
+      "C2"
+    ],
+    "oy0sLIrczLk": [
+      "de",
+      "C2"
+    ],
+    "Qe6IPR0pTCg": [
+      "de",
+      "C2"
+    ],
+    "-jPx81Y10oE": [
+      "de",
+      "C2"
+    ],
+    "4GWjd4ZbKko": [
+      "de",
+      "C2"
+    ],
+    "LfQGw5wxA34": [
+      "de",
+      "C2"
+    ],
+    "C6k3RIW_wCw": [
+      "de",
+      "C2"
+    ],
+    "O8KP4b3RCps": [
+      "de",
+      "C2"
+    ],
+    "KSkoDmRlSIA": [
+      "de",
+      "C2"
+    ],
+    "UbYOutzCqyw": [
+      "de",
+      "C2"
+    ],
+    "mvCtgHe_sXs": [
+      "de",
+      "C2"
+    ],
+    "cMNgbfaKRLQ": [
+      "de",
+      "C2"
+    ],
+    "kjm3P5FS9vE": [
+      "de",
+      "C2"
+    ],
+    "8ooI-q6-OVw": [
+      "de",
+      "C2"
+    ],
+    "E-EvyNaCMcQ": [
+      "de",
+      "C2"
+    ],
+    "QqwcHS0vfJI": [
+      "de",
+      "C2"
+    ],
+    "vbTf0BW-Cug": [
+      "de",
+      "C2"
+    ],
+    "uCsovhFj0ug": [
+      "de",
+      "C2"
+    ],
+    "sKa9QU64xsk": [
+      "de",
+      "C2"
+    ],
+    "H7D6V9jeaOY": [
+      "de",
+      "C2"
+    ],
+    "e9CAhxg9HXc": [
+      "de",
+      "C2"
+    ],
+    "6-1nVvkfBh8": [
+      "de",
+      "C2"
+    ],
+    "AWwhORMChv8": [
+      "de",
+      "C2"
+    ],
+    "FcbI5gIhxFU": [
+      "de",
+      "C2"
+    ],
+    "NCiomJTAT8E": [
+      "de",
+      "C2"
+    ],
+    "sOXjxZY4FUg": [
+      "de",
+      "C2"
+    ],
+    "3vNefv0dmZQ": [
+      "de",
+      "C2"
+    ],
+    "WS4cNURb3Y4": [
+      "de",
+      "C2"
+    ],
+    "ZwyLFGE9emA": [
+      "de",
+      "C2"
+    ],
+    "I_tRSrPru94": [
+      "en",
+      "A1"
+    ],
+    "QQavoMYmMVE": [
+      "en",
+      "A1"
+    ],
+    "4lupBqDJuBg": [
+      "en",
+      "A1"
+    ],
+    "QCiDsT-aMEU": [
+      "en",
+      "A1"
+    ],
+    "v9EU41cuhHY": [
+      "en",
+      "A1"
+    ],
+    "cyRaZA9ZD08": [
+      "en",
+      "A1"
+    ],
+    "Te-UyphkKRk": [
+      "en",
+      "A1"
+    ],
+    "1Lo_ICJYxZI": [
+      "en",
+      "A1"
+    ],
+    "bq6GBbh3uhU": [
+      "en",
+      "A1"
+    ],
+    "pX91MG83Etc": [
+      "en",
+      "A1"
+    ],
+    "6rFolPv2ntQ": [
+      "en",
+      "A1"
+    ],
+    "QL81mKkoa4I": [
+      "en",
+      "A1"
+    ],
+    "UK3jgQ0gQcM": [
+      "en",
+      "A1"
+    ],
+    "zILBxN25nJs": [
+      "en",
+      "A1"
+    ],
+    "3LoDWINL9Rw": [
+      "en",
+      "A1"
+    ],
+    "sMg4vj6ugSs": [
+      "en",
+      "A1"
+    ],
+    "LAYbOaKn8DY": [
+      "en",
+      "A1"
+    ],
+    "4Hd2lw8rvhc": [
+      "en",
+      "A1"
+    ],
+    "T3AJ29_2IX8": [
+      "en",
+      "A1"
+    ],
+    "q_IThYAFPI0": [
+      "en",
+      "A1"
+    ],
+    "NcZMD1t_WXo": [
+      "en",
+      "A1"
+    ],
+    "CQDJKdmpxOI": [
+      "en",
+      "A1"
+    ],
+    "s6dhASIRYZw": [
+      "en",
+      "A1"
+    ],
+    "DGAUQIcY8FA": [
+      "en",
+      "A1"
+    ],
+    "x2SQcTFvVzw": [
+      "en",
+      "A1"
+    ],
+    "xfMnWypEufs": [
+      "en",
+      "A1"
+    ],
+    "H9jUV2AQphY": [
+      "en",
+      "A1"
+    ],
+    "CKBIobXLrrc": [
+      "en",
+      "A1"
+    ],
+    "2eXHcmbqFFg": [
+      "en",
+      "A1"
+    ],
+    "y4rVYbfbhcE": [
+      "en",
+      "A1"
+    ],
+    "7BDjr0Oc6VM": [
+      "en",
+      "A1"
+    ],
+    "kTf0V4HyFtM": [
+      "en",
+      "A1"
+    ],
+    "91sCUUVTDV8": [
+      "en",
+      "A1"
+    ],
+    "8Whu9xgm3dE": [
+      "en",
+      "A1"
+    ],
+    "c5TfNZYwLgc": [
+      "en",
+      "A1"
+    ],
+    "vlNqXVmMPNY": [
+      "en",
+      "A1"
+    ],
+    "wUF33157hYI": [
+      "en",
+      "A1"
+    ],
+    "Jcnf1ewZyX8": [
+      "en",
+      "A1"
+    ],
+    "K5GJt-CRiFk": [
+      "en",
+      "A1"
+    ],
+    "LLvGYEjutWo": [
+      "en",
+      "A1"
+    ],
+    "dbtj1v4KiJQ": [
+      "en",
+      "A2"
+    ],
+    "yHNOHXFbP78": [
+      "en",
+      "A2"
+    ],
+    "K44UVyaXGoM": [
+      "en",
+      "A2"
+    ],
+    "osDr7To4Ml4": [
+      "en",
+      "A2"
+    ],
+    "on_1sS6Ii8M": [
+      "en",
+      "A2"
+    ],
+    "BRdTUrxiXKs": [
+      "en",
+      "A2"
+    ],
+    "8_npDNRKGIE": [
+      "en",
+      "A2"
+    ],
+    "fUGRyWAyAPA": [
+      "en",
+      "A2"
+    ],
+    "WmyTLhLnP1M": [
+      "en",
+      "A2"
+    ],
+    "RaB5Bydz8rE": [
+      "en",
+      "A2"
+    ],
+    "z_8BBCg9cNw": [
+      "en",
+      "A2"
+    ],
+    "GDMgyClgt1c": [
+      "en",
+      "A2"
+    ],
+    "d8BR6hsvzoY": [
+      "en",
+      "A2"
+    ],
+    "2mnL9jPVzsk": [
+      "en",
+      "A2"
+    ],
+    "N6fInWhiz3I": [
+      "en",
+      "A2"
+    ],
+    "61Pgo-puryk": [
+      "en",
+      "A2"
+    ],
+    "_dzHB29fEQA": [
+      "en",
+      "A2"
+    ],
+    "HluezYEss_E": [
+      "en",
+      "A2"
+    ],
+    "_B2OYMuaXD4": [
+      "en",
+      "A2"
+    ],
+    "O6h8qq5rBi0": [
+      "en",
+      "A2"
+    ],
+    "nhTcuUvLGOE": [
+      "en",
+      "A2"
+    ],
+    "aYIEJKIUTcQ": [
+      "en",
+      "A2"
+    ],
+    "hqt3mRgaA5g": [
+      "en",
+      "A2"
+    ],
+    "Un4cyxDcGMI": [
+      "en",
+      "A2"
+    ],
+    "drS7fmr9BkU": [
+      "en",
+      "A2"
+    ],
+    "TeNTh1t7wVo": [
+      "en",
+      "A2"
+    ],
+    "Stfu9pWHgqY": [
+      "en",
+      "A2"
+    ],
+    "ghMvuHtv1Iw": [
+      "en",
+      "A2"
+    ],
+    "c1KFqXL0I0Q": [
+      "en",
+      "A2"
+    ],
+    "OLwe9a5ammE": [
+      "en",
+      "A2"
+    ],
+    "yJ5fpEFx6j8": [
+      "en",
+      "A2"
+    ],
+    "x9MqYQYAGdA": [
+      "en",
+      "A2"
+    ],
+    "mhCAuZBPaNM": [
+      "en",
+      "A2"
+    ],
+    "lrTRNbC3BDQ": [
+      "en",
+      "A2"
+    ],
+    "zAKnC2kr1_I": [
+      "en",
+      "A2"
+    ],
+    "I4G9TjlbdtM": [
+      "en",
+      "A2"
+    ],
+    "3cp02yAey-4": [
+      "en",
+      "A2"
+    ],
+    "5TGVFWckkDA": [
+      "en",
+      "A2"
+    ],
+    "T-IV_B3JGgk": [
+      "en",
+      "A2"
+    ],
+    "E3G-dsvZHGU": [
+      "en",
+      "A2"
+    ],
+    "q4JyFF46528": [
+      "en",
+      "A2"
+    ],
+    "FJrRiVjeOMc": [
+      "en",
+      "A2"
+    ],
+    "aA8sgiw-8jA": [
+      "en",
+      "A2"
+    ],
+    "UcVNwvpQm8A": [
+      "en",
+      "A2"
+    ],
+    "UsvNXyblKz8": [
+      "en",
+      "B1"
+    ],
+    "SKd2rEmj41I": [
+      "en",
+      "B1"
+    ],
+    "3kxF1-jkz-U": [
+      "en",
+      "B1"
+    ],
+    "Wd3NIZiQCKU": [
+      "en",
+      "B1"
+    ],
+    "YXYx7366YcQ": [
+      "en",
+      "B1"
+    ],
+    "zjIEEKrA4XQ": [
+      "en",
+      "B1"
+    ],
+    "y4nSs263nK4": [
+      "en",
+      "B1"
+    ],
+    "v_tRYO72AvM": [
+      "en",
+      "B1"
+    ],
+    "X7nDkvYSbfs": [
+      "en",
+      "B1"
+    ],
+    "mItKBwTEenw": [
+      "en",
+      "B1"
+    ],
+    "kXxY15IVpJ8": [
+      "en",
+      "B1"
+    ],
+    "IPkc03sObU0": [
+      "en",
+      "B1"
+    ],
+    "05sSUfr4NcY": [
+      "en",
+      "B1"
+    ],
+    "KPQReU7sZgs": [
+      "en",
+      "B1"
+    ],
+    "Aj5HBYroYS4": [
+      "en",
+      "B1"
+    ],
+    "_WHCjv1MRmM": [
+      "en",
+      "B1"
+    ],
+    "nx2BboYL2Y0": [
+      "en",
+      "B1"
+    ],
+    "6Dubwx8_FCQ": [
+      "en",
+      "B1"
+    ],
+    "zL4PI-pWfi8": [
+      "en",
+      "B1"
+    ],
+    "MXCrPmVuXjs": [
+      "en",
+      "B1"
+    ],
+    "bM9XlH_bCRQ": [
+      "en",
+      "B1"
+    ],
+    "dgFm7A8pyzo": [
+      "en",
+      "B1"
+    ],
+    "D-O6hcq9aIA": [
+      "en",
+      "B1"
+    ],
+    "vKTCzjgkzrQ": [
+      "en",
+      "B1"
+    ],
+    "yz0oYPfON2g": [
+      "en",
+      "B1"
+    ],
+    "Q-SQePXWfAU": [
+      "en",
+      "B1"
+    ],
+    "DUqdQjkvElo": [
+      "en",
+      "B1"
+    ],
+    "lHcxlr21bDs": [
+      "en",
+      "B1"
+    ],
+    "-XcALxwXJVY": [
+      "en",
+      "B1"
+    ],
+    "9ifQ3xRz4hM": [
+      "en",
+      "B1"
+    ],
+    "KB4Mn5XHdMc": [
+      "en",
+      "B1"
+    ],
+    "_zmMl7T8164": [
+      "en",
+      "B1"
+    ],
+    "naB_3XYRtew": [
+      "en",
+      "B1"
+    ],
+    "Z51Q29u4CWc": [
+      "en",
+      "B1"
+    ],
+    "L3QbkK0bB44": [
+      "en",
+      "B1"
+    ],
+    "sFcWuQzA3DQ": [
+      "en",
+      "B1"
+    ],
+    "5kr5ADrMeYU": [
+      "en",
+      "B1"
+    ],
+    "DdOburEdIPg": [
+      "en",
+      "B1"
+    ],
+    "vvDYsMWkCog": [
+      "en",
+      "B1"
+    ],
+    "oeoQU26Lx0A": [
+      "en",
+      "B1"
+    ],
+    "D6csERMDPQY": [
+      "en",
+      "B1"
+    ],
+    "tNCsgQLc8dM": [
+      "en",
+      "B1"
+    ],
+    "fQcga26aoL8": [
+      "en",
+      "B1"
+    ],
+    "ZveJWidWxgY": [
+      "en",
+      "B1"
+    ],
+    "Xb5vKx4tT1Y": [
+      "en",
+      "B1"
+    ],
+    "h_pvijqmolQ": [
+      "en",
+      "B1"
+    ],
+    "IUnEoJ1NdMw": [
+      "en",
+      "B1"
+    ],
+    "ilsU45d27uQ": [
+      "en",
+      "B1"
+    ],
+    "Gnnta2gkm_Q": [
+      "en",
+      "B1"
+    ],
+    "aO3Det4ir8U": [
+      "en",
+      "B1"
+    ],
+    "LyR43aSbcCg": [
+      "en",
+      "B1"
+    ],
+    "TVB9r8PWAw4": [
+      "en",
+      "B1"
+    ],
+    "0_6B6tlpIdM": [
+      "en",
+      "B2"
+    ],
+    "zS2bmhmGCsI": [
+      "en",
+      "B2"
+    ],
+    "UKz1Fsw_e8c": [
+      "en",
+      "B2"
+    ],
+    "t0U0rGl3prE": [
+      "en",
+      "B2"
+    ],
+    "sXLIo7rOLJI": [
+      "en",
+      "B2"
+    ],
+    "efc3fFMCvvc": [
+      "en",
+      "B2"
+    ],
+    "o295dPuPNGo": [
+      "en",
+      "B2"
+    ],
+    "C8PXk8Vdp1s": [
+      "en",
+      "B2"
+    ],
+    "9hus12iCyL8": [
+      "en",
+      "B2"
+    ],
+    "fytK4umofPI": [
+      "en",
+      "B2"
+    ],
+    "Bl2-u7HcheQ": [
+      "en",
+      "B2"
+    ],
+    "-Adt7y8aTcE": [
+      "en",
+      "B2"
+    ],
+    "87typT3y5ys": [
+      "en",
+      "B2"
+    ],
+    "b_LkRYYefv0": [
+      "en",
+      "B2"
+    ],
+    "R63DdEe_8aM": [
+      "en",
+      "B2"
+    ],
+    "Ef7hQ35bfIU": [
+      "en",
+      "B2"
+    ],
+    "3szEZmEd908": [
+      "en",
+      "B2"
+    ],
+    "ezk9bPIFN5k": [
+      "en",
+      "B2"
+    ],
+    "NJcUnXTaCgU": [
+      "en",
+      "B2"
+    ],
+    "ScU2oWfWReg": [
+      "en",
+      "B2"
+    ],
+    "p-wFe5M2jzY": [
+      "en",
+      "B2"
+    ],
+    "2kgoyo0iSrg": [
+      "en",
+      "B2"
+    ],
+    "WunqZ9SF4hU": [
+      "en",
+      "B2"
+    ],
+    "Xbv4IIqwW-4": [
+      "en",
+      "B2"
+    ],
+    "_zfN9wnPvU0": [
+      "en",
+      "B2"
+    ],
+    "0sC1t5Enq78": [
+      "en",
+      "B2"
+    ],
+    "aVivNsfifjE": [
+      "en",
+      "B2"
+    ],
+    "GlDatp51hMw": [
+      "en",
+      "B2"
+    ],
+    "ZQ6fSHr5TJg": [
+      "en",
+      "B2"
+    ],
+    "5WGDTOm3xRk": [
+      "en",
+      "B2"
+    ],
+    "GFKmhLY66Kc": [
+      "en",
+      "B2"
+    ],
+    "qRsLwL9lJQg": [
+      "en",
+      "B2"
+    ],
+    "Dfc3ZqVwrNc": [
+      "en",
+      "B2"
+    ],
+    "kJHgmQc-Fog": [
+      "en",
+      "B2"
+    ],
+    "sxOeBndCA4c": [
+      "en",
+      "B2"
+    ],
+    "2FZEznNC-Fs": [
+      "en",
+      "B2"
+    ],
+    "yb0nsX2GHQ0": [
+      "en",
+      "B2"
+    ],
+    "7N0ZtL9W37M": [
+      "en",
+      "B2"
+    ],
+    "_vDZmVXtA7k": [
+      "en",
+      "B2"
+    ],
+    "pFRXY8bV_ug": [
+      "en",
+      "B2"
+    ],
+    "zl0dwwKhmuM": [
+      "en",
+      "B2"
+    ],
+    "hOC_sAulFv0": [
+      "en",
+      "B2"
+    ],
+    "N5XU87zxTyk": [
+      "en",
+      "B2"
+    ],
+    "rT6QV0dWJG4": [
+      "en",
+      "B2"
+    ],
+    "cFWx_6GT2rU": [
+      "en",
+      "B2"
+    ],
+    "QHOmj2TO4mM": [
+      "en",
+      "B2"
+    ],
+    "udWXxCOGgs8": [
+      "en",
+      "B2"
+    ],
+    "q_97OvHN0jQ": [
+      "en",
+      "B2"
+    ],
+    "WhMCIFyI2g8": [
+      "en",
+      "B2"
+    ],
+    "jfJZD0EcOyM": [
+      "en",
+      "B2"
+    ],
+    "gYc6XaVQu1M": [
+      "en",
+      "B2"
+    ],
+    "m54Vfvt_QD4": [
+      "en",
+      "B2"
+    ],
+    "FqI6CAnpqEw": [
+      "en",
+      "B2"
+    ],
+    "CwSFn71El2U": [
+      "en",
+      "B2"
+    ],
+    "TIhXXiw_Unk": [
+      "en",
+      "B2"
+    ],
+    "bdjkEU-ySEQ": [
+      "en",
+      "B2"
+    ],
+    "H8rDS6Wto5g": [
+      "en",
+      "C1"
+    ],
+    "wtl5UrrgU8c": [
+      "en",
+      "C1"
+    ],
+    "qp0HIF3SfI4": [
+      "en",
+      "C1"
+    ],
+    "NMVgg6zuiB0": [
+      "en",
+      "C1"
+    ],
+    "Z3HJCQJ2Lmo": [
+      "en",
+      "C1"
+    ],
+    "15smhPZfVU0": [
+      "en",
+      "C1"
+    ],
+    "cTIUiN6inIQ": [
+      "en",
+      "C1"
+    ],
+    "X7j8F16eSqs": [
+      "en",
+      "C1"
+    ],
+    "K-p1z2uKJBg": [
+      "en",
+      "C1"
+    ],
+    "EWX0KbLMc58": [
+      "en",
+      "C1"
+    ],
+    "e4kYvMEQU3w": [
+      "en",
+      "C1"
+    ],
+    "pLqjQ55tz-U": [
+      "en",
+      "C1"
+    ],
+    "HR7YE7oDWCE": [
+      "en",
+      "C1"
+    ],
+    "OsWmxQfyG8k": [
+      "en",
+      "C1"
+    ],
+    "SzsifG0UvTM": [
+      "en",
+      "C1"
+    ],
+    "6G3UIrqiFLw": [
+      "en",
+      "C1"
+    ],
+    "BxKfpt70rLI": [
+      "en",
+      "C1"
+    ],
+    "m5ych9oDtk0": [
+      "en",
+      "C1"
+    ],
+    "cgEw5HPOokk": [
+      "en",
+      "C1"
+    ],
+    "tAReayFqUEY": [
+      "en",
+      "C1"
+    ],
+    "BC4RZE8a7vM": [
+      "en",
+      "C1"
+    ],
+    "aMCDikASE4o": [
+      "en",
+      "C1"
+    ],
+    "Bzuk13Ftxgo": [
+      "en",
+      "C1"
+    ],
+    "A0z7Vs1tnZs": [
+      "en",
+      "C1"
+    ],
+    "6SjRmacj9SU": [
+      "en",
+      "C1"
+    ],
+    "EXF-9GtHsek": [
+      "en",
+      "C1"
+    ],
+    "KVYNwthBcgM": [
+      "en",
+      "C1"
+    ],
+    "bZOSyaScnhM": [
+      "en",
+      "C1"
+    ],
+    "qYvXk_bqlBk": [
+      "en",
+      "C1"
+    ],
+    "wr6fQ4KpbRM": [
+      "en",
+      "C1"
+    ],
+    "1O_YHxd_HWQ": [
+      "en",
+      "C1"
+    ],
+    "_gTgloPR0Aw": [
+      "en",
+      "C1"
+    ],
+    "D98UJl6Ea6o": [
+      "en",
+      "C1"
+    ],
+    "nBVuemyrMgE": [
+      "en",
+      "C1"
+    ],
+    "0sn8CUyvG2k": [
+      "en",
+      "C1"
+    ],
+    "Utzym1I_BiY": [
+      "en",
+      "C1"
+    ],
+    "JX02QQXfb_o": [
+      "en",
+      "C1"
+    ],
+    "KGYy7UBf3mQ": [
+      "en",
+      "C1"
+    ],
+    "AA63Dd58fFc": [
+      "en",
+      "C1"
+    ],
+    "Oo2upU6ny-I": [
+      "en",
+      "C1"
+    ],
+    "HB3l1BPi7zo": [
+      "en",
+      "C1"
+    ],
+    "Abl6b71H2Mc": [
+      "en",
+      "C1"
+    ],
+    "EnbmNjzk30M": [
+      "en",
+      "C1"
+    ],
+    "a27-S1UMdY0": [
+      "en",
+      "C1"
+    ],
+    "a9vPm615xnY": [
+      "en",
+      "C1"
+    ],
+    "AaS3ywvuuTQ": [
+      "en",
+      "C1"
+    ],
+    "lGkh7-xOb3I": [
+      "en",
+      "C1"
+    ],
+    "wnM-6D2LGdg": [
+      "en",
+      "C1"
+    ],
+    "_WI3B54m6SU": [
+      "en",
+      "C1"
+    ],
+    "3FN_pC7Sy4I": [
+      "en",
+      "C1"
+    ],
+    "6E1938BrJp8": [
+      "en",
+      "C1"
+    ],
+    "M1KFg6edqro": [
+      "en",
+      "C1"
+    ],
+    "utegmMHMFKE": [
+      "en",
+      "C1"
+    ],
+    "tpODDVzQmEY": [
+      "en",
+      "C1"
+    ],
+    "w_11LXTr4UA": [
+      "en",
+      "C1"
+    ],
+    "XgFrNPVzItU": [
+      "en",
+      "C1"
+    ],
+    "-FOCpMAww28": [
+      "en",
+      "C1"
+    ],
+    "bsxJVgb6Kls": [
+      "en",
+      "C1"
+    ],
+    "X2Q6HEg6pJY": [
+      "en",
+      "C1"
+    ],
+    "ERXl4S-LGKE": [
+      "en",
+      "C1"
+    ],
+    "4e9pSFN795U": [
+      "en",
+      "C2"
+    ],
+    "w6oH1e_Z1PA": [
+      "en",
+      "C2"
+    ],
+    "3klMM9BkW5o": [
+      "en",
+      "C2"
+    ],
+    "cotZdapfbIc": [
+      "en",
+      "C2"
+    ],
+    "SEQpTtfAhFA": [
+      "en",
+      "C2"
+    ],
+    "aAiSS3NGGbs": [
+      "en",
+      "C2"
+    ],
+    "jEYVyaNAh_Y": [
+      "en",
+      "C2"
+    ],
+    "dch0fZnpjkE": [
+      "en",
+      "C2"
+    ],
+    "NbPwOQUB4m4": [
+      "en",
+      "C2"
+    ],
+    "hUcgneY6EWg": [
+      "en",
+      "C2"
+    ],
+    "Cxf_SRCcaGo": [
+      "en",
+      "C2"
+    ],
+    "RRmGlDZIdCY": [
+      "en",
+      "C2"
+    ],
+    "0QIbyjF5FRw": [
+      "en",
+      "C2"
+    ],
+    "FwREAW4SlVY": [
+      "en",
+      "C2"
+    ],
+    "gpWWFLayO9Q": [
+      "en",
+      "C2"
+    ],
+    "i30jbbk7yoQ": [
+      "en",
+      "C2"
+    ],
+    "ijFm6DxNVyI": [
+      "en",
+      "C2"
+    ],
+    "4_aOIA-vyBo": [
+      "en",
+      "C2"
+    ],
+    "sv0dQfRRrEQ": [
+      "en",
+      "C2"
+    ],
+    "BtN-goy9VOY": [
+      "en",
+      "C2"
+    ],
+    "yhlg9txl7yM": [
+      "en",
+      "C2"
+    ],
+    "gLZJlf5rHVs": [
+      "en",
+      "C2"
+    ],
+    "ifgkYPogEgU": [
+      "en",
+      "C2"
+    ],
+    "KtF9KlgPGLQ": [
+      "en",
+      "C2"
+    ],
+    "2bfW71RgJ90": [
+      "en",
+      "C2"
+    ],
+    "0V_OepMPbYo": [
+      "en",
+      "C2"
+    ],
+    "VEP7_BeXH64": [
+      "en",
+      "C2"
+    ],
+    "4L77Qg53Rjw": [
+      "en",
+      "C2"
+    ],
+    "r9OTaABkevs": [
+      "en",
+      "C2"
+    ],
+    "KgJI4Wxqqik": [
+      "en",
+      "C2"
+    ],
+    "Ws2Y2cWme8c": [
+      "en",
+      "C2"
+    ],
+    "R9OCA6UFE-0": [
+      "en",
+      "C2"
+    ],
+    "BU4j7JZzo-A": [
+      "en",
+      "C2"
+    ],
+    "mFvqn00AkxA": [
+      "en",
+      "C2"
+    ],
+    "U9d0p96N1iw": [
+      "en",
+      "C2"
+    ],
+    "Dvhu2OK7ffg": [
+      "en",
+      "C2"
+    ],
+    "JLNCMOZPUAM": [
+      "en",
+      "C2"
+    ],
+    "EogeI7sRtwU": [
+      "en",
+      "C2"
+    ],
+    "ILDy6kYU-xQ": [
+      "en",
+      "C2"
+    ],
+    "0gks6ceq4eQ": [
+      "en",
+      "C2"
+    ],
+    "P-Ibq-9wulQ": [
+      "en",
+      "C2"
+    ],
+    "qz2-X1LrOPg": [
+      "en",
+      "C2"
+    ],
+    "YBH8rQv4aTQ": [
+      "en",
+      "C2"
+    ],
+    "g7qnMgWmLfs": [
+      "en",
+      "C2"
+    ],
+    "Hk0hDK3f2n8": [
+      "en",
+      "C2"
+    ],
+    "pugDuZuGQ0I": [
+      "en",
+      "C2"
+    ],
+    "ozMCb0wOnMU": [
+      "en",
+      "C2"
+    ],
+    "S14oSjtxk4A": [
+      "en",
+      "C2"
+    ],
+    "prUqCd2R3Zw": [
+      "en",
+      "C2"
+    ],
+    "-tX34V_XGeQ": [
+      "en",
+      "C2"
+    ],
+    "iWDKsHm6gTA": [
+      "en",
+      "C2"
+    ],
+    "HGZ79FOkg34": [
+      "en",
+      "C2"
+    ],
+    "v8MTp_Y147k": [
+      "en",
+      "C2"
+    ],
+    "zHrozO7nG7I": [
+      "en",
+      "C2"
+    ],
+    "ofNJk_r3I8A": [
+      "en",
+      "C2"
+    ],
+    "O_MQr4lHm0c": [
+      "en",
+      "C2"
+    ],
+    "rIg-Zt7bFHY": [
+      "en",
+      "C2"
+    ],
+    "GJyp5SJNjyo": [
+      "en",
+      "C2"
+    ],
+    "yrOOlKhOwOE": [
+      "en",
+      "C2"
+    ],
+    "fsLf-0FH_as": [
+      "en",
+      "C2"
+    ],
+    "8MTp5dZoFGM": [
+      "zh",
+      "HSK1"
+    ],
+    "nQ8KqkVIb1k": [
+      "zh",
+      "HSK1"
+    ],
+    "wXMWRJ7ppyI": [
+      "zh",
+      "HSK1"
+    ],
+    "gu-wyNCLwbc": [
+      "zh",
+      "HSK1"
+    ],
+    "RYOM9AUoue4": [
+      "zh",
+      "HSK1"
+    ],
+    "-FN_dRl59k0": [
+      "zh",
+      "HSK1"
+    ],
+    "OV-F8JI9r9U": [
+      "zh",
+      "HSK1"
+    ],
+    "tcIHMDVTowI": [
+      "zh",
+      "HSK1"
+    ],
+    "U4wIM8kQ27c": [
+      "zh",
+      "HSK1"
+    ],
+    "laAw5Lws7Wo": [
+      "zh",
+      "HSK1"
+    ],
+    "1Zh9-AVACAI": [
+      "zh",
+      "HSK2"
+    ],
+    "o0n4B5hA1Z8": [
+      "zh",
+      "HSK2"
+    ],
+    "Fym3l08fNMU": [
+      "zh",
+      "HSK2"
+    ],
+    "Khb_4WyGncU": [
+      "zh",
+      "HSK2"
+    ],
+    "IEFPcSfGL7Q": [
+      "zh",
+      "HSK2"
+    ],
+    "p51qUZXAIxA": [
+      "zh",
+      "HSK2"
+    ],
+    "iKY_oYPzZkk": [
+      "zh",
+      "HSK2"
+    ],
+    "u10M5uDxngs": [
+      "zh",
+      "HSK2"
+    ],
+    "bq6CqXpfwuM": [
+      "zh",
+      "HSK2"
+    ],
+    "Vg6WAmEiMOs": [
+      "zh",
+      "HSK2"
+    ],
+    "qkUq7mVhaZE": [
+      "zh",
+      "HSK3"
+    ],
+    "LYTfpyAU6X4": [
+      "zh",
+      "HSK3"
+    ],
+    "Ha7EIAyn-sk": [
+      "zh",
+      "HSK3"
+    ],
+    "TlFJ0yIlDmg": [
+      "zh",
+      "HSK3"
+    ],
+    "XGNBZ8_pxUk": [
+      "zh",
+      "HSK3"
+    ],
+    "ZmqCie0eQbc": [
+      "zh",
+      "HSK3"
+    ],
+    "PVVFoHw3FH0": [
+      "zh",
+      "HSK3"
+    ],
+    "DSFbK9qlq3k": [
+      "zh",
+      "HSK3"
+    ],
+    "rFaUTrhom5Y": [
+      "zh",
+      "HSK3"
+    ],
+    "ynOBSTGv54c": [
+      "zh",
+      "HSK3"
+    ],
+    "yfESzaDx7ZY": [
+      "zh",
+      "HSK3"
+    ],
+    "gr-PvRnUIjA": [
+      "zh",
+      "HSK3"
+    ],
+    "BXol9Oc_KGM": [
+      "zh",
+      "HSK3"
+    ],
+    "nADiMLoiiqY": [
+      "zh",
+      "HSK3"
+    ],
+    "dXR3AaVzBBc": [
+      "zh",
+      "HSK4"
+    ],
+    "OO3ZP_a1DJE": [
+      "zh",
+      "HSK4"
+    ],
+    "Obq2wr3Oz3o": [
+      "zh",
+      "HSK4"
+    ],
+    "E2i8jESK1kM": [
+      "zh",
+      "HSK4"
+    ],
+    "f5aWjCiGdT0": [
+      "zh",
+      "HSK4"
+    ],
+    "B0wfGY7xwi8": [
+      "zh",
+      "HSK4"
+    ],
+    "fP2WVeMxRJE": [
+      "zh",
+      "HSK4"
+    ],
+    "Q1FO6dr5T_Y": [
+      "zh",
+      "HSK4"
+    ],
+    "SrMD4UoQVzc": [
+      "zh",
+      "HSK4"
+    ],
+    "7s1LXQM0cW4": [
+      "zh",
+      "HSK4"
+    ],
+    "wZDej3Logc4": [
+      "zh",
+      "HSK4"
+    ],
+    "2JOOR366FYg": [
+      "zh",
+      "HSK4"
+    ],
+    "l6kBSvtuc_8": [
+      "zh",
+      "HSK4"
+    ],
+    "-fi4dHqaif8": [
+      "zh",
+      "HSK4"
+    ],
+    "OhicosGMdHA": [
+      "zh",
+      "HSK4"
+    ],
+    "KgJd80BrD3Q": [
+      "zh",
+      "HSK4"
+    ],
+    "XBr_XERk9hs": [
+      "zh",
+      "HSK4"
+    ],
+    "wI68UlrcrgM": [
+      "zh",
+      "HSK4"
+    ],
+    "rloQEKYUnQY": [
+      "zh",
+      "HSK4"
+    ],
+    "rTOwIJeG7sM": [
+      "zh",
+      "HSK4"
+    ],
+    "hpsznB9L0Xo": [
+      "zh",
+      "HSK5"
+    ],
+    "J2jP5IfOfFg": [
+      "zh",
+      "HSK5"
+    ],
+    "tjOxjK4ikUI": [
+      "zh",
+      "HSK5"
+    ],
+    "rFkzf8oF5ks": [
+      "zh",
+      "HSK5"
+    ],
+    "kAipr0h8ByQ": [
+      "zh",
+      "HSK5"
+    ],
+    "mU70846MI4A": [
+      "zh",
+      "HSK5"
+    ],
+    "HVMlXBMpFEc": [
+      "zh",
+      "HSK5"
+    ],
+    "1tcFC7dzx4o": [
+      "zh",
+      "HSK5"
+    ],
+    "Uhvp1tTryWE": [
+      "zh",
+      "HSK5"
+    ],
+    "oJdfQ9Nvsa0": [
+      "zh",
+      "HSK5"
+    ],
+    "aX-qaYy2TU4": [
+      "zh",
+      "HSK5"
+    ],
+    "8hiwg0Ggrq8": [
+      "zh",
+      "HSK5"
+    ],
+    "go1WkERFIoE": [
+      "zh",
+      "HSK5"
+    ],
+    "jDp_PS0NCOk": [
+      "zh",
+      "HSK5"
+    ],
+    "ENq65yFhvPY": [
+      "zh",
+      "HSK5"
+    ],
+    "6hdbmr2YT0I": [
+      "zh",
+      "HSK5"
+    ],
+    "8bE2zw0hA2w": [
+      "zh",
+      "HSK5"
+    ],
+    "dUnIbOl6NZk": [
+      "zh",
+      "HSK5"
+    ],
+    "fcZ2zimZLaQ": [
+      "zh",
+      "HSK5"
+    ],
+    "1SWP7EpCvz4": [
+      "zh",
+      "HSK5"
+    ],
+    "vOPCG8d3o48": [
+      "zh",
+      "HSK5"
+    ],
+    "dCShnYgRURQ": [
+      "zh",
+      "HSK5"
+    ],
+    "LX566-ksBeY": [
+      "zh",
+      "HSK5"
+    ],
+    "Ua9di_mzmkQ": [
+      "zh",
+      "HSK5"
+    ],
+    "N-YoIbr6-1Q": [
+      "zh",
+      "HSK5"
+    ],
+    "A4vAdiZ1_dI": [
+      "zh",
+      "HSK5"
+    ],
+    "vwXrAYVgIyg": [
+      "zh",
+      "HSK5"
+    ],
+    "sBWl2fCYErc": [
+      "zh",
+      "HSK5"
+    ],
+    "okYBEv0KUaU": [
+      "zh",
+      "HSK6"
+    ],
+    "hQvXhdKepkw": [
+      "zh",
+      "HSK6"
+    ],
+    "UvbozJxtVvs": [
+      "zh",
+      "HSK6"
+    ],
+    "_iYriNedOdA": [
+      "zh",
+      "HSK6"
+    ],
+    "WoyG7pa93HE": [
+      "zh",
+      "HSK6"
+    ],
+    "wcsex3kcQEY": [
+      "zh",
+      "HSK6"
+    ],
+    "4PjOaMjIUqI": [
+      "zh",
+      "HSK6"
+    ],
+    "ozgnq-pmneY": [
+      "zh",
+      "HSK6"
+    ],
+    "e6mcsD308Zg": [
+      "zh",
+      "HSK6"
+    ],
+    "_tU2ndo01KY": [
+      "zh",
+      "HSK6"
+    ],
+    "ERPf3TbiK0E": [
+      "zh",
+      "HSK6"
+    ],
+    "ywJLiq9IYTM": [
+      "zh",
+      "HSK6"
+    ],
+    "EGlM7oN9XBY": [
+      "zh",
+      "HSK6"
+    ],
+    "r-Fu93DYD18": [
+      "zh",
+      "HSK6"
+    ],
+    "b3X9c9X11fU": [
+      "zh",
+      "HSK6"
+    ],
+    "ut_jtAVNVZg": [
+      "zh",
+      "HSK6"
+    ],
+    "e9vYrIBDglg": [
+      "zh",
+      "HSK6"
+    ],
+    "u9s5u3TsfC8": [
+      "zh",
+      "HSK6"
+    ],
+    "xMyJYctCzKM": [
+      "zh",
+      "HSK6"
+    ],
+    "o4GO6737pyI": [
+      "zh",
+      "HSK6"
+    ],
+    "MazHOrQ0XU8": [
+      "zh",
+      "HSK6"
+    ],
+    "Ky9QbBs_Ymg": [
+      "zh",
+      "HSK6"
+    ],
+    "j50kbS04_vg": [
+      "zh",
+      "HSK6"
+    ],
+    "NtVQaFut-0g": [
+      "zh",
+      "HSK6"
+    ],
+    "WB9XTERyTuo": [
+      "zh",
+      "HSK6"
+    ],
+    "XZoio--NlXo": [
+      "zh",
+      "HSK6"
+    ],
+    "4OEG33NfEK0": [
+      "zh",
+      "HSK6"
+    ],
+    "45TjkzAMEn4": [
+      "zh",
+      "HSK6"
+    ],
+    "MdOHg-Yu_Zk": [
+      "zh",
+      "HSK7"
+    ],
+    "Qbsr09YToWs": [
+      "zh",
+      "HSK7"
+    ],
+    "h9Gq3tE95rA": [
+      "zh",
+      "HSK7"
+    ],
+    "bXo4AfHlg4Q": [
+      "zh",
+      "HSK7"
+    ],
+    "pfCxL7G69KQ": [
+      "zh",
+      "HSK7"
+    ],
+    "1a4HrHijlrs": [
+      "zh",
+      "HSK7"
+    ],
+    "aBRpIXtRAZA": [
+      "zh",
+      "HSK7"
+    ],
+    "UKyD7XtIlWU": [
+      "zh",
+      "HSK7"
+    ],
+    "z-w2HpCECaM": [
+      "zh",
+      "HSK7"
+    ],
+    "txiZ5j54wcA": [
+      "zh",
+      "HSK7"
+    ],
+    "hyJdWzorf3Y": [
+      "zh",
+      "HSK7"
+    ],
+    "U7NCEMtzmdM": [
+      "zh",
+      "HSK7"
+    ],
+    "Jw1d6Eo1TZk": [
+      "zh",
+      "HSK7"
+    ],
+    "sd5YmoaV_M4": [
+      "zh",
+      "HSK7"
+    ],
+    "1RRbhLEZ8ng": [
+      "zh",
+      "HSK7"
+    ],
+    "yoYMAoSVBV4": [
+      "zh",
+      "HSK7"
+    ],
+    "xsf7HRTcaQw": [
+      "zh",
+      "HSK7"
+    ],
+    "pmrI2n6d6VU": [
+      "zh",
+      "HSK7"
+    ],
+    "CKQ5szYsA0w": [
+      "zh",
+      "HSK7"
+    ],
+    "aPl7aYg3_0o": [
+      "zh",
+      "HSK7"
+    ],
+    "GoMG_0gAt5M": [
+      "zh",
+      "HSK7"
+    ],
+    "TmxN1F_XTpM": [
+      "zh",
+      "HSK7"
+    ],
+    "Ql07XfznG4c": [
+      "zh",
+      "HSK7"
+    ],
+    "U7K6hyhhgOM": [
+      "zh",
+      "HSK7"
+    ],
+    "IGSdd-EBtG0": [
+      "zh",
+      "HSK7"
+    ],
+    "3r8Lu-qDhAI": [
+      "zh",
+      "HSK7"
+    ],
+    "MCiRopCfOAc": [
+      "zh",
+      "HSK7"
+    ],
+    "BOgH6sZJX5w": [
+      "zh",
+      "HSK7"
+    ],
+    "TB7BF6O6lYg": [
+      "zh",
+      "HSK8"
+    ],
+    "Kq4Cp4mTHDM": [
+      "zh",
+      "HSK8"
+    ],
+    "KLiAJF4wI2A": [
+      "zh",
+      "HSK8"
+    ],
+    "-I9Q4ESm_5E": [
+      "zh",
+      "HSK8"
+    ],
+    "pd6-l0H3lOo": [
+      "zh",
+      "HSK8"
+    ],
+    "8bMGOY3c8A4": [
+      "zh",
+      "HSK8"
+    ],
+    "ISWNLWK3k5o": [
+      "zh",
+      "HSK8"
+    ],
+    "4-auUoGSjFQ": [
+      "zh",
+      "HSK8"
+    ],
+    "T_TEfiYJxfk": [
+      "zh",
+      "HSK8"
+    ],
+    "nMagBxQzpkA": [
+      "zh",
+      "HSK8"
+    ],
+    "WT2F-OzMICA": [
+      "zh",
+      "HSK8"
+    ],
+    "NCs6AQLrn8M": [
+      "zh",
+      "HSK8"
+    ],
+    "FTRRC9hY71Q": [
+      "zh",
+      "HSK8"
+    ],
+    "uHwb6azRQUI": [
+      "zh",
+      "HSK8"
+    ],
+    "XmTLHXNZezg": [
+      "zh",
+      "HSK8"
+    ],
+    "C770A_uiuSQ": [
+      "zh",
+      "HSK8"
+    ],
+    "0FKxMgWv4eA": [
+      "zh",
+      "HSK8"
+    ],
+    "rhy_nU4DZT4": [
+      "zh",
+      "HSK8"
+    ],
+    "CtvqqoBVvGo": [
+      "zh",
+      "HSK8"
+    ],
+    "utC5BaUdBvs": [
+      "zh",
+      "HSK8"
+    ],
+    "bibZoDSfbp4": [
+      "zh",
+      "HSK8"
+    ],
+    "c-WCdH4AI80": [
+      "zh",
+      "HSK8"
+    ],
+    "xj_titD0jOA": [
+      "zh",
+      "HSK8"
+    ],
+    "bbqmXLdWUSY": [
+      "zh",
+      "HSK8"
+    ],
+    "Wq8hxAp2YsE": [
+      "zh",
+      "HSK8"
+    ],
+    "AFpdj-rRzAQ": [
+      "zh",
+      "HSK8"
+    ],
+    "6AC_Adgl3mc": [
+      "zh",
+      "HSK8"
+    ],
+    "nP8Lx69g4kA": [
+      "zh",
+      "HSK8"
+    ],
+    "okqmZxV3jXw": [
+      "zh",
+      "HSK9"
+    ],
+    "vOX_TPRlooQ": [
+      "zh",
+      "HSK9"
+    ],
+    "hrNrOCY9F38": [
+      "zh",
+      "HSK9"
+    ],
+    "rRyYz-CqeF4": [
+      "zh",
+      "HSK9"
+    ],
+    "d5nQpZsB3qY": [
+      "zh",
+      "HSK9"
+    ],
+    "1u2GzcFAH7o": [
+      "zh",
+      "HSK9"
+    ],
+    "mA5oh7pzztM": [
+      "zh",
+      "HSK9"
+    ],
+    "gHSDTMHscNg": [
+      "zh",
+      "HSK9"
+    ],
+    "VCTwNf0FMg0": [
+      "zh",
+      "HSK9"
+    ],
+    "Ke_UeE35s8w": [
+      "zh",
+      "HSK9"
+    ],
+    "Foff7XbiRCI": [
+      "zh",
+      "HSK9"
+    ],
+    "WnkfLCOflWQ": [
+      "zh",
+      "HSK9"
+    ],
+    "9muQCvHN17w": [
+      "zh",
+      "HSK9"
+    ],
+    "4cb_RMwKFoU": [
+      "zh",
+      "HSK9"
+    ],
+    "wBl0iB9fXys": [
+      "zh",
+      "HSK9"
+    ],
+    "k8fShqX2hFQ": [
+      "zh",
+      "HSK9"
+    ],
+    "2G7H6UMD1zA": [
+      "zh",
+      "HSK9"
+    ],
+    "eAWjmVvR1qU": [
+      "zh",
+      "HSK9"
+    ],
+    "EjGcwwgsg0s": [
+      "zh",
+      "HSK9"
+    ],
+    "M0iSQ3YGVOo": [
+      "zh",
+      "HSK9"
+    ],
+    "DeC_ojbuTbk": [
+      "zh",
+      "HSK9"
+    ],
+    "0vVs40tGKPw": [
+      "zh",
+      "HSK9"
+    ],
+    "vvd7f7cuDMU": [
+      "zh",
+      "HSK9"
+    ],
+    "ySH0Fqo-CaA": [
+      "zh",
+      "HSK9"
+    ],
+    "v-VSQait8q4": [
+      "zh",
+      "HSK9"
+    ],
+    "bM3okAf_0ws": [
+      "zh",
+      "HSK9"
+    ],
+    "E-EI309arBg": [
+      "zh",
+      "HSK9"
+    ],
+    "m4k-71VHBYE": [
+      "zh",
+      "HSK9"
+    ],
+    "JpbqrLbFarY": [
+      "zh",
+      "HSK9"
+    ],
+    "0Qv_6z6iad4": [
+      "zh",
+      "HSK9"
+    ],
+    "JtBV-Wftxtc": [
+      "zh",
+      "HSK9"
+    ],
+    "ThKov0TlJVw": [
+      "zh",
+      "HSK9"
+    ]
+  },
+  "note": "Embed status verified via YouTube oEmbed at checkedAt/embedCheckedAt. Caption/duration/speech-rate are unknown unless metadata proved them; no transcript scraping."
+}

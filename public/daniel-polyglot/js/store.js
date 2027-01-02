@@ -5,13 +5,17 @@ export const defaultState = () => ({
   theme: 'dark', lang: 'de', fontScale: 1, hideVi: false, hidePinyin: false,
   progress: { en: blankLang(), zh: blankLang(), de: blankLang() },
   srs: {}, errors: [], goals: { en: '20 phút/ngày', zh: '20 phút/ngày', de: '60 phút/ngày · B1 giữa tháng 1' },
-  customItems: [], trash: [], log: [], writing: {}, exerciseResults: {}, lastImportUndo: null,
+  customItems: [], trash: [], log: [], writing: {}, exerciseResults: {}, lastImportUndo: null, videoProgress: {},
 });
 let state;
 try { state = { ...defaultState(), ...(JSON.parse(localStorage.getItem(KEY)) || {}) }; }
 catch { state = defaultState(); }
 export const S = () => state;
-export function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('localStorage full/blocked', e); } }
+export function save() {
+  state.updatedAt = new Date().toISOString();
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('localStorage full/blocked', e); }
+  window.dispatchEvent(new CustomEvent('daniel-polyglot-state'));
+}
 export function logAction(text) { state.log.unshift({ at: new Date().toISOString(), text }); state.log = state.log.slice(0, 200); }
 export function addMinutes(lang, min, skill) {
   const p = state.progress[lang]; if (!p) return;
@@ -56,3 +60,12 @@ export function toast(msg, undoFn) {
   if (undoFn) el.querySelector('button').onclick = () => { undoFn(); el.remove(); };
   document.body.append(el); setTimeout(() => el.remove(), 7000);
 }
+
+export function saveVideoProgress(id, patch) {
+  if (!state.videoProgress) state.videoProgress = {};
+  const prev = state.videoProgress[id] || { seconds: 0, duration: 0, completed: false, bookmarks: [], mined: [] };
+  state.videoProgress[id] = { ...prev, ...patch, lastAt: new Date().toISOString() };
+  save();
+  return state.videoProgress[id];
+}
+export function videoProgress(id) { return state.videoProgress?.[id] || null; }

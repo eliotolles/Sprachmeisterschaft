@@ -73,6 +73,10 @@ export default {
       }
     }
 
+    if (url.pathname.startsWith('/api/')) {
+      return jsonResponse({ success: false, code: 'API_NOT_FOUND', error: 'API không tồn tại.' }, 404);
+    }
+
     // 3. Fallback: Phục vụ toàn bộ tài nguyên Single Page Application từ thư mục dist
     // Cache: tài nguyên /assets/* của Vite có tên chứa hash nội dung nên
     // cache dài hạn an toàn (immutable, 1 năm) — lần mở sau trình duyệt

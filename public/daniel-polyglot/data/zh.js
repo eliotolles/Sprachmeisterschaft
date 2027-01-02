@@ -4,7 +4,7 @@ export const lessonZH = {
   title: '第一天上班 — 介绍自己',
   titleVi: 'Ngày đầu đi làm — giới thiệu bản thân (HSK 1)',
   goal: 'Chào hỏi lịch sự, giới thiệu tên/quốc tịch/nghề nghiệp, hỏi tên và nơi làm việc của đồng nghiệp, nói cảm ơn và tạm biệt. Luôn có chữ Hán + pinyin + audio mẫu.',
-  minutes: 40, videoId: 'h2X0o9oCCqE',
+  minutes: 40, videoId: '8MTp5dZoFGM',
   vocab: [
     ['你好','nǐ hǎo','phrase','xin chào','你好，我叫……','你好，我叫丹尼尔。','Xin chào, tôi tên là Daniel.'],
     ['您好','nín hǎo','phrase','xin chào (kính ngữ)','您好，老师','您好，我是新来的。','Xin chào ngài, tôi là người mới đến.'],
