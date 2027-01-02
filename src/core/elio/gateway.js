@@ -1,4 +1,5 @@
 import {fetchPlaylist} from './playlist-backend.js';
+import { DANIEL_POLYGLOT_STATE_KEYS } from './daniel-polyglot.js';
 import {installTelcBundle} from './telc-bundle.js';
 import {renameCollection} from './collections.js';
 import {enrichDictionaryWord} from './dictionary-enrichment.js';
@@ -30,7 +31,7 @@ export const CORE_KEYS = new Set(['wc', 'drafts', 'vocab', 'history', 'settings'
   'vocabSession', 'grammarSession', 'chatDrafts', 'examMediaIndex', 'reviewHistory', 'listening',
   'listeningLibrary', 'listeningV2', 'listeningLibraryV2', 'studyPlan', 'studyPlanProgress',
   'sprach_core_writing_drafts', 'sprach_profile', 'sprach_vocabulary', 'sprach_study_logs', 'sprach_skill_sessions',
-  'sprach_exam_results', 'sprach_notes', 'sprach_study_plan', REVIEW_KEY, GRAMMAR_ATTEMPT_KEY, WRITING_KEY, SPEAKING_KEY, LISTENING_KEY, STUDY_KEY, TUTOR_KEY]);
+  'sprach_exam_results', 'sprach_notes', 'sprach_study_plan', ...DANIEL_POLYGLOT_STATE_KEYS, REVIEW_KEY, GRAMMAR_ATTEMPT_KEY, WRITING_KEY, SPEAKING_KEY, LISTENING_KEY, STUDY_KEY, TUTOR_KEY]);
 const COOKIE = '__Host-sprach_core';
 const SESSION_MS = 7 * 86400000;
 const json = (data, status = 200, headers = {}) => new Response(JSON.stringify(data), {
@@ -142,7 +143,7 @@ async function state(request, env, user, url) {
 }
 export async function handleElioCore(request, env) {
   const url = new URL(request.url), path = url.pathname;
-  if (path === '/api/core/config' && request.method === 'GET') return json({ enabled: env.ELIO_CORE_ENABLED === 'true', uiAuthEnabled:env.ELIO_CORE_UI_AUTH_ENABLED==='true',uiVocabularyEnabled:env.ELIO_CORE_UI_VOCABULARY_ENABLED==='true',uiTutorEnabled:env.ELIO_CORE_UI_TUTOR_ENABLED==='true',uiWritingEnabled:env.ELIO_CORE_UI_WRITING_ENABLED==='true',uiAIAdminEnabled:env.ELIO_CORE_UI_AI_ADMIN_ENABLED==='true',uiSpeakingEnabled:env.ELIO_CORE_UI_SPEAKING_ENABLED==='true',uiListeningEnabled:env.ELIO_CORE_UI_LISTENING_ENABLED==='true',uiImportEnabled:env.ELIO_CORE_UI_IMPORT_ENABLED==='true',uiExamEnabled:env.ELIO_CORE_UI_EXAM_ENABLED==='true',uiGrammarEnabled:env.ELIO_CORE_UI_GRAMMAR_ENABLED==='true',uiFocusEnabled:env.ELIO_CORE_UI_FOCUS_ENABLED==='true',uiPersonalEnabled:env.ELIO_CORE_UI_PERSONAL_ENABLED==='true',uiProgressEnabled:env.ELIO_CORE_UI_PROGRESS_ENABLED==='true', version: 1 });
+  if (path === '/api/core/config' && request.method === 'GET') return json({ enabled: env.ELIO_CORE_ENABLED === 'true', uiAuthEnabled:env.ELIO_CORE_UI_AUTH_ENABLED==='true',uiVocabularyEnabled:env.ELIO_CORE_UI_VOCABULARY_ENABLED==='true',uiTutorEnabled:env.ELIO_CORE_UI_TUTOR_ENABLED==='true',uiWritingEnabled:env.ELIO_CORE_UI_WRITING_ENABLED==='true',uiAIAdminEnabled:env.ELIO_CORE_UI_AI_ADMIN_ENABLED==='true',uiSpeakingEnabled:env.ELIO_CORE_UI_SPEAKING_ENABLED==='true',uiListeningEnabled:env.ELIO_CORE_UI_LISTENING_ENABLED==='true',uiImportEnabled:env.ELIO_CORE_UI_IMPORT_ENABLED==='true',uiExamEnabled:env.ELIO_CORE_UI_EXAM_ENABLED==='true',uiGrammarEnabled:env.ELIO_CORE_UI_GRAMMAR_ENABLED==='true',uiFocusEnabled:env.ELIO_CORE_UI_FOCUS_ENABLED==='true',uiPersonalEnabled:env.ELIO_CORE_UI_PERSONAL_ENABLED==='true',uiProgressEnabled:env.ELIO_CORE_UI_PROGRESS_ENABLED==='true', danielPolyglotEnabled:env.DANIEL_POLYGLOT_ENABLED!=='false', version: 1 });
   if (env.ELIO_CORE_ENABLED !== 'true') return json({ code: 'CORE_DISABLED', error: 'Core migration chưa được kích hoạt.' }, 503);
   try {
     if (!['GET', 'HEAD'].includes(request.method) && request.headers.get('Origin') !== url.origin) throw coreError(403, 'ORIGIN', 'Origin không hợp lệ.');
