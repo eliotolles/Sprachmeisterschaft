@@ -83,27 +83,32 @@ export default {
     // không cần tải lại bundle ~3 MB. Riêng index.html và trang SPA
     // fallback KHÔNG cache dài (no-cache) để sau mỗi lần deploy trình
     // duyệt luôn nhận HTML mới trỏ tới bundle mới.
-    let response = await env.ASSETS.fetch(request);
-    let isSpaFallback = false;
     const isDanielPolyGlot = url.pathname === '/daniel-polyglot/' || url.pathname.startsWith('/daniel-polyglot/');
-    if (response.status === 404 && !url.pathname.startsWith('/api/')) {
-      if (isDanielPolyGlot) {
-        // Extensionless Daniel routes get its own shell; missing files stay 404
-        // instead of silently serving the Sprachmeisterschaft SPA.
-        if (!/\.[a-z0-9]+$/i.test(url.pathname)) {
-          response = await env.ASSETS.fetch(new URL('/daniel-polyglot/index.html', request.url));
-          isSpaFallback = true;
-        }
-      } else {
-        response = await env.ASSETS.fetch(new URL('/index.html', request.url));
+    let response;
+    let isSpaFallback = false;
+    if (isDanielPolyGlot && request.method === 'GET') {
+      const danielPath = url.pathname.slice('/daniel-polyglot/'.length);
+      const isKnownAsset = danielPath === '' || danielPath === 'index.html' || danielPath === 'sw.js' ||
+        danielPath === 'manifest.webmanifest' || /^(?:css|js|data|icons)\//.test(danielPath);
+      if (!isKnownAsset && !/\.[a-z0-9]+$/i.test(danielPath)) {
+        // Assets SPA handling would otherwise return the Sprachmeisterschaft
+        // shell for unknown Daniel routes.
+        response = await env.ASSETS.fetch(new URL('/daniel-polyglot/', request.url));
         isSpaFallback = true;
+      } else if (!isKnownAsset) {
+        response = new Response('Not found', { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
       }
+    }
+    if (!response) response = await env.ASSETS.fetch(request);
+    if (response.status === 404 && !url.pathname.startsWith('/api/') && !isDanielPolyGlot) {
+      response = await env.ASSETS.fetch(new URL('/index.html', request.url));
+      isSpaFallback = true;
     }
     if (request.method === 'GET' && !url.pathname.startsWith('/api/')) {
       const headers = new Headers(response.headers);
       if (url.pathname.startsWith('/assets/')) {
         headers.set('Cache-Control', 'public, max-age=31536000, immutable');
-      } else if (isDanielPolyGlot && /\/(?:index\.html|sw\.js)$/.test(url.pathname)) {
+      } else if (isDanielPolyGlot && (isSpaFallback || /\/(?:index\.html|sw\.js)$/.test(url.pathname))) {
         headers.set('Cache-Control', 'no-store');
       } else if (isDanielPolyGlot && /\.(?:html|js|css|json|webmanifest)$/.test(url.pathname)) {
         headers.set('Cache-Control', 'no-cache, must-revalidate');
